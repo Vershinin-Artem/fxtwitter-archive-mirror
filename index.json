@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28T21:39:12.204Z",
-  "latest_tweet_collected_at": "2026-11-28T21:39:12.204Z",
-  "latest_tweet_created_at": "2026-11-28T21:18:22.000Z",
-  "total_tweets": 3296,
+  "updated_at": "2026-11-29T02:57:10.321Z",
+  "latest_tweet_collected_at": "2026-11-29T02:57:10.321Z",
+  "latest_tweet_created_at": "2026-11-29T01:21:35.000Z",
+  "total_tweets": 3299,
   "first_date": "2025-01-29",
-  "last_date": "2026-11-28",
+  "last_date": "2026-11-29",
   "tracked_accounts": [
     "Pentosh1",
     "DonAlt",
@@ -29,11 +29,11 @@
     "inmortalcrypto": 135,
     "DaanCrypto": 458,
     "Sheldino_D": 71,
-    "CryptoKid": 381,
+    "CryptoKid": 382,
     "cryptolimbo": 33,
     "DeFi_Paanda": 86,
     "DrProfitCrypto": 57,
-    "Alejandro_XBT": 149
+    "Alejandro_XBT": 151
   },
   "account_stats": {
     "Pentosh1": {
@@ -77,8 +77,8 @@
       "reposts": 19
     },
     "CryptoKid": {
-      "total": 381,
-      "original_posts": 233,
+      "total": 382,
+      "original_posts": 234,
       "reposts": 148
     },
     "cryptolimbo": {
@@ -97,16 +97,21 @@
       "reposts": 0
     },
     "Alejandro_XBT": {
-      "total": 149,
-      "original_posts": 140,
+      "total": 151,
+      "original_posts": 142,
       "reposts": 9
     }
   },
   "unattributed_tweets": 0,
   "dates": [
     {
+      "date": "2026-11-29",
+      "count": 1,
+      "file": "archive/2026-11-29.json"
+    },
+    {
       "date": "2026-11-28",
-      "count": 33,
+      "count": 35,
       "file": "archive/2026-11-28.json"
     },
     {
