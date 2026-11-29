@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "count": 35,
+  "count": 36,
   "tweets": [
     {
       "tweet_id": "2126503928137170969",
@@ -3713,6 +3713,462 @@
       "tracked_account": "TedPillows",
       "is_repost": false,
       "post_type": "original"
+    },
+    {
+      "tweet_id": "2126684774618075331",
+      "id": "2126684774618075331",
+      "author": {
+        "screen_name": "DjGriffith",
+        "name": "DJ Griffith"
+      },
+      "created_at": "2026-11-28T14:28:56.000Z",
+      "created_timestamp": 1795876136000,
+      "text": "Everyone buys the price they deserve.\n\n$PEG is sending.\n\nElysium season?",
+      "url": "https://x.com/DjGriffith/status/2126684774618075331",
+      "lang": "en",
+      "likes": 23,
+      "reposts": 6,
+      "quotes": 1,
+      "replies": 2,
+      "views": 3264,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/DjGriffith/status/2126671437394006438",
+        "id": "2126671437394006438",
+        "text": "I might have found my very early bet on Elysium.\n\nIf you are bullish on any chain, you should be bidding on the native liquidity provider projects. \n\nWe have seen what $AERO became on Base, and we have seen $UP build a multimillion dollar valuation on Robinhood Chain.\n\nNow Kinetiq's Elysium has its own emerging ve(3,3) contender, Pegisium. \n\nThey published the addresses of their deployed Uniswap v4 PegHook, RateBook, VoteEscrow, Gauges and FeeRewards contracts, and the flagship kHYPE/HYPE pool uses a dynamic fee tied to Kinetiq's staking exchange rate. The fee goes up when arbitrageurs exploit a deviation from the reference price and stays cheap for ordinary swaps, which should make it a much better place for LPs.\n\nUnlike the traditional ve(3,3) models, Pegisium documents zero token emissions and zero rebasing. You lock $PEG for up to 52 weeks, vote for the liquidity allocation, and become eligible for protocol fees distributed in HYPE, so the voting system does not need constant emissions to survive.\n\nExtremely early, and this is why I am risking accordingly.\n\nNFA, just a personal opinion.\n\n0x9EB09E63EBd711db46026697D10D9BCcF35Ad023",
+        "raw_text": {
+          "text": "I might have found my very early bet on Elysium.\n\nIf you are bullish on any chain, you should be bidding on the native liquidity provider projects. \n\nWe have seen what $AERO became on Base, and we have seen $UP build a multimillion dollar valuation on Robinhood Chain.\n\nNow Kinetiq's Elysium has its own emerging ve(3,3) contender, Pegisium. \n\nThey published the addresses of their deployed Uniswap v4 PegHook, RateBook, VoteEscrow, Gauges and FeeRewards contracts, and the flagship kHYPE/HYPE pool uses a dynamic fee tied to Kinetiq's staking exchange rate. The fee goes up when arbitrageurs exploit a deviation from the reference price and stays cheap for ordinary swaps, which should make it a much better place for LPs.\n\nUnlike the traditional ve(3,3) models, Pegisium documents zero token emissions and zero rebasing. You lock $PEG for up to 52 weeks, vote for the liquidity allocation, and become eligible for protocol fees distributed in HYPE, so the voting system does not need constant emissions to survive.\n\nExtremely early, and this is why I am risking accordingly.\n\nNFA, just a personal opinion.\n\n0x9EB09E63EBd711db46026697D10D9BCcF35Ad023",
+          "display_text_range": [
+            0,
+            1151
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                168,
+                173
+              ],
+              "original": "AERO"
+            },
+            {
+              "type": "symbol",
+              "indices": [
+                207,
+                210
+              ],
+              "original": "UP"
+            },
+            {
+              "type": "media",
+              "indices": [
+                274,
+                297
+              ],
+              "id": "2126671350643281920",
+              "display": "pic.x.com/IJ53feXjOD",
+              "original": "https://t.co/IJ53feXjOD",
+              "replacement": "https://x.com/DjGriffith/status/2126671437394006438/photo/1"
+            },
+            {
+              "type": "symbol",
+              "indices": [
+                832,
+                836
+              ],
+              "original": "PEG"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "DjGriffith",
+          "url": "https://x.com/DjGriffith",
+          "id": "1410650606251958272",
+          "followers": 10978,
+          "following": 318,
+          "likes": 24019,
+          "media_count": 4562,
+          "statuses": 14216,
+          "name": "DJ Griffith",
+          "description": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: http://t.me/palsai_bot\n• TG: https://t.me/Griffith_Microcap_Gems\n• Always NFA!",
+          "raw_description": {
+            "text": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: https://t.co/gHKJfWkcCJ\n• TG: https://t.co/pqAFER1En4\n• Always NFA!",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  84,
+                  107
+                ],
+                "original": "https://t.co/gHKJfWkcCJ",
+                "replacement": "http://t.me/palsai_bot",
+                "display": "t.me/palsai_bot"
+              },
+              {
+                "type": "url",
+                "indices": [
+                  114,
+                  137
+                ],
+                "original": "https://t.co/pqAFER1En4",
+                "replacement": "https://t.me/Griffith_Microcap_Gems",
+                "display": "t.me/Griffith_Micro…"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1410650606251958272/1725624240",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1814611485135454208/X20pNf42_200x200.jpg",
+          "joined": "Thu Jul 01 17:25:00 +0000 2021",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 7,
+        "reposts": 8,
+        "likes": 41,
+        "bookmarks": 10,
+        "quotes": 2,
+        "embed_card": "summary_large_image",
+        "created_at": "Sat Nov 28 13:35:56 +0000 2026",
+        "created_timestamp": 1795872956,
+        "possibly_sensitive": false,
+        "views": 7024,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2126671350643281920",
+              "url": "https://pbs.twimg.com/media/HYN0U2kX0AApXty.jpg?name=orig",
+              "width": 2160,
+              "height": 717
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2126671350643281920",
+              "url": "https://pbs.twimg.com/media/HYN0U2kX0AApXty.jpg?name=orig",
+              "width": 2160,
+              "height": 717
+            }
+          ]
+        },
+        "quote": {
+          "type": "tombstone",
+          "provider": "twitter",
+          "reason": "unavailable",
+          "message": "This post is unavailable",
+          "id": "2126622216540578142",
+          "url": "https://x.com/i/status/2126622216540578142"
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2126684683060609024",
+            "url": "https://pbs.twimg.com/media/HYOAc5sXgAAcHWE.jpg?name=orig",
+            "width": 2166,
+            "height": 721
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2126684683060609024",
+            "url": "https://pbs.twimg.com/media/HYOAc5sXgAAcHWE.jpg?name=orig",
+            "width": 2166,
+            "height": 721
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-29T11:46:08.756Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/DjGriffith/status/2126684774618075331",
+        "id": "2126684774618075331",
+        "text": "Everyone buys the price they deserve.\n\n$PEG is sending.\n\nElysium season?",
+        "raw_text": {
+          "text": "Everyone buys the price they deserve.\n\n$PEG is sending.\n\nElysium season? https://t.co/W0Gy1UGHQ5",
+          "display_text_range": [
+            0,
+            72
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                39,
+                43
+              ],
+              "original": "PEG"
+            },
+            {
+              "type": "media",
+              "indices": [
+                73,
+                96
+              ],
+              "id": "2126684683060609024",
+              "display": "pic.x.com/W0Gy1UGHQ5",
+              "original": "https://t.co/W0Gy1UGHQ5",
+              "replacement": "https://x.com/DjGriffith/status/2126684774618075331/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "DjGriffith",
+          "url": "https://x.com/DjGriffith",
+          "id": "1410650606251958272",
+          "followers": 10978,
+          "following": 318,
+          "likes": 24019,
+          "media_count": 4562,
+          "statuses": 14216,
+          "name": "DJ Griffith",
+          "description": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: http://t.me/palsai_bot\n• TG: https://t.me/Griffith_Microcap_Gems\n• Always NFA!",
+          "raw_description": {
+            "text": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: https://t.co/gHKJfWkcCJ\n• TG: https://t.co/pqAFER1En4\n• Always NFA!",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  84,
+                  107
+                ],
+                "original": "https://t.co/gHKJfWkcCJ",
+                "replacement": "http://t.me/palsai_bot",
+                "display": "t.me/palsai_bot"
+              },
+              {
+                "type": "url",
+                "indices": [
+                  114,
+                  137
+                ],
+                "original": "https://t.co/pqAFER1En4",
+                "replacement": "https://t.me/Griffith_Microcap_Gems",
+                "display": "t.me/Griffith_Micro…"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1410650606251958272/1725624240",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1814611485135454208/X20pNf42_200x200.jpg",
+          "joined": "Thu Jul 01 17:25:00 +0000 2021",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 2,
+        "reposts": 6,
+        "likes": 23,
+        "bookmarks": 0,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Sat Nov 28 14:28:56 +0000 2026",
+        "created_timestamp": 1795876136,
+        "possibly_sensitive": false,
+        "views": 3264,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2126684683060609024",
+              "url": "https://pbs.twimg.com/media/HYOAc5sXgAAcHWE.jpg?name=orig",
+              "width": 2166,
+              "height": 721
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2126684683060609024",
+              "url": "https://pbs.twimg.com/media/HYOAc5sXgAAcHWE.jpg?name=orig",
+              "width": 2166,
+              "height": 721
+            }
+          ]
+        },
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/DjGriffith/status/2126671437394006438",
+          "id": "2126671437394006438",
+          "text": "I might have found my very early bet on Elysium.\n\nIf you are bullish on any chain, you should be bidding on the native liquidity provider projects. \n\nWe have seen what $AERO became on Base, and we have seen $UP build a multimillion dollar valuation on Robinhood Chain.\n\nNow Kinetiq's Elysium has its own emerging ve(3,3) contender, Pegisium. \n\nThey published the addresses of their deployed Uniswap v4 PegHook, RateBook, VoteEscrow, Gauges and FeeRewards contracts, and the flagship kHYPE/HYPE pool uses a dynamic fee tied to Kinetiq's staking exchange rate. The fee goes up when arbitrageurs exploit a deviation from the reference price and stays cheap for ordinary swaps, which should make it a much better place for LPs.\n\nUnlike the traditional ve(3,3) models, Pegisium documents zero token emissions and zero rebasing. You lock $PEG for up to 52 weeks, vote for the liquidity allocation, and become eligible for protocol fees distributed in HYPE, so the voting system does not need constant emissions to survive.\n\nExtremely early, and this is why I am risking accordingly.\n\nNFA, just a personal opinion.\n\n0x9EB09E63EBd711db46026697D10D9BCcF35Ad023",
+          "raw_text": {
+            "text": "I might have found my very early bet on Elysium.\n\nIf you are bullish on any chain, you should be bidding on the native liquidity provider projects. \n\nWe have seen what $AERO became on Base, and we have seen $UP build a multimillion dollar valuation on Robinhood Chain.\n\nNow Kinetiq's Elysium has its own emerging ve(3,3) contender, Pegisium. \n\nThey published the addresses of their deployed Uniswap v4 PegHook, RateBook, VoteEscrow, Gauges and FeeRewards contracts, and the flagship kHYPE/HYPE pool uses a dynamic fee tied to Kinetiq's staking exchange rate. The fee goes up when arbitrageurs exploit a deviation from the reference price and stays cheap for ordinary swaps, which should make it a much better place for LPs.\n\nUnlike the traditional ve(3,3) models, Pegisium documents zero token emissions and zero rebasing. You lock $PEG for up to 52 weeks, vote for the liquidity allocation, and become eligible for protocol fees distributed in HYPE, so the voting system does not need constant emissions to survive.\n\nExtremely early, and this is why I am risking accordingly.\n\nNFA, just a personal opinion.\n\n0x9EB09E63EBd711db46026697D10D9BCcF35Ad023",
+            "display_text_range": [
+              0,
+              1151
+            ],
+            "facets": [
+              {
+                "type": "symbol",
+                "indices": [
+                  168,
+                  173
+                ],
+                "original": "AERO"
+              },
+              {
+                "type": "symbol",
+                "indices": [
+                  207,
+                  210
+                ],
+                "original": "UP"
+              },
+              {
+                "type": "media",
+                "indices": [
+                  274,
+                  297
+                ],
+                "id": "2126671350643281920",
+                "display": "pic.x.com/IJ53feXjOD",
+                "original": "https://t.co/IJ53feXjOD",
+                "replacement": "https://x.com/DjGriffith/status/2126671437394006438/photo/1"
+              },
+              {
+                "type": "symbol",
+                "indices": [
+                  832,
+                  836
+                ],
+                "original": "PEG"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "DjGriffith",
+            "url": "https://x.com/DjGriffith",
+            "id": "1410650606251958272",
+            "followers": 10978,
+            "following": 318,
+            "likes": 24019,
+            "media_count": 4562,
+            "statuses": 14216,
+            "name": "DJ Griffith",
+            "description": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: http://t.me/palsai_bot\n• TG: https://t.me/Griffith_Microcap_Gems\n• Always NFA!",
+            "raw_description": {
+              "text": "• Microcap utility coin enjoyer\n• Building the best research tool for onchain gems: https://t.co/gHKJfWkcCJ\n• TG: https://t.co/pqAFER1En4\n• Always NFA!",
+              "facets": [
+                {
+                  "type": "url",
+                  "indices": [
+                    84,
+                    107
+                  ],
+                  "original": "https://t.co/gHKJfWkcCJ",
+                  "replacement": "http://t.me/palsai_bot",
+                  "display": "t.me/palsai_bot"
+                },
+                {
+                  "type": "url",
+                  "indices": [
+                    114,
+                    137
+                  ],
+                  "original": "https://t.co/pqAFER1En4",
+                  "replacement": "https://t.me/Griffith_Microcap_Gems",
+                  "display": "t.me/Griffith_Micro…"
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1410650606251958272/1725624240",
+            "avatar_url": "https://pbs.twimg.com/profile_images/1814611485135454208/X20pNf42_200x200.jpg",
+            "joined": "Thu Jul 01 17:25:00 +0000 2021",
+            "protected": false,
+            "website": null,
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 7,
+          "reposts": 8,
+          "likes": 41,
+          "bookmarks": 10,
+          "quotes": 2,
+          "embed_card": "summary_large_image",
+          "created_at": "Sat Nov 28 13:35:56 +0000 2026",
+          "created_timestamp": 1795872956,
+          "possibly_sensitive": false,
+          "views": 7024,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2126671350643281920",
+                "url": "https://pbs.twimg.com/media/HYN0U2kX0AApXty.jpg?name=orig",
+                "width": 2160,
+                "height": 717
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2126671350643281920",
+                "url": "https://pbs.twimg.com/media/HYN0U2kX0AApXty.jpg?name=orig",
+                "width": 2160,
+                "height": 717
+              }
+            ]
+          },
+          "quote": {
+            "type": "tombstone",
+            "provider": "twitter",
+            "reason": "unavailable",
+            "message": "This post is unavailable",
+            "id": "2126622216540578142",
+            "url": "https://x.com/i/status/2126622216540578142"
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": {
+          "id": "1632180126099075077",
+          "name": "DeFi PANDA 🐼",
+          "screen_name": "DeFi_Paanda",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1632191928937725952/drp_0wBj_200x200.jpg",
+          "url": "https://x.com/DeFi_Paanda"
+        }
+      },
+      "tracked_account": "DeFi_Paanda",
+      "is_repost": true,
+      "post_type": "repost",
+      "repost_original_author": "DjGriffith"
     },
     {
       "tweet_id": "2126687628888346630",
