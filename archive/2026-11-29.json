@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "count": 28,
+  "count": 31,
   "tweets": [
     {
       "tweet_id": "2126849018303226196",
@@ -5631,6 +5631,494 @@
         "reposted_by": null
       },
       "tracked_account": "DaanCrypto",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127180826328637897",
+      "id": "2127180826328637897",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:20:04.000Z",
+      "created_timestamp": 1795994404000,
+      "text": "Holy shit",
+      "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+      "lang": "en",
+      "likes": 37,
+      "reposts": 2,
+      "quotes": 2,
+      "replies": 5,
+      "views": 8289,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/franzbruckhoff/status/2126472666718613584",
+        "id": "2126472666718613584",
+        "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+        "raw_text": {
+          "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+          "display_text_range": [
+            0,
+            1623
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "franzbruckhoff",
+          "url": "https://x.com/franzbruckhoff",
+          "id": "2017663830508081153",
+          "followers": 5227,
+          "following": 251,
+          "likes": 4489,
+          "media_count": 75,
+          "statuses": 2470,
+          "name": "Franz Bruckhoff",
+          "description": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+          "raw_description": {
+            "text": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+            "facets": []
+          },
+          "location": "in a bunker",
+          "banner_url": "https://pbs.twimg.com/profile_banners/2017663830508081153/1791970570",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_200x200.jpg",
+          "joined": "Sat Jan 31 18:19:00 +0000 2026",
+          "protected": false,
+          "website": {
+            "url": "https://fbx.io",
+            "display_url": "fbx.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 643,
+        "reposts": 1300,
+        "likes": 10762,
+        "bookmarks": 12623,
+        "quotes": 483,
+        "embed_card": "tweet",
+        "created_at": "Sat Nov 28 00:26:06 +0000 2026",
+        "created_timestamp": 1795825566,
+        "views": 3074638,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "tombstone",
+          "provider": "twitter",
+          "reason": "unavailable",
+          "message": "This post is unavailable",
+          "id": "2125947141730251005",
+          "url": "https://x.com/i/status/2125947141730251005"
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2127180821572259840",
+            "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+            "width": 1093,
+            "height": 389
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2127180821572259840",
+            "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+            "width": 1093,
+            "height": 389
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+        "id": "2127180826328637897",
+        "text": "Holy shit",
+        "raw_text": {
+          "text": "Holy shit https://t.co/3br8xVrpbE",
+          "display_text_range": [
+            0,
+            9
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                10,
+                33
+              ],
+              "id": "2127180821572259840",
+              "display": "pic.x.com/3br8xVrpbE",
+              "original": "https://t.co/3br8xVrpbE",
+              "replacement": "https://x.com/Alejandro_XBT/status/2127180826328637897/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 2,
+        "likes": 37,
+        "bookmarks": 14,
+        "quotes": 2,
+        "embed_card": "summary_large_image",
+        "created_at": "Sun Nov 29 23:20:04 +0000 2026",
+        "created_timestamp": 1795994404,
+        "possibly_sensitive": false,
+        "views": 8289,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2127180821572259840",
+              "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+              "width": 1093,
+              "height": 389
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2127180821572259840",
+              "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+              "width": 1093,
+              "height": 389
+            }
+          ]
+        },
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/franzbruckhoff/status/2126472666718613584",
+          "id": "2126472666718613584",
+          "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+          "raw_text": {
+            "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+            "display_text_range": [
+              0,
+              1623
+            ],
+            "facets": []
+          },
+          "author": {
+            "screen_name": "franzbruckhoff",
+            "url": "https://x.com/franzbruckhoff",
+            "id": "2017663830508081153",
+            "followers": 5227,
+            "following": 251,
+            "likes": 4489,
+            "media_count": 75,
+            "statuses": 2470,
+            "name": "Franz Bruckhoff",
+            "description": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+            "raw_description": {
+              "text": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+              "facets": []
+            },
+            "location": "in a bunker",
+            "banner_url": "https://pbs.twimg.com/profile_banners/2017663830508081153/1791970570",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_200x200.jpg",
+            "joined": "Sat Jan 31 18:19:00 +0000 2026",
+            "protected": false,
+            "website": {
+              "url": "https://fbx.io",
+              "display_url": "fbx.io"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 643,
+          "reposts": 1300,
+          "likes": 10762,
+          "bookmarks": 12623,
+          "quotes": 483,
+          "embed_card": "tweet",
+          "created_at": "Sat Nov 28 00:26:06 +0000 2026",
+          "created_timestamp": 1795825566,
+          "views": 3074638,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {},
+          "quote": {
+            "type": "tombstone",
+            "provider": "twitter",
+            "reason": "unavailable",
+            "message": "This post is unavailable",
+            "id": "2125947141730251005",
+            "url": "https://x.com/i/status/2125947141730251005"
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127181939199164886",
+      "id": "2127181939199164886",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:24:30.000Z",
+      "created_timestamp": 1795994670000,
+      "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+      "url": "https://x.com/Alejandro_XBT/status/2127181939199164886",
+      "lang": "en",
+      "likes": 145,
+      "reposts": 8,
+      "quotes": 1,
+      "replies": 29,
+      "views": 10995,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127181939199164886",
+        "id": "2127181939199164886",
+        "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+        "raw_text": {
+          "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+          "display_text_range": [
+            0,
+            110
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                106,
+                110
+              ],
+              "original": "BTC"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 29,
+        "reposts": 8,
+        "likes": 145,
+        "bookmarks": 17,
+        "quotes": 1,
+        "embed_card": "tweet",
+        "created_at": "Sun Nov 29 23:24:30 +0000 2026",
+        "created_timestamp": 1795994670,
+        "views": 10995,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127188459563405698",
+      "id": "2127188459563405698",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:50:24.000Z",
+      "created_timestamp": 1795996224000,
+      "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+      "url": "https://x.com/Alejandro_XBT/status/2127188459563405698",
+      "lang": "en",
+      "likes": 2,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 0,
+      "views": 1008,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127188459563405698",
+        "id": "2127188459563405698",
+        "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+        "raw_text": {
+          "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+          "display_text_range": [
+            0,
+            401
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2,
+        "bookmarks": 0,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Nov 29 23:50:24 +0000 2026",
+        "created_timestamp": 1795996224,
+        "views": 1008,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": {
+          "screen_name": "Alejandro_XBT",
+          "status": "2127180826328637897",
+          "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+          "profile_url": "https://x.com/Alejandro_XBT"
+        },
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
       "is_repost": false,
       "post_type": "original"
     }

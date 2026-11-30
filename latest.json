@@ -1,8 +1,631 @@
 {
-  "updated_at": "2026-11-29T20:22:29.518Z",
-  "latest_tweet_created_at": "2026-11-29T19:01:43.000Z",
+  "updated_at": "2026-11-30T02:09:24.597Z",
+  "latest_tweet_created_at": "2026-11-30T01:09:48.000Z",
   "count": 200,
   "tweets": [
+    {
+      "tweet_id": "2127208441714499799",
+      "id": "2127208441714499799",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-11-30T01:09:48.000Z",
+      "created_timestamp": 1796000988000,
+      "text": "Is this bullish or bearish?\n\n“Yes”",
+      "url": "https://x.com/SalsaTekila/status/2127208441714499799",
+      "lang": "en",
+      "likes": 21,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 6,
+      "views": 4104,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2127208435188203520",
+            "url": "https://pbs.twimg.com/media/HYVczSabgAACFyB.jpg?name=orig",
+            "width": 1206,
+            "height": 1637
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2127208435188203520",
+            "url": "https://pbs.twimg.com/media/HYVczSabgAACFyB.jpg?name=orig",
+            "width": 1206,
+            "height": 1637
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2127208441714499799",
+        "id": "2127208441714499799",
+        "text": "Is this bullish or bearish?\n\n“Yes”",
+        "raw_text": {
+          "text": "Is this bullish or bearish?\n\n“Yes” https://t.co/nbvMfIAusl",
+          "display_text_range": [
+            0,
+            34
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                35,
+                58
+              ],
+              "id": "2127208435188203520",
+              "display": "pic.x.com/nbvMfIAusl",
+              "original": "https://t.co/nbvMfIAusl",
+              "replacement": "https://x.com/SalsaTekila/status/2127208441714499799/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227709,
+          "following": 614,
+          "likes": 110448,
+          "media_count": 347,
+          "statuses": 2541,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 6,
+        "reposts": 0,
+        "likes": 21,
+        "bookmarks": 0,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Mon Nov 30 01:09:48 +0000 2026",
+        "created_timestamp": 1796000988,
+        "possibly_sensitive": false,
+        "views": 4104,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2127208435188203520",
+              "url": "https://pbs.twimg.com/media/HYVczSabgAACFyB.jpg?name=orig",
+              "width": 1206,
+              "height": 1637
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2127208435188203520",
+              "url": "https://pbs.twimg.com/media/HYVczSabgAACFyB.jpg?name=orig",
+              "width": 1206,
+              "height": 1637
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127188459563405698",
+      "id": "2127188459563405698",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:50:24.000Z",
+      "created_timestamp": 1795996224000,
+      "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+      "url": "https://x.com/Alejandro_XBT/status/2127188459563405698",
+      "lang": "en",
+      "likes": 2,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 0,
+      "views": 1008,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127188459563405698",
+        "id": "2127188459563405698",
+        "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+        "raw_text": {
+          "text": "There could be indirect consequences, such as market panic or vulnerabilities in custody systems and web infrastructure that still rely on RSA. However, the Bitcoin protocol itself would not be directly compromised by an RSA breakthrough.\n\nSo far, there is no publicly verified evidence of RSA-2048 being broken.\n\nBitcoin relies on elliptic-curve cryptography (secp256k1) and SHA-256, rather than RSA.",
+          "display_text_range": [
+            0,
+            401
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2,
+        "bookmarks": 0,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Nov 29 23:50:24 +0000 2026",
+        "created_timestamp": 1795996224,
+        "views": 1008,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": {
+          "screen_name": "Alejandro_XBT",
+          "status": "2127180826328637897",
+          "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+          "profile_url": "https://x.com/Alejandro_XBT"
+        },
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127181939199164886",
+      "id": "2127181939199164886",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:24:30.000Z",
+      "created_timestamp": 1795994670000,
+      "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+      "url": "https://x.com/Alejandro_XBT/status/2127181939199164886",
+      "lang": "en",
+      "likes": 145,
+      "reposts": 8,
+      "quotes": 1,
+      "replies": 29,
+      "views": 10995,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127181939199164886",
+        "id": "2127181939199164886",
+        "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+        "raw_text": {
+          "text": "I've got a really bad feeling about the market right now.\n\nI think we're about to see a massive sell-off. $BTC",
+          "display_text_range": [
+            0,
+            110
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                106,
+                110
+              ],
+              "original": "BTC"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 29,
+        "reposts": 8,
+        "likes": 145,
+        "bookmarks": 17,
+        "quotes": 1,
+        "embed_card": "tweet",
+        "created_at": "Sun Nov 29 23:24:30 +0000 2026",
+        "created_timestamp": 1795994670,
+        "views": 10995,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2127180826328637897",
+      "id": "2127180826328637897",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-11-29T23:20:04.000Z",
+      "created_timestamp": 1795994404000,
+      "text": "Holy shit",
+      "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+      "lang": "en",
+      "likes": 37,
+      "reposts": 2,
+      "quotes": 2,
+      "replies": 5,
+      "views": 8289,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/franzbruckhoff/status/2126472666718613584",
+        "id": "2126472666718613584",
+        "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+        "raw_text": {
+          "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+          "display_text_range": [
+            0,
+            1623
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "franzbruckhoff",
+          "url": "https://x.com/franzbruckhoff",
+          "id": "2017663830508081153",
+          "followers": 5227,
+          "following": 251,
+          "likes": 4489,
+          "media_count": 75,
+          "statuses": 2470,
+          "name": "Franz Bruckhoff",
+          "description": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+          "raw_description": {
+            "text": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+            "facets": []
+          },
+          "location": "in a bunker",
+          "banner_url": "https://pbs.twimg.com/profile_banners/2017663830508081153/1791970570",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_200x200.jpg",
+          "joined": "Sat Jan 31 18:19:00 +0000 2026",
+          "protected": false,
+          "website": {
+            "url": "https://fbx.io",
+            "display_url": "fbx.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 643,
+        "reposts": 1300,
+        "likes": 10762,
+        "bookmarks": 12623,
+        "quotes": 483,
+        "embed_card": "tweet",
+        "created_at": "Sat Nov 28 00:26:06 +0000 2026",
+        "created_timestamp": 1795825566,
+        "views": 3074638,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "tombstone",
+          "provider": "twitter",
+          "reason": "unavailable",
+          "message": "This post is unavailable",
+          "id": "2125947141730251005",
+          "url": "https://x.com/i/status/2125947141730251005"
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2127180821572259840",
+            "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+            "width": 1093,
+            "height": 389
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2127180821572259840",
+            "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+            "width": 1093,
+            "height": 389
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-11-30T02:09:24.597Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2127180826328637897",
+        "id": "2127180826328637897",
+        "text": "Holy shit",
+        "raw_text": {
+          "text": "Holy shit https://t.co/3br8xVrpbE",
+          "display_text_range": [
+            0,
+            9
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                10,
+                33
+              ],
+              "id": "2127180821572259840",
+              "display": "pic.x.com/3br8xVrpbE",
+              "original": "https://t.co/3br8xVrpbE",
+              "replacement": "https://x.com/Alejandro_XBT/status/2127180826328637897/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113216,
+          "following": 503,
+          "likes": 49294,
+          "media_count": 7298,
+          "statuses": 29134,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 2,
+        "likes": 37,
+        "bookmarks": 14,
+        "quotes": 2,
+        "embed_card": "summary_large_image",
+        "created_at": "Sun Nov 29 23:20:04 +0000 2026",
+        "created_timestamp": 1795994404,
+        "possibly_sensitive": false,
+        "views": 8289,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2127180821572259840",
+              "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+              "width": 1093,
+              "height": 389
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2127180821572259840",
+              "url": "https://pbs.twimg.com/media/HYVDr9rWkAAG3t3.jpg?name=orig",
+              "width": 1093,
+              "height": 389
+            }
+          ]
+        },
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/franzbruckhoff/status/2126472666718613584",
+          "id": "2126472666718613584",
+          "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+          "raw_text": {
+            "text": "Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA.\n\nHere are 10 ways how you can prepare, just in case you prefer to be paranoid:\n\n1) Replace all your RSA SSH keys with Ed25519.\n\n2) Strongly prefer TLS 1.3 with ECDSA certs.\n\n3) Do not send anything sensitive in RSA-encrypted email.\n\n4) If you can, use Signal for top secret communications.\n\n5) Where possible, switch to hybrid post-quantum encryption, specifically X25519 + ML-KEM, which is already deployed! \n\n6) Don't trust RSA auth signatures, they might get forged.\n\n7) Rotate RSA-transmitted secrets where no forward secrecy was used, because they'll be retroactively vulnerable to any break of RSA.\n\n8) Disable RSA SSH host keys as well as user keys.\n\n9) Treat RSA-signed software updates and tokens like JWTs as untrusted.\n\n10) Scan the trust chains of your ECDSA certificates for RSA-signed certs or RSA CA keys, and if you find any, migrate to a purely ECC-based trust chain.\n\nBitcoin isn't affected by any breach of RSA because it uses secp256k1 elliptic-curve + SHA-256 hashing.\n\nAnything AES encrypted wouldn't be affected, so AES-encrypted hard drives and password manager vaults should remain safe.\n\nWhatsApp and Signal encryption of messages should be fine too, because they rely on elliptic-curve key agreement, AES-256 for message encryption and HMAC-SHA256 for message auth. Signal is a bit safer because it already uses post-quantum cryptography for its keys (CRYSTALS-Kyber-1024 + ML-KEM-768, very cool stuff).\n\nDo I do all that stuff? No, not yet. But my situational awareness parameter is set DBL_MAX.",
+            "display_text_range": [
+              0,
+              1623
+            ],
+            "facets": []
+          },
+          "author": {
+            "screen_name": "franzbruckhoff",
+            "url": "https://x.com/franzbruckhoff",
+            "id": "2017663830508081153",
+            "followers": 5227,
+            "following": 251,
+            "likes": 4489,
+            "media_count": 75,
+            "statuses": 2470,
+            "name": "Franz Bruckhoff",
+            "description": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+            "raw_description": {
+              "text": "Shipped 7 iOS chart hits • 5M users • $40k peak MRR\nBuilding big things with AI while exploring what its breakthroughs mean for us",
+              "facets": []
+            },
+            "location": "in a bunker",
+            "banner_url": "https://pbs.twimg.com/profile_banners/2017663830508081153/1791970570",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_200x200.jpg",
+            "joined": "Sat Jan 31 18:19:00 +0000 2026",
+            "protected": false,
+            "website": {
+              "url": "https://fbx.io",
+              "display_url": "fbx.io"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 643,
+          "reposts": 1300,
+          "likes": 10762,
+          "bookmarks": 12623,
+          "quotes": 483,
+          "embed_card": "tweet",
+          "created_at": "Sat Nov 28 00:26:06 +0000 2026",
+          "created_timestamp": 1795825566,
+          "views": 3074638,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {},
+          "quote": {
+            "type": "tombstone",
+            "provider": "twitter",
+            "reason": "unavailable",
+            "message": "This post is unavailable",
+            "id": "2125947141730251005",
+            "url": "https://x.com/i/status/2125947141730251005"
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
     {
       "tweet_id": "2127115810128941281",
       "id": "2127115810128941281",
@@ -35237,410 +35860,6 @@
         "reposted_by": null
       },
       "tracked_account": "CryptoKid",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2125425022030553367",
-      "id": "2125425022030553367",
-      "author": {
-        "screen_name": "SalsaTekila",
-        "name": "SalsaTekila"
-      },
-      "created_at": "2026-11-25T03:03:08.000Z",
-      "created_timestamp": 1795575788000,
-      "text": "I know I can trade profitably. I know what an edge looks like. The problem is how rare the truly clear trades are. Maybe 10 per year.\n\nThen there are about 100 \"not bad, not great\" bets in between. In pure EV terms, taking them is correct if sizing is perfect.\n\nBut I am human. Greed, bad sizing, the urge to gamble. Almost all of my mistakes come from allowing myself to take those middle trades.\n\nSo what's left is at best 10 trades a year and long stretches of patient waiting. Being only a trader is not enough to fill the time in between.",
-      "url": "https://x.com/SalsaTekila/status/2125425022030553367",
-      "lang": "en",
-      "likes": 238,
-      "reposts": 7,
-      "quotes": 3,
-      "replies": 25,
-      "views": 13737,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-11-25T10:21:55.570Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/SalsaTekila/status/2125425022030553367",
-        "id": "2125425022030553367",
-        "text": "I know I can trade profitably. I know what an edge looks like. The problem is how rare the truly clear trades are. Maybe 10 per year.\n\nThen there are about 100 \"not bad, not great\" bets in between. In pure EV terms, taking them is correct if sizing is perfect.\n\nBut I am human. Greed, bad sizing, the urge to gamble. Almost all of my mistakes come from allowing myself to take those middle trades.\n\nSo what's left is at best 10 trades a year and long stretches of patient waiting. Being only a trader is not enough to fill the time in between.",
-        "raw_text": {
-          "text": "I know I can trade profitably. I know what an edge looks like. The problem is how rare the truly clear trades are. Maybe 10 per year.\n\nThen there are about 100 \"not bad, not great\" bets in between. In pure EV terms, taking them is correct if sizing is perfect.\n\nBut I am human. Greed, bad sizing, the urge to gamble. Almost all of my mistakes come from allowing myself to take those middle trades.\n\nSo what's left is at best 10 trades a year and long stretches of patient waiting. Being only a trader is not enough to fill the time in between.",
-          "display_text_range": [
-            0,
-            543
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "SalsaTekila",
-          "url": "https://x.com/SalsaTekila",
-          "id": "1566114613",
-          "followers": 227800,
-          "following": 614,
-          "likes": 110475,
-          "media_count": 344,
-          "statuses": 2517,
-          "name": "SalsaTekila",
-          "description": "washed bitcoin hodler",
-          "raw_description": {
-            "text": "washed bitcoin hodler",
-            "facets": []
-          },
-          "location": "Sombrero",
-          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
-          "joined": "Wed Jul 03 15:53:22 +0000 2013",
-          "protected": false,
-          "website": null,
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 25,
-        "reposts": 7,
-        "likes": 238,
-        "bookmarks": 31,
-        "quotes": 3,
-        "embed_card": "tweet",
-        "created_at": "Wed Nov 25 03:03:08 +0000 2026",
-        "created_timestamp": 1795575788,
-        "views": 13737,
-        "is_note_tweet": true,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "SalsaTekila",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2125424025535168535",
-      "id": "2125424025535168535",
-      "author": {
-        "screen_name": "SalsaTekila",
-        "name": "SalsaTekila"
-      },
-      "created_at": "2026-11-25T02:59:10.000Z",
-      "created_timestamp": 1795575550000,
-      "text": "Much cleaner quantum roadmap within 6 months: ~70%\n\nSoft fork + clear activation path by end of 2028: ~75%\n\nAI finding a practical classical break of ECDSA on exposed keys in the next 2 years: sub 1%\n\nAsk your favorite frontier AI if you don't believe me.\n\nHODL bitcoin:native",
-      "url": "https://x.com/SalsaTekila/status/2125424025535168535",
-      "lang": "en",
-      "likes": 123,
-      "reposts": 3,
-      "quotes": 0,
-      "replies": 15,
-      "views": 14113,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-11-25T10:21:55.570Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/SalsaTekila/status/2125424025535168535",
-        "id": "2125424025535168535",
-        "text": "Much cleaner quantum roadmap within 6 months: ~70%\n\nSoft fork + clear activation path by end of 2028: ~75%\n\nAI finding a practical classical break of ECDSA on exposed keys in the next 2 years: sub 1%\n\nAsk your favorite frontier AI if you don't believe me.\n\nHODL bitcoin:native",
-        "raw_text": {
-          "text": "Much cleaner quantum roadmap within 6 months: ~70%\n\nSoft fork + clear activation path by end of 2028: ~75%\n\nAI finding a practical classical break of ECDSA on exposed keys in the next 2 years: sub 1%\n\nAsk your favorite frontier AI if you don't believe me.\n\nHODL bitcoin:native",
-          "display_text_range": [
-            0,
-            276
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "SalsaTekila",
-          "url": "https://x.com/SalsaTekila",
-          "id": "1566114613",
-          "followers": 227800,
-          "following": 614,
-          "likes": 110475,
-          "media_count": 344,
-          "statuses": 2517,
-          "name": "SalsaTekila",
-          "description": "washed bitcoin hodler",
-          "raw_description": {
-            "text": "washed bitcoin hodler",
-            "facets": []
-          },
-          "location": "Sombrero",
-          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
-          "joined": "Wed Jul 03 15:53:22 +0000 2013",
-          "protected": false,
-          "website": null,
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 15,
-        "reposts": 3,
-        "likes": 123,
-        "bookmarks": 10,
-        "quotes": 0,
-        "embed_card": "tweet",
-        "created_at": "Wed Nov 25 02:59:10 +0000 2026",
-        "created_timestamp": 1795575550,
-        "views": 14113,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "SalsaTekila",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2125394120596468152",
-      "id": "2125394120596468152",
-      "author": {
-        "screen_name": "DonAlt",
-        "name": "DonAlt"
-      },
-      "created_at": "2026-11-25T01:00:20.000Z",
-      "created_timestamp": 1795568420000,
-      "text": "$BTC \n\nA close below the green box ($66k) would be a bad look\nYes $58k is support but it's been tested too much for my liking to go for it one more time on a closing basis \n\nOne more week to make this not look kinda scuffed\nNeeds to send quite a bit into the close\nGib please?",
-      "url": "https://x.com/DonAlt/status/2125394120596468152",
-      "lang": "en",
-      "likes": 296,
-      "reposts": 9,
-      "quotes": 0,
-      "replies": 46,
-      "views": 19856,
-      "quote": null,
-      "media": {
-        "all": [
-          {
-            "type": "photo",
-            "id": "2125393554994548736",
-            "url": "https://pbs.twimg.com/media/HX7qLW1a0AATYr3.png?name=orig",
-            "width": 3713,
-            "height": 1970
-          }
-        ],
-        "photos": [
-          {
-            "type": "photo",
-            "id": "2125393554994548736",
-            "url": "https://pbs.twimg.com/media/HX7qLW1a0AATYr3.png?name=orig",
-            "width": 3713,
-            "height": 1970
-          }
-        ],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-11-25T01:31:57.239Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/DonAlt/status/2125394120596468152",
-        "id": "2125394120596468152",
-        "text": "$BTC \n\nA close below the green box ($66k) would be a bad look\nYes $58k is support but it's been tested too much for my liking to go for it one more time on a closing basis \n\nOne more week to make this not look kinda scuffed\nNeeds to send quite a bit into the close\nGib please?",
-        "raw_text": {
-          "text": "$BTC \n\nA close below the green box ($66k) would be a bad look\nYes $58k is support but it's been tested too much for my liking to go for it one more time on a closing basis \n\nOne more week to make this not look kinda scuffed\nNeeds to send quite a bit into the close\nGib please? https://t.co/ROiuU7kuT4",
-          "display_text_range": [
-            0,
-            276
-          ],
-          "facets": [
-            {
-              "type": "symbol",
-              "indices": [
-                0,
-                4
-              ],
-              "original": "BTC"
-            },
-            {
-              "type": "media",
-              "indices": [
-                277,
-                300
-              ],
-              "id": "2125393554994548736",
-              "display": "pic.x.com/ROiuU7kuT4",
-              "original": "https://t.co/ROiuU7kuT4",
-              "replacement": "https://x.com/DonAlt/status/2125394120596468152/photo/1"
-            }
-          ]
-        },
-        "author": {
-          "screen_name": "DonAlt",
-          "url": "https://x.com/DonAlt",
-          "id": "878219545785372673",
-          "followers": 795508,
-          "following": 528,
-          "likes": 31690,
-          "media_count": 5986,
-          "statuses": 39886,
-          "name": "DonAlt",
-          "description": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-          "raw_description": {
-            "text": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-            "facets": []
-          },
-          "location": "Pond",
-          "banner_url": "https://pbs.twimg.com/profile_banners/878219545785372673/1561981385",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1805463878471417857/hXKyF93b_200x200.png",
-          "joined": "Fri Jun 23 11:53:51 +0000 2017",
-          "protected": false,
-          "website": {
-            "url": "https://youtube.com/c/TechnicalRoundup",
-            "display_url": "youtube.com/c/TechnicalRou…"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 46,
-        "reposts": 9,
-        "likes": 296,
-        "bookmarks": 43,
-        "quotes": 0,
-        "embed_card": "summary_large_image",
-        "created_at": "Wed Nov 25 01:00:20 +0000 2026",
-        "created_timestamp": 1795568420,
-        "possibly_sensitive": false,
-        "views": 19856,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {
-          "all": [
-            {
-              "type": "photo",
-              "id": "2125393554994548736",
-              "url": "https://pbs.twimg.com/media/HX7qLW1a0AATYr3.png?name=orig",
-              "width": 3713,
-              "height": 1970
-            }
-          ],
-          "photos": [
-            {
-              "type": "photo",
-              "id": "2125393554994548736",
-              "url": "https://pbs.twimg.com/media/HX7qLW1a0AATYr3.png?name=orig",
-              "width": 3713,
-              "height": 1970
-            }
-          ]
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "DonAlt",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2125393162743214442",
-      "id": "2125393162743214442",
-      "author": {
-        "screen_name": "SalsaTekila",
-        "name": "SalsaTekila"
-      },
-      "created_at": "2026-11-25T00:56:32.000Z",
-      "created_timestamp": 1795568192000,
-      "text": "BTC looks like that heavy boulder in the philosophical depiction except the mountain is steeper",
-      "url": "https://x.com/SalsaTekila/status/2125393162743214442",
-      "lang": "en",
-      "likes": 19,
-      "reposts": 0,
-      "quotes": 0,
-      "replies": 4,
-      "views": 2554,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-11-25T01:31:57.239Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/SalsaTekila/status/2125393162743214442",
-        "id": "2125393162743214442",
-        "text": "BTC looks like that heavy boulder in the philosophical depiction except the mountain is steeper",
-        "raw_text": {
-          "text": "BTC looks like that heavy boulder in the philosophical depiction except the mountain is steeper",
-          "display_text_range": [
-            0,
-            95
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "SalsaTekila",
-          "url": "https://x.com/SalsaTekila",
-          "id": "1566114613",
-          "followers": 227799,
-          "following": 614,
-          "likes": 110474,
-          "media_count": 343,
-          "statuses": 2506,
-          "name": "SalsaTekila",
-          "description": "washed bitcoin hodler",
-          "raw_description": {
-            "text": "washed bitcoin hodler",
-            "facets": []
-          },
-          "location": "Sombrero",
-          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
-          "joined": "Wed Jul 03 15:53:22 +0000 2013",
-          "protected": false,
-          "website": null,
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 4,
-        "reposts": 0,
-        "likes": 19,
-        "bookmarks": 1,
-        "quotes": 0,
-        "embed_card": "tweet",
-        "created_at": "Wed Nov 25 00:56:32 +0000 2026",
-        "created_timestamp": 1795568192,
-        "views": 2554,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "SalsaTekila",
       "is_repost": false,
       "post_type": "original"
     }
