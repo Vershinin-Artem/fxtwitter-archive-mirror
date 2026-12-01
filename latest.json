@@ -1,8 +1,164 @@
 {
-  "updated_at": "2026-12-01T03:01:28.207Z",
-  "latest_tweet_created_at": "2026-11-30T19:42:37.000Z",
+  "updated_at": "2026-12-01T20:48:59.967Z",
+  "latest_tweet_created_at": "2026-12-01T12:58:16.000Z",
   "count": 200,
   "tweets": [
+    {
+      "tweet_id": "2127749118533796348",
+      "id": "2127749118533796348",
+      "author": {
+        "screen_name": "inmortalcrypto",
+        "name": "Inmortal"
+      },
+      "created_at": "2026-12-01T12:58:16.000Z",
+      "created_timestamp": 1796129896000,
+      "text": "Watching, without saying a word\n\n$HYPE",
+      "url": "https://x.com/inmortalcrypto/status/2127749118533796348",
+      "lang": "en",
+      "likes": 224,
+      "reposts": 7,
+      "quotes": 1,
+      "replies": 21,
+      "views": 20542,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2127748856272044032",
+            "url": "https://pbs.twimg.com/media/HYdIT71WwAAANFk.jpg?name=orig",
+            "width": 2475,
+            "height": 1311
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2127748856272044032",
+            "url": "https://pbs.twimg.com/media/HYdIT71WwAAANFk.jpg?name=orig",
+            "width": 2475,
+            "height": 1311
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-01T20:48:59.967Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/inmortalcrypto/status/2127749118533796348",
+        "id": "2127749118533796348",
+        "text": "Watching, without saying a word\n\n$HYPE",
+        "raw_text": {
+          "text": "Watching, without saying a word\n\n$HYPE https://t.co/LwQlLX12bW",
+          "display_text_range": [
+            0,
+            38
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                33,
+                38
+              ],
+              "original": "HYPE"
+            },
+            {
+              "type": "media",
+              "indices": [
+                39,
+                62
+              ],
+              "id": "2127748856272044032",
+              "display": "pic.x.com/LwQlLX12bW",
+              "original": "https://t.co/LwQlLX12bW",
+              "replacement": "https://x.com/inmortalcrypto/status/2127749118533796348/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "inmortalcrypto",
+          "url": "https://x.com/inmortalcrypto",
+          "id": "571771109",
+          "followers": 231100,
+          "following": 214,
+          "likes": 32019,
+          "media_count": 5891,
+          "statuses": 13484,
+          "name": "Inmortal",
+          "description": "| Being the best at something is a very rare thing, dont squander that potential\n| Building @simetriagroup",
+          "raw_description": {
+            "text": "| Being the best at something is a very rare thing, dont squander that potential\n| Building @simetriagroup",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  92,
+                  106
+                ],
+                "original": "simetriagroup",
+                "id": ""
+              }
+            ]
+          },
+          "location": "Not financial advice",
+          "banner_url": "https://pbs.twimg.com/profile_banners/571771109/1676226998",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1623149338741379074/RGmfMugt_200x200.jpg",
+          "joined": "Sat May 05 14:03:05 +0000 2012",
+          "protected": false,
+          "website": {
+            "url": "https://t.me/InmortalTA",
+            "display_url": "t.me/InmortalTA"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 21,
+        "reposts": 7,
+        "likes": 224,
+        "bookmarks": 12,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Tue Dec 01 12:58:16 +0000 2026",
+        "created_timestamp": 1796129896,
+        "possibly_sensitive": false,
+        "views": 20542,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2127748856272044032",
+              "url": "https://pbs.twimg.com/media/HYdIT71WwAAANFk.jpg?name=orig",
+              "width": 2475,
+              "height": 1311
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2127748856272044032",
+              "url": "https://pbs.twimg.com/media/HYdIT71WwAAANFk.jpg?name=orig",
+              "width": 2475,
+              "height": 1311
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "inmortalcrypto",
+      "is_repost": false,
+      "post_type": "original"
+    },
     {
       "tweet_id": "2127488492074574118",
       "id": "2127488492074574118",
@@ -36937,144 +37093,6 @@
         "reposted_by": null
       },
       "tracked_account": "DaanCrypto",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2125598951164579900",
-      "id": "2125598951164579900",
-      "author": {
-        "screen_name": "TedPillows",
-        "name": "Ted"
-      },
-      "created_at": "2026-11-25T14:34:16.000Z",
-      "created_timestamp": 1795617256000,
-      "text": "$1,700,000,000,000 wiped out from the US stock at market open.\n\nPure Insanity.",
-      "url": "https://x.com/TedPillows/status/2125598951164579900",
-      "lang": "en",
-      "likes": 866,
-      "reposts": 67,
-      "quotes": 10,
-      "replies": 82,
-      "views": 33249,
-      "quote": null,
-      "media": {
-        "all": [
-          {
-            "type": "photo",
-            "id": "2125598858457567232",
-            "url": "https://pbs.twimg.com/media/HX-k5l1W0AAyRmT.jpg?name=orig",
-            "width": 1315,
-            "height": 642
-          }
-        ],
-        "photos": [
-          {
-            "type": "photo",
-            "id": "2125598858457567232",
-            "url": "https://pbs.twimg.com/media/HX-k5l1W0AAyRmT.jpg?name=orig",
-            "width": 1315,
-            "height": 642
-          }
-        ],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-11-25T20:06:01.880Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/TedPillows/status/2125598951164579900",
-        "id": "2125598951164579900",
-        "text": "$1,700,000,000,000 wiped out from the US stock at market open.\n\nPure Insanity.",
-        "raw_text": {
-          "text": "$1,700,000,000,000 wiped out from the US stock at market open.\n\nPure Insanity. https://t.co/TO00KJynEp",
-          "display_text_range": [
-            0,
-            78
-          ],
-          "facets": [
-            {
-              "type": "media",
-              "indices": [
-                79,
-                102
-              ],
-              "id": "2125598858457567232",
-              "display": "pic.x.com/TO00KJynEp",
-              "original": "https://t.co/TO00KJynEp",
-              "replacement": "https://x.com/TedPillows/status/2125598951164579900/photo/1"
-            }
-          ]
-        },
-        "author": {
-          "screen_name": "TedPillows",
-          "url": "https://x.com/TedPillows",
-          "id": "3222562058",
-          "followers": 325142,
-          "following": 17025,
-          "likes": 374694,
-          "media_count": 11694,
-          "statuses": 249685,
-          "name": "Ted",
-          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
-          "raw_description": {
-            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
-            "facets": []
-          },
-          "location": "",
-          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
-          "joined": "Thu May 21 18:01:13 +0000 2015",
-          "protected": false,
-          "website": {
-            "url": "https://tedpillows.substack.com/",
-            "display_url": "tedpillows.substack.com"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 82,
-        "reposts": 67,
-        "likes": 866,
-        "bookmarks": 19,
-        "quotes": 10,
-        "embed_card": "summary_large_image",
-        "created_at": "Wed Nov 25 14:34:16 +0000 2026",
-        "created_timestamp": 1795617256,
-        "possibly_sensitive": false,
-        "views": 33249,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {
-          "all": [
-            {
-              "type": "photo",
-              "id": "2125598858457567232",
-              "url": "https://pbs.twimg.com/media/HX-k5l1W0AAyRmT.jpg?name=orig",
-              "width": 1315,
-              "height": 642
-            }
-          ],
-          "photos": [
-            {
-              "type": "photo",
-              "id": "2125598858457567232",
-              "url": "https://pbs.twimg.com/media/HX-k5l1W0AAyRmT.jpg?name=orig",
-              "width": 1315,
-              "height": 642
-            }
-          ]
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "TedPillows",
       "is_repost": false,
       "post_type": "original"
     }
