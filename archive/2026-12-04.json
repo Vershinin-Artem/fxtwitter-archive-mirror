@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "count": 16,
+  "count": 42,
   "tweets": [
     {
       "tweet_id": "2128674497087918549",
@@ -2526,6 +2526,4328 @@
         "lang": "en",
         "replying_to": null,
         "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128790151614906747",
+      "id": "2128790151614906747",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T09:54:57.000Z",
+      "created_timestamp": 1796378097000,
+      "text": "$ETH swept the liquidity below $1,500 and then buyers stepped in.\n\nEthereum has held up better than Bitcoin, which is a good sign.\n\nAs long as ETH weekly close is above $1,400-$1,500 zone, it's alright.",
+      "url": "https://x.com/TedPillows/status/2128790151614906747",
+      "lang": "en",
+      "likes": 418,
+      "reposts": 25,
+      "quotes": 4,
+      "replies": 52,
+      "views": 32236,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128789988695519232",
+            "url": "https://pbs.twimg.com/media/HYr7N0WasAAt9n4.jpg?name=orig",
+            "width": 1759,
+            "height": 1793
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128789988695519232",
+            "url": "https://pbs.twimg.com/media/HYr7N0WasAAt9n4.jpg?name=orig",
+            "width": 1759,
+            "height": 1793
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128790151614906747",
+        "id": "2128790151614906747",
+        "text": "$ETH swept the liquidity below $1,500 and then buyers stepped in.\n\nEthereum has held up better than Bitcoin, which is a good sign.\n\nAs long as ETH weekly close is above $1,400-$1,500 zone, it's alright.",
+        "raw_text": {
+          "text": "$ETH swept the liquidity below $1,500 and then buyers stepped in.\n\nEthereum has held up better than Bitcoin, which is a good sign.\n\nAs long as ETH weekly close is above $1,400-$1,500 zone, it's alright. https://t.co/hsbG2KxmPG",
+          "display_text_range": [
+            0,
+            202
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                0,
+                4
+              ],
+              "original": "ETH"
+            },
+            {
+              "type": "media",
+              "indices": [
+                203,
+                226
+              ],
+              "id": "2128789988695519232",
+              "display": "pic.x.com/hsbG2KxmPG",
+              "original": "https://t.co/hsbG2KxmPG",
+              "replacement": "https://x.com/TedPillows/status/2128790151614906747/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 52,
+        "reposts": 25,
+        "likes": 418,
+        "bookmarks": 9,
+        "quotes": 4,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 09:54:57 +0000 2026",
+        "created_timestamp": 1796378097,
+        "possibly_sensitive": false,
+        "views": 32236,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128789988695519232",
+              "url": "https://pbs.twimg.com/media/HYr7N0WasAAt9n4.jpg?name=orig",
+              "width": 1759,
+              "height": 1793
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128789988695519232",
+              "url": "https://pbs.twimg.com/media/HYr7N0WasAAt9n4.jpg?name=orig",
+              "width": 1759,
+              "height": 1793
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128793937338884105",
+      "id": "2128793937338884105",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T10:10:00.000Z",
+      "created_timestamp": 1796379000000,
+      "text": "Bitcoin is now at its macro support.\n\nThis is a zone that should trigger buying from large whales.",
+      "url": "https://x.com/TedPillows/status/2128793937338884105",
+      "lang": "en",
+      "likes": 1236,
+      "reposts": 136,
+      "quotes": 7,
+      "replies": 282,
+      "views": 90527,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128790242786488320",
+            "url": "https://pbs.twimg.com/media/HYr7cm6bMAAYPyg.png?name=orig",
+            "width": 1791,
+            "height": 1928
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128790242786488320",
+            "url": "https://pbs.twimg.com/media/HYr7cm6bMAAYPyg.png?name=orig",
+            "width": 1791,
+            "height": 1928
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128793937338884105",
+        "id": "2128793937338884105",
+        "text": "Bitcoin is now at its macro support.\n\nThis is a zone that should trigger buying from large whales.",
+        "raw_text": {
+          "text": "Bitcoin is now at its macro support.\n\nThis is a zone that should trigger buying from large whales. https://t.co/5FLxA6NhzJ",
+          "display_text_range": [
+            0,
+            98
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                99,
+                122
+              ],
+              "id": "2128790242786488320",
+              "display": "pic.x.com/5FLxA6NhzJ",
+              "original": "https://t.co/5FLxA6NhzJ",
+              "replacement": "https://x.com/TedPillows/status/2128793937338884105/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 282,
+        "reposts": 136,
+        "likes": 1236,
+        "bookmarks": 55,
+        "quotes": 7,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 10:10:00 +0000 2026",
+        "created_timestamp": 1796379000,
+        "possibly_sensitive": false,
+        "views": 90527,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128790242786488320",
+              "url": "https://pbs.twimg.com/media/HYr7cm6bMAAYPyg.png?name=orig",
+              "width": 1791,
+              "height": 1928
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128790242786488320",
+              "url": "https://pbs.twimg.com/media/HYr7cm6bMAAYPyg.png?name=orig",
+              "width": 1791,
+              "height": 1928
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128794263832207443",
+      "id": "2128794263832207443",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T10:11:18.000Z",
+      "created_timestamp": 1796379078000,
+      "text": "We're approaching the blue zone.\n\nNot listening to my warnings is costing a lot of people a lot of money.\n\nThe next steps will be shared exclusively with the Alpha Doctrine community in my monthly market report.\n\nHope you understand.",
+      "url": "https://x.com/Alejandro_XBT/status/2128794263832207443",
+      "lang": "en",
+      "likes": 82,
+      "reposts": 9,
+      "quotes": 0,
+      "replies": 5,
+      "views": 11692,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2103845643630358807",
+        "id": "2103845643630358807",
+        "text": "Now that everyone assumes the bull market is back, this is exactly where I expect $BTC to turn.\n\nHope has returned.\n\nConfidence is back.\n\nPeople think the worst is over.\n\nThat’s usually when the market does the most damage.\n\nIf I’m right, the next move will break a lot of people’s expectations.\n\nThe pain will be massive.",
+        "raw_text": {
+          "text": "Now that everyone assumes the bull market is back, this is exactly where I expect $BTC to turn.\n\nHope has returned.\n\nConfidence is back.\n\nPeople think the worst is over.\n\nThat’s usually when the market does the most damage.\n\nIf I’m right, the next move will break a lot of people’s expectations.\n\nThe pain will be massive.",
+          "display_text_range": [
+            0,
+            322
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                82,
+                86
+              ],
+              "original": "BTC"
+            },
+            {
+              "type": "media",
+              "indices": [
+                273,
+                296
+              ],
+              "id": "2103845292420337664",
+              "display": "pic.x.com/ZNNcqgFHVu",
+              "original": "https://t.co/ZNNcqgFHVu",
+              "replacement": "https://x.com/Alejandro_XBT/status/2103845643630358807/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 381,
+        "reposts": 81,
+        "likes": 990,
+        "bookmarks": 330,
+        "quotes": 27,
+        "embed_card": "summary_large_image",
+        "created_at": "Sat Sep 26 13:54:23 +0000 2026",
+        "created_timestamp": 1790430863,
+        "possibly_sensitive": false,
+        "views": 374086,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2103845292420337664",
+              "url": "https://pbs.twimg.com/media/HTJcJZUXkAAd4OS.jpg?name=orig",
+              "width": 1979,
+              "height": 1230
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2103845292420337664",
+              "url": "https://pbs.twimg.com/media/HTJcJZUXkAAd4OS.jpg?name=orig",
+              "width": 1979,
+              "height": 1230
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128793753213112320",
+            "url": "https://pbs.twimg.com/media/HYr-o8RWkAAbRPj.jpg?name=orig",
+            "width": 2023,
+            "height": 1228
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128793753213112320",
+            "url": "https://pbs.twimg.com/media/HYr-o8RWkAAbRPj.jpg?name=orig",
+            "width": 2023,
+            "height": 1228
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128794263832207443",
+        "id": "2128794263832207443",
+        "text": "We're approaching the blue zone.\n\nNot listening to my warnings is costing a lot of people a lot of money.\n\nThe next steps will be shared exclusively with the Alpha Doctrine community in my monthly market report.\n\nHope you understand.",
+        "raw_text": {
+          "text": "We're approaching the blue zone.\n\nNot listening to my warnings is costing a lot of people a lot of money.\n\nThe next steps will be shared exclusively with the Alpha Doctrine community in my monthly market report.\n\nHope you understand. https://t.co/OxaNZrVCiP",
+          "display_text_range": [
+            0,
+            233
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                234,
+                257
+              ],
+              "id": "2128793753213112320",
+              "display": "pic.x.com/OxaNZrVCiP",
+              "original": "https://t.co/OxaNZrVCiP",
+              "replacement": "https://x.com/Alejandro_XBT/status/2128794263832207443/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 9,
+        "likes": 82,
+        "bookmarks": 11,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 10:11:18 +0000 2026",
+        "created_timestamp": 1796379078,
+        "possibly_sensitive": false,
+        "views": 11692,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128793753213112320",
+              "url": "https://pbs.twimg.com/media/HYr-o8RWkAAbRPj.jpg?name=orig",
+              "width": 2023,
+              "height": 1228
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128793753213112320",
+              "url": "https://pbs.twimg.com/media/HYr-o8RWkAAbRPj.jpg?name=orig",
+              "width": 2023,
+              "height": 1228
+            }
+          ]
+        },
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/Alejandro_XBT/status/2103845643630358807",
+          "id": "2103845643630358807",
+          "text": "Now that everyone assumes the bull market is back, this is exactly where I expect $BTC to turn.\n\nHope has returned.\n\nConfidence is back.\n\nPeople think the worst is over.\n\nThat’s usually when the market does the most damage.\n\nIf I’m right, the next move will break a lot of people’s expectations.\n\nThe pain will be massive.",
+          "raw_text": {
+            "text": "Now that everyone assumes the bull market is back, this is exactly where I expect $BTC to turn.\n\nHope has returned.\n\nConfidence is back.\n\nPeople think the worst is over.\n\nThat’s usually when the market does the most damage.\n\nIf I’m right, the next move will break a lot of people’s expectations.\n\nThe pain will be massive.",
+            "display_text_range": [
+              0,
+              322
+            ],
+            "facets": [
+              {
+                "type": "symbol",
+                "indices": [
+                  82,
+                  86
+                ],
+                "original": "BTC"
+              },
+              {
+                "type": "media",
+                "indices": [
+                  273,
+                  296
+                ],
+                "id": "2103845292420337664",
+                "display": "pic.x.com/ZNNcqgFHVu",
+                "original": "https://t.co/ZNNcqgFHVu",
+                "replacement": "https://x.com/Alejandro_XBT/status/2103845643630358807/photo/1"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "Alejandro_XBT",
+            "url": "https://x.com/Alejandro_XBT",
+            "id": "4001513242",
+            "followers": 113453,
+            "following": 504,
+            "likes": 49323,
+            "media_count": 7301,
+            "statuses": 29174,
+            "name": "Alejandro₿TC",
+            "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "raw_description": {
+              "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+              "facets": [
+                {
+                  "type": "mention",
+                  "indices": [
+                    31,
+                    47
+                  ],
+                  "original": "alphadoctrine_x",
+                  "id": ""
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+            "joined": "Tue Oct 20 10:56:32 +0000 2015",
+            "protected": false,
+            "website": {
+              "url": "https://alphadoctrine.io/subscribe",
+              "display_url": "alphadoctrine.io/subscribe"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 381,
+          "reposts": 81,
+          "likes": 990,
+          "bookmarks": 330,
+          "quotes": 27,
+          "embed_card": "summary_large_image",
+          "created_at": "Sat Sep 26 13:54:23 +0000 2026",
+          "created_timestamp": 1790430863,
+          "possibly_sensitive": false,
+          "views": 374086,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2103845292420337664",
+                "url": "https://pbs.twimg.com/media/HTJcJZUXkAAd4OS.jpg?name=orig",
+                "width": 1979,
+                "height": 1230
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2103845292420337664",
+                "url": "https://pbs.twimg.com/media/HTJcJZUXkAAd4OS.jpg?name=orig",
+                "width": 1979,
+                "height": 1230
+              }
+            ]
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128794686676705714",
+      "id": "2128794686676705714",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T10:12:59.000Z",
+      "created_timestamp": 1796379179000,
+      "text": "etherum?",
+      "url": "https://x.com/Alejandro_XBT/status/2128794686676705714",
+      "lang": "tr",
+      "likes": 16,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 5,
+      "views": 4082,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128794686676705714",
+        "id": "2128794686676705714",
+        "text": "etherum?",
+        "raw_text": {
+          "text": "etherum?",
+          "display_text_range": [
+            0,
+            8
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 0,
+        "likes": 16,
+        "bookmarks": 0,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 10:12:59 +0000 2026",
+        "created_timestamp": 1796379179,
+        "views": 4082,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "tr",
+        "replying_to": {
+          "screen_name": "Alejandro_XBT",
+          "status": "2128788041435140488",
+          "url": "https://x.com/Alejandro_XBT/status/2128788041435140488",
+          "profile_url": "https://x.com/Alejandro_XBT"
+        },
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128804003865911441",
+      "id": "2128804003865911441",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T10:50:00.000Z",
+      "created_timestamp": 1796381400000,
+      "text": "BTC/SPX is now at its 2017 peak.\n\n9 years of volatility and got outperformed by a stock index.",
+      "url": "https://x.com/TedPillows/status/2128804003865911441",
+      "lang": "en",
+      "likes": 180,
+      "reposts": 7,
+      "quotes": 0,
+      "replies": 25,
+      "views": 28645,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "id": "2128803186463084544",
+            "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128803186463084544/img/SRvYNV3tdWfdhQdb.jpg",
+            "duration": 11.88,
+            "width": 1730,
+            "height": 1806,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/pl/oTtG0o_Qy9aoOnN5.m3u8?tag=29&v=cfc",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/320x334/6ZGam0hK7h4zjyOK.mp4?tag=29",
+                "bitrate": 632000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/480x500/ARb2X98FfH9o2v5g.mp4?tag=29",
+                "bitrate": 950000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/720x750/eyq0iuRGls_RVm9Z.mp4?tag=29",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1080x1126/mfTLe4U7Ot_eveLE.mp4?tag=29",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+                "bitrate": 25128000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null
+          }
+        ],
+        "videos": [
+          {
+            "id": "2128803186463084544",
+            "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128803186463084544/img/SRvYNV3tdWfdhQdb.jpg",
+            "duration": 11.88,
+            "width": 1730,
+            "height": 1806,
+            "format": "video/mp4",
+            "type": "video",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/pl/oTtG0o_Qy9aoOnN5.m3u8?tag=29&v=cfc",
+                "container": "m3u8"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/320x334/6ZGam0hK7h4zjyOK.mp4?tag=29",
+                "bitrate": 632000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/480x500/ARb2X98FfH9o2v5g.mp4?tag=29",
+                "bitrate": 950000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/720x750/eyq0iuRGls_RVm9Z.mp4?tag=29",
+                "bitrate": 2176000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1080x1126/mfTLe4U7Ot_eveLE.mp4?tag=29",
+                "bitrate": 10368000,
+                "container": "mp4",
+                "codec": "h264"
+              },
+              {
+                "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+                "bitrate": 25128000,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null
+          }
+        ],
+        "photos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128804003865911441",
+        "id": "2128804003865911441",
+        "text": "BTC/SPX is now at its 2017 peak.\n\n9 years of volatility and got outperformed by a stock index.",
+        "raw_text": {
+          "text": "BTC/SPX is now at its 2017 peak.\n\n9 years of volatility and got outperformed by a stock index. https://t.co/itYZgBjftk",
+          "display_text_range": [
+            0,
+            94
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                95,
+                118
+              ],
+              "id": "2128803186463084544",
+              "display": "pic.x.com/itYZgBjftk",
+              "original": "https://t.co/itYZgBjftk",
+              "replacement": "https://x.com/TedPillows/status/2128804003865911441/video/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 25,
+        "reposts": 7,
+        "likes": 180,
+        "bookmarks": 5,
+        "quotes": 0,
+        "embed_card": "player",
+        "created_at": "Fri Dec 04 10:50:00 +0000 2026",
+        "created_timestamp": 1796381400,
+        "possibly_sensitive": false,
+        "views": 28645,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "id": "2128803186463084544",
+              "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+              "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128803186463084544/img/SRvYNV3tdWfdhQdb.jpg",
+              "duration": 11.88,
+              "width": 1730,
+              "height": 1806,
+              "format": "video/mp4",
+              "type": "video",
+              "formats": [
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/pl/oTtG0o_Qy9aoOnN5.m3u8?tag=29&v=cfc",
+                  "container": "m3u8"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/320x334/6ZGam0hK7h4zjyOK.mp4?tag=29",
+                  "bitrate": 632000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/480x500/ARb2X98FfH9o2v5g.mp4?tag=29",
+                  "bitrate": 950000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/720x750/eyq0iuRGls_RVm9Z.mp4?tag=29",
+                  "bitrate": 2176000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1080x1126/mfTLe4U7Ot_eveLE.mp4?tag=29",
+                  "bitrate": 10368000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+                  "bitrate": 25128000,
+                  "container": "mp4",
+                  "codec": "h264"
+                }
+              ],
+              "publisher": null
+            }
+          ],
+          "videos": [
+            {
+              "id": "2128803186463084544",
+              "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+              "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128803186463084544/img/SRvYNV3tdWfdhQdb.jpg",
+              "duration": 11.88,
+              "width": 1730,
+              "height": 1806,
+              "format": "video/mp4",
+              "type": "video",
+              "formats": [
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/pl/oTtG0o_Qy9aoOnN5.m3u8?tag=29&v=cfc",
+                  "container": "m3u8"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/320x334/6ZGam0hK7h4zjyOK.mp4?tag=29",
+                  "bitrate": 632000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/480x500/ARb2X98FfH9o2v5g.mp4?tag=29",
+                  "bitrate": 950000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/720x750/eyq0iuRGls_RVm9Z.mp4?tag=29",
+                  "bitrate": 2176000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1080x1126/mfTLe4U7Ot_eveLE.mp4?tag=29",
+                  "bitrate": 10368000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2128803186463084544/vid/avc1/1730x1806/WqoJU6pSuZxXsPfi.mp4?tag=29",
+                  "bitrate": 25128000,
+                  "container": "mp4",
+                  "codec": "h264"
+                }
+              ],
+              "publisher": null
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128804482574332174",
+      "id": "2128804482574332174",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T10:51:54.000Z",
+      "created_timestamp": 1796381514000,
+      "text": "This doesn't look good at all. $BTC",
+      "url": "https://x.com/Alejandro_XBT/status/2128804482574332174",
+      "lang": "en",
+      "likes": 71,
+      "reposts": 2,
+      "quotes": 1,
+      "replies": 8,
+      "views": 10487,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/AlphaDoctrine_x/status/2128804176591294619",
+        "id": "2128804176591294619",
+        "text": "Bitcoin just did something it had never done before.\n\nYesterday it closed at $52,759, below its post-halving floor: the lowest close between the April 2024 halving and the next all-time high ($53,955, September 6, 2024).\n\nIn every previous cycle, the bear market stayed well above that line:\n\n> 2015 low: 14x the 2012-cycle floor\n> 2018 low: 5.9x the 2016-cycle floor\n> 2022 low: 1.8x the 2020-cycle floor\n> 2026: 2% below it\n\nThe cushion shrank every cycle. This time it is gone.",
+        "raw_text": {
+          "text": "Bitcoin just did something it had never done before.\n\nYesterday it closed at $52,759, below its post-halving floor: the lowest close between the April 2024 halving and the next all-time high ($53,955, September 6, 2024).\n\nIn every previous cycle, the bear market stayed well above that line:\n\n> 2015 low: 14x the 2012-cycle floor\n> 2018 low: 5.9x the 2016-cycle floor\n> 2022 low: 1.8x the 2020-cycle floor\n> 2026: 2% below it\n\nThe cushion shrank every cycle. This time it is gone.",
+          "display_text_range": [
+            0,
+            480
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                281,
+                304
+              ],
+              "id": "2128803974442627072",
+              "display": "pic.x.com/90LZZ7sM0H",
+              "original": "https://t.co/90LZZ7sM0H",
+              "replacement": "https://x.com/AlphaDoctrine_x/status/2128804176591294619/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "AlphaDoctrine_x",
+          "url": "https://x.com/AlphaDoctrine_x",
+          "id": "1209421346779934720",
+          "followers": 4770,
+          "following": 1,
+          "likes": 1628,
+          "media_count": 28,
+          "statuses": 35,
+          "name": "Alpha Doctrine",
+          "description": "The Doctrine Letter is an independent crypto research newsletter and app. We combine technical analysis with macro context to help you understand what’s driving",
+          "raw_description": {
+            "text": "The Doctrine Letter is an independent crypto research newsletter and app. We combine technical analysis with macro context to help you understand what’s driving",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1209421346779934720/1794833278",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2122078279486095360/QciCmA1__200x200.jpg",
+          "joined": "Tue Dec 24 10:31:51 +0000 2019",
+          "protected": false,
+          "website": {
+            "url": "http://alphadoctrine.io",
+            "display_url": "alphadoctrine.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 1,
+        "reposts": 2,
+        "likes": 25,
+        "bookmarks": 6,
+        "quotes": 2,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 10:50:41 +0000 2026",
+        "created_timestamp": 1796381441,
+        "possibly_sensitive": false,
+        "views": 9067,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128803974442627072",
+              "url": "https://pbs.twimg.com/media/HYsH75UXsAAIGxa.jpg?name=orig",
+              "width": 1600,
+              "height": 1000
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128803974442627072",
+              "url": "https://pbs.twimg.com/media/HYsH75UXsAAIGxa.jpg?name=orig",
+              "width": 1600,
+              "height": 1000
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128804482574332174",
+        "id": "2128804482574332174",
+        "text": "This doesn't look good at all. $BTC",
+        "raw_text": {
+          "text": "This doesn't look good at all. $BTC",
+          "display_text_range": [
+            0,
+            35
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                31,
+                35
+              ],
+              "original": "BTC"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 8,
+        "reposts": 2,
+        "likes": 71,
+        "bookmarks": 7,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 10:51:54 +0000 2026",
+        "created_timestamp": 1796381514,
+        "views": 10487,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/AlphaDoctrine_x/status/2128804176591294619",
+          "id": "2128804176591294619",
+          "text": "Bitcoin just did something it had never done before.\n\nYesterday it closed at $52,759, below its post-halving floor: the lowest close between the April 2024 halving and the next all-time high ($53,955, September 6, 2024).\n\nIn every previous cycle, the bear market stayed well above that line:\n\n> 2015 low: 14x the 2012-cycle floor\n> 2018 low: 5.9x the 2016-cycle floor\n> 2022 low: 1.8x the 2020-cycle floor\n> 2026: 2% below it\n\nThe cushion shrank every cycle. This time it is gone.",
+          "raw_text": {
+            "text": "Bitcoin just did something it had never done before.\n\nYesterday it closed at $52,759, below its post-halving floor: the lowest close between the April 2024 halving and the next all-time high ($53,955, September 6, 2024).\n\nIn every previous cycle, the bear market stayed well above that line:\n\n> 2015 low: 14x the 2012-cycle floor\n> 2018 low: 5.9x the 2016-cycle floor\n> 2022 low: 1.8x the 2020-cycle floor\n> 2026: 2% below it\n\nThe cushion shrank every cycle. This time it is gone.",
+            "display_text_range": [
+              0,
+              480
+            ],
+            "facets": [
+              {
+                "type": "media",
+                "indices": [
+                  281,
+                  304
+                ],
+                "id": "2128803974442627072",
+                "display": "pic.x.com/90LZZ7sM0H",
+                "original": "https://t.co/90LZZ7sM0H",
+                "replacement": "https://x.com/AlphaDoctrine_x/status/2128804176591294619/photo/1"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "AlphaDoctrine_x",
+            "url": "https://x.com/AlphaDoctrine_x",
+            "id": "1209421346779934720",
+            "followers": 4770,
+            "following": 1,
+            "likes": 1628,
+            "media_count": 28,
+            "statuses": 35,
+            "name": "Alpha Doctrine",
+            "description": "The Doctrine Letter is an independent crypto research newsletter and app. We combine technical analysis with macro context to help you understand what’s driving",
+            "raw_description": {
+              "text": "The Doctrine Letter is an independent crypto research newsletter and app. We combine technical analysis with macro context to help you understand what’s driving",
+              "facets": []
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/1209421346779934720/1794833278",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2122078279486095360/QciCmA1__200x200.jpg",
+            "joined": "Tue Dec 24 10:31:51 +0000 2019",
+            "protected": false,
+            "website": {
+              "url": "http://alphadoctrine.io",
+              "display_url": "alphadoctrine.io"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 1,
+          "reposts": 2,
+          "likes": 25,
+          "bookmarks": 6,
+          "quotes": 2,
+          "embed_card": "summary_large_image",
+          "created_at": "Fri Dec 04 10:50:41 +0000 2026",
+          "created_timestamp": 1796381441,
+          "possibly_sensitive": false,
+          "views": 9067,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2128803974442627072",
+                "url": "https://pbs.twimg.com/media/HYsH75UXsAAIGxa.jpg?name=orig",
+                "width": 1600,
+                "height": 1000
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2128803974442627072",
+                "url": "https://pbs.twimg.com/media/HYsH75UXsAAIGxa.jpg?name=orig",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128815778388402276",
+      "id": "2128815778388402276",
+      "author": {
+        "screen_name": "DaanCrypto",
+        "name": "Daan Crypto Trades"
+      },
+      "created_at": "2026-12-04T11:36:47.000Z",
+      "created_timestamp": 1796384207000,
+      "text": "Yesterday morning our coins were going to zero and there were many unknowns and fear.\n\nSince then we've seen more clarity on the timeline and the actual urgency of the situation.\n\nBut price is still lower even after some of these headlines that took away a bit of the fear.\n\nThis tells you a few things:\n\n1. A big part of this sell of has to do with overall bearish sentiment and downside momentum. Narratives often get put on price action during and after a move has happened to justify why it did. Often these kind of moves would have happened either way but just needed a reason to move.\n\n2. Now you could see this in two ways: Do people actually think the risk is as bad as imagined and do they not believe that things will be okay in time, therefore seeing sustained downside.\n\nOr was the narrative not the main reason and simply ignited the move that was going to happen in one way or another.\n\nWhatever it is, these times in the market are always really fascinating and do offer good opportunities when things clear up in the future.\n\nThe best thing you can do is watch when good news stops getting sold into and when bad news stops price from going down.\n\nLast cycle the post FTX bottom was set on a small sweep of the lows on the news that Genesis filed for Bankruptcy. This was 12 days after the actual FTX blow up candle. The new fear here was that they had to sell off the GBTC/Grayscale $BTC as it was owned by the same parent company. This never ended up happening and price bottomed for the cycle.\n\nThat was a great example of bad news \"barely\" impacting price and the signs you want to look out for.\n\nMarkets bottom on bad news and top on good news.",
+      "url": "https://x.com/DaanCrypto/status/2128815778388402276",
+      "lang": "en",
+      "likes": 119,
+      "reposts": 8,
+      "quotes": 2,
+      "replies": 31,
+      "views": 19171,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128815053054812160",
+            "url": "https://pbs.twimg.com/media/HYsSAwXWIAAyBEN.jpg?name=orig",
+            "width": 1271,
+            "height": 918
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128815053054812160",
+            "url": "https://pbs.twimg.com/media/HYsSAwXWIAAyBEN.jpg?name=orig",
+            "width": 1271,
+            "height": 918
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/DaanCrypto/status/2128815778388402276",
+        "id": "2128815778388402276",
+        "text": "Yesterday morning our coins were going to zero and there were many unknowns and fear.\n\nSince then we've seen more clarity on the timeline and the actual urgency of the situation.\n\nBut price is still lower even after some of these headlines that took away a bit of the fear.\n\nThis tells you a few things:\n\n1. A big part of this sell of has to do with overall bearish sentiment and downside momentum. Narratives often get put on price action during and after a move has happened to justify why it did. Often these kind of moves would have happened either way but just needed a reason to move.\n\n2. Now you could see this in two ways: Do people actually think the risk is as bad as imagined and do they not believe that things will be okay in time, therefore seeing sustained downside.\n\nOr was the narrative not the main reason and simply ignited the move that was going to happen in one way or another.\n\nWhatever it is, these times in the market are always really fascinating and do offer good opportunities when things clear up in the future.\n\nThe best thing you can do is watch when good news stops getting sold into and when bad news stops price from going down.\n\nLast cycle the post FTX bottom was set on a small sweep of the lows on the news that Genesis filed for Bankruptcy. This was 12 days after the actual FTX blow up candle. The new fear here was that they had to sell off the GBTC/Grayscale $BTC as it was owned by the same parent company. This never ended up happening and price bottomed for the cycle.\n\nThat was a great example of bad news \"barely\" impacting price and the signs you want to look out for.\n\nMarkets bottom on bad news and top on good news.",
+        "raw_text": {
+          "text": "Yesterday morning our coins were going to zero and there were many unknowns and fear.\n\nSince then we've seen more clarity on the timeline and the actual urgency of the situation.\n\nBut price is still lower even after some of these headlines that took away a bit of the fear.\n\nThis tells you a few things:\n\n1. A big part of this sell of has to do with overall bearish sentiment and downside momentum. Narratives often get put on price action during and after a move has happened to justify why it did. Often these kind of moves would have happened either way but just needed a reason to move.\n\n2. Now you could see this in two ways: Do people actually think the risk is as bad as imagined and do they not believe that things will be okay in time, therefore seeing sustained downside.\n\nOr was the narrative not the main reason and simply ignited the move that was going to happen in one way or another.\n\nWhatever it is, these times in the market are always really fascinating and do offer good opportunities when things clear up in the future.\n\nThe best thing you can do is watch when good news stops getting sold into and when bad news stops price from going down.\n\nLast cycle the post FTX bottom was set on a small sweep of the lows on the news that Genesis filed for Bankruptcy. This was 12 days after the actual FTX blow up candle. The new fear here was that they had to sell off the GBTC/Grayscale $BTC as it was owned by the same parent company. This never ended up happening and price bottomed for the cycle.\n\nThat was a great example of bad news \"barely\" impacting price and the signs you want to look out for.\n\nMarkets bottom on bad news and top on good news.",
+          "display_text_range": [
+            0,
+            1665
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                280,
+                303
+              ],
+              "id": "2128815053054812160",
+              "display": "pic.x.com/moIHnFFJaB",
+              "original": "https://t.co/moIHnFFJaB",
+              "replacement": "https://x.com/DaanCrypto/status/2128815778388402276/photo/1"
+            },
+            {
+              "type": "symbol",
+              "indices": [
+                1400,
+                1404
+              ],
+              "original": "BTC"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "DaanCrypto",
+          "url": "https://x.com/DaanCrypto",
+          "id": "918138253617790976",
+          "followers": 413626,
+          "following": 567,
+          "likes": 121144,
+          "media_count": 14277,
+          "statuses": 51940,
+          "name": "Daan Crypto Trades",
+          "description": "Fulltime Crypto Trader & Investor 📈 | Tweets are not financial advice | TG: https://t.me/DaanCryptoTG | YT: https://www.youtube.com/@daancrypto |",
+          "raw_description": {
+            "text": "Fulltime Crypto Trader & Investor 📈 | Tweets are not financial advice | TG: https://t.co/j7IcSHcJXs | YT: https://t.co/D1PbYpJroi |",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  76,
+                  99
+                ],
+                "original": "https://t.co/j7IcSHcJXs",
+                "replacement": "https://t.me/DaanCryptoTG",
+                "display": "t.me/DaanCryptoTG"
+              },
+              {
+                "type": "url",
+                "indices": [
+                  106,
+                  129
+                ],
+                "original": "https://t.co/D1PbYpJroi",
+                "replacement": "https://www.youtube.com/@daancrypto",
+                "display": "youtube.com/@daancrypto"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/918138253617790976/1767862068",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1593241078035279874/7ousc-BT_200x200.jpg",
+          "joined": "Wed Oct 11 15:36:32 +0000 2017",
+          "protected": false,
+          "website": {
+            "url": "https://partner.bybit.eu/b/daancrypto",
+            "display_url": "partner.bybit.eu/b/daancrypto"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 31,
+        "reposts": 8,
+        "likes": 119,
+        "bookmarks": 19,
+        "quotes": 2,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 11:36:47 +0000 2026",
+        "created_timestamp": 1796384207,
+        "possibly_sensitive": false,
+        "views": 19171,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128815053054812160",
+              "url": "https://pbs.twimg.com/media/HYsSAwXWIAAyBEN.jpg?name=orig",
+              "width": 1271,
+              "height": 918
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128815053054812160",
+              "url": "https://pbs.twimg.com/media/HYsSAwXWIAAyBEN.jpg?name=orig",
+              "width": 1271,
+              "height": 918
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "DaanCrypto",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128816459975360938",
+      "id": "2128816459975360938",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T11:39:30.000Z",
+      "created_timestamp": 1796384370000,
+      "text": "Bitcoin Volatility Index has hit its highest level since 2022 bottom.\n\nExtreme Panic.",
+      "url": "https://x.com/TedPillows/status/2128816459975360938",
+      "lang": "en",
+      "likes": 694,
+      "reposts": 44,
+      "quotes": 3,
+      "replies": 73,
+      "views": 32694,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128816432163020800",
+            "url": "https://pbs.twimg.com/media/HYsTRB8XYAAy1Kt.png?name=orig",
+            "width": 641,
+            "height": 716
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128816432163020800",
+            "url": "https://pbs.twimg.com/media/HYsTRB8XYAAy1Kt.png?name=orig",
+            "width": 641,
+            "height": 716
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128816459975360938",
+        "id": "2128816459975360938",
+        "text": "Bitcoin Volatility Index has hit its highest level since 2022 bottom.\n\nExtreme Panic.",
+        "raw_text": {
+          "text": "Bitcoin Volatility Index has hit its highest level since 2022 bottom.\n\nExtreme Panic. https://t.co/CQlubS0FGP",
+          "display_text_range": [
+            0,
+            85
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                86,
+                109
+              ],
+              "id": "2128816432163020800",
+              "display": "pic.x.com/CQlubS0FGP",
+              "original": "https://t.co/CQlubS0FGP",
+              "replacement": "https://x.com/TedPillows/status/2128816459975360938/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 73,
+        "reposts": 44,
+        "likes": 694,
+        "bookmarks": 23,
+        "quotes": 3,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 11:39:30 +0000 2026",
+        "created_timestamp": 1796384370,
+        "possibly_sensitive": false,
+        "views": 32694,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128816432163020800",
+              "url": "https://pbs.twimg.com/media/HYsTRB8XYAAy1Kt.png?name=orig",
+              "width": 641,
+              "height": 716
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128816432163020800",
+              "url": "https://pbs.twimg.com/media/HYsTRB8XYAAy1Kt.png?name=orig",
+              "width": 641,
+              "height": 716
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128823156018430378",
+      "id": "2128823156018430378",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T12:06:06.000Z",
+      "created_timestamp": 1796385966000,
+      "text": "Listen to Elon. Not to Matthew clown.",
+      "url": "https://x.com/TedPillows/status/2128823156018430378",
+      "lang": "en",
+      "likes": 520,
+      "reposts": 34,
+      "quotes": 1,
+      "replies": 32,
+      "views": 29038,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/elonmusk/status/2128796425622552680",
+        "id": "2128796425622552680",
+        "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
+        "raw_text": {
+          "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
+          "display_text_range": [
+            0,
+            139
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                140,
+                163
+              ],
+              "id": "2128796420505223168",
+              "display": "pic.x.com/iVfL4bqWMB",
+              "original": "https://t.co/iVfL4bqWMB",
+              "replacement": "https://x.com/elonmusk/status/2128796425622552680/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "elonmusk",
+          "url": "https://x.com/elonmusk",
+          "id": "44196397",
+          "followers": 239285439,
+          "following": 1430,
+          "likes": 261440,
+          "media_count": 4794,
+          "statuses": 113386,
+          "name": "Elon Musk",
+          "description": "http://Terafab.AI",
+          "raw_description": {
+            "text": "https://t.co/ZdBx5WABYx",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  0,
+                  23
+                ],
+                "original": "https://t.co/ZdBx5WABYx",
+                "replacement": "http://Terafab.AI",
+                "display": "Terafab.AI"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/44196397/1774145451",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+          "joined": "Tue Jun 02 20:12:29 +0000 2009",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 2847,
+        "reposts": 5118,
+        "likes": 31863,
+        "bookmarks": 1858,
+        "quotes": 1176,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 10:19:53 +0000 2026",
+        "created_timestamp": 1796379593,
+        "possibly_sensitive": false,
+        "views": 3084842,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128796420505223168",
+              "url": "https://pbs.twimg.com/media/HYsBEMtWQAAhVB_.jpg?name=orig",
+              "width": 1206,
+              "height": 1278
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128796420505223168",
+              "url": "https://pbs.twimg.com/media/HYsBEMtWQAAhVB_.jpg?name=orig",
+              "width": 1206,
+              "height": 1278
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128823156018430378",
+        "id": "2128823156018430378",
+        "text": "Listen to Elon. Not to Matthew clown.",
+        "raw_text": {
+          "text": "Listen to Elon. Not to Matthew clown.",
+          "display_text_range": [
+            0,
+            37
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 32,
+        "reposts": 34,
+        "likes": 520,
+        "bookmarks": 9,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 12:06:06 +0000 2026",
+        "created_timestamp": 1796385966,
+        "views": 29038,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/elonmusk/status/2128796425622552680",
+          "id": "2128796425622552680",
+          "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
+          "raw_text": {
+            "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB",
+            "display_text_range": [
+              0,
+              139
+            ],
+            "facets": [
+              {
+                "type": "media",
+                "indices": [
+                  140,
+                  163
+                ],
+                "id": "2128796420505223168",
+                "display": "pic.x.com/iVfL4bqWMB",
+                "original": "https://t.co/iVfL4bqWMB",
+                "replacement": "https://x.com/elonmusk/status/2128796425622552680/photo/1"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "elonmusk",
+            "url": "https://x.com/elonmusk",
+            "id": "44196397",
+            "followers": 239285439,
+            "following": 1430,
+            "likes": 261440,
+            "media_count": 4794,
+            "statuses": 113386,
+            "name": "Elon Musk",
+            "description": "http://Terafab.AI",
+            "raw_description": {
+              "text": "https://t.co/ZdBx5WABYx",
+              "facets": [
+                {
+                  "type": "url",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "original": "https://t.co/ZdBx5WABYx",
+                  "replacement": "http://Terafab.AI",
+                  "display": "Terafab.AI"
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/44196397/1774145451",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+            "joined": "Tue Jun 02 20:12:29 +0000 2009",
+            "protected": false,
+            "website": null,
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 2847,
+          "reposts": 5118,
+          "likes": 31863,
+          "bookmarks": 1858,
+          "quotes": 1176,
+          "embed_card": "summary_large_image",
+          "created_at": "Fri Dec 04 10:19:53 +0000 2026",
+          "created_timestamp": 1796379593,
+          "possibly_sensitive": false,
+          "views": 3084842,
+          "is_note_tweet": false,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2128796420505223168",
+                "url": "https://pbs.twimg.com/media/HYsBEMtWQAAhVB_.jpg?name=orig",
+                "width": 1206,
+                "height": 1278
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2128796420505223168",
+                "url": "https://pbs.twimg.com/media/HYsBEMtWQAAhVB_.jpg?name=orig",
+                "width": 1206,
+                "height": 1278
+              }
+            ]
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128830374172352659",
+      "id": "2128830374172352659",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T12:34:47.000Z",
+      "created_timestamp": 1796387687000,
+      "text": "Gym in Dubai, after my gym I will work on my daily market report.",
+      "url": "https://x.com/TedPillows/status/2128830374172352659",
+      "lang": "en",
+      "likes": 169,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 24,
+      "views": 21857,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128830362826481664",
+            "url": "https://pbs.twimg.com/media/HYsf75tWoAAnhE9.jpg?name=orig",
+            "width": 768,
+            "height": 1024
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128830362826481664",
+            "url": "https://pbs.twimg.com/media/HYsf75tWoAAnhE9.jpg?name=orig",
+            "width": 768,
+            "height": 1024
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128830374172352659",
+        "id": "2128830374172352659",
+        "text": "Gym in Dubai, after my gym I will work on my daily market report.",
+        "raw_text": {
+          "text": "Gym in Dubai, after my gym I will work on my daily market report. https://t.co/yxuxq9iPfI",
+          "display_text_range": [
+            0,
+            65
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                66,
+                89
+              ],
+              "id": "2128830362826481664",
+              "display": "pic.x.com/yxuxq9iPfI",
+              "original": "https://t.co/yxuxq9iPfI",
+              "replacement": "https://x.com/TedPillows/status/2128830374172352659/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 24,
+        "reposts": 1,
+        "likes": 169,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 12:34:47 +0000 2026",
+        "created_timestamp": 1796387687,
+        "possibly_sensitive": false,
+        "views": 21857,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128830362826481664",
+              "url": "https://pbs.twimg.com/media/HYsf75tWoAAnhE9.jpg?name=orig",
+              "width": 768,
+              "height": 1024
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128830362826481664",
+              "url": "https://pbs.twimg.com/media/HYsf75tWoAAnhE9.jpg?name=orig",
+              "width": 768,
+              "height": 1024
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128834971263811827",
+      "id": "2128834971263811827",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T12:53:03.000Z",
+      "created_timestamp": 1796388783000,
+      "text": "Whales with a 1K-10K balance have accumulated 38,000 $BTC in the last 3 days.\n\nThey aren't scared of the baseless FUD.",
+      "url": "https://x.com/TedPillows/status/2128834971263811827",
+      "lang": "en",
+      "likes": 1360,
+      "reposts": 136,
+      "quotes": 11,
+      "replies": 81,
+      "views": 50493,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128833555992031232",
+            "url": "https://pbs.twimg.com/media/HYsi1xLWMAAIaHg.jpg?name=orig",
+            "width": 1600,
+            "height": 900
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128833555992031232",
+            "url": "https://pbs.twimg.com/media/HYsi1xLWMAAIaHg.jpg?name=orig",
+            "width": 1600,
+            "height": 900
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128834971263811827",
+        "id": "2128834971263811827",
+        "text": "Whales with a 1K-10K balance have accumulated 38,000 $BTC in the last 3 days.\n\nThey aren't scared of the baseless FUD.",
+        "raw_text": {
+          "text": "Whales with a 1K-10K balance have accumulated 38,000 $BTC in the last 3 days.\n\nThey aren't scared of the baseless FUD. https://t.co/rgmMj4XLf1",
+          "display_text_range": [
+            0,
+            118
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                53,
+                57
+              ],
+              "original": "BTC"
+            },
+            {
+              "type": "media",
+              "indices": [
+                119,
+                142
+              ],
+              "id": "2128833555992031232",
+              "display": "pic.x.com/rgmMj4XLf1",
+              "original": "https://t.co/rgmMj4XLf1",
+              "replacement": "https://x.com/TedPillows/status/2128834971263811827/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 81,
+        "reposts": 136,
+        "likes": 1360,
+        "bookmarks": 47,
+        "quotes": 11,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 12:53:03 +0000 2026",
+        "created_timestamp": 1796388783,
+        "possibly_sensitive": false,
+        "views": 50493,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128833555992031232",
+              "url": "https://pbs.twimg.com/media/HYsi1xLWMAAIaHg.jpg?name=orig",
+              "width": 1600,
+              "height": 900
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128833555992031232",
+              "url": "https://pbs.twimg.com/media/HYsi1xLWMAAIaHg.jpg?name=orig",
+              "width": 1600,
+              "height": 900
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128842162393735588",
+      "id": "2128842162393735588",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T13:21:38.000Z",
+      "created_timestamp": 1796390498000,
+      "text": "Working on my daily market report, live in 30 minutes.\n\nLink in my bio.",
+      "url": "https://x.com/TedPillows/status/2128842162393735588",
+      "lang": "en",
+      "likes": 136,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 24,
+      "views": 19371,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128842154621775872",
+            "url": "https://pbs.twimg.com/media/HYsqqRkbsAAgvqz.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128842154621775872",
+            "url": "https://pbs.twimg.com/media/HYsqqRkbsAAgvqz.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128842162393735588",
+        "id": "2128842162393735588",
+        "text": "Working on my daily market report, live in 30 minutes.\n\nLink in my bio.",
+        "raw_text": {
+          "text": "Working on my daily market report, live in 30 minutes.\n\nLink in my bio. https://t.co/kkkfZLdG4W",
+          "display_text_range": [
+            0,
+            71
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                72,
+                95
+              ],
+              "id": "2128842154621775872",
+              "display": "pic.x.com/kkkfZLdG4W",
+              "original": "https://t.co/kkkfZLdG4W",
+              "replacement": "https://x.com/TedPillows/status/2128842162393735588/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 24,
+        "reposts": 1,
+        "likes": 136,
+        "bookmarks": 3,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 13:21:38 +0000 2026",
+        "created_timestamp": 1796390498,
+        "possibly_sensitive": false,
+        "views": 19371,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128842154621775872",
+              "url": "https://pbs.twimg.com/media/HYsqqRkbsAAgvqz.jpg?name=orig",
+              "width": 1536,
+              "height": 2048
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128842154621775872",
+              "url": "https://pbs.twimg.com/media/HYsqqRkbsAAgvqz.jpg?name=orig",
+              "width": 1536,
+              "height": 2048
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128844461857706290",
+      "id": "2128844461857706290",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T13:30:46.000Z",
+      "created_timestamp": 1796391046000,
+      "text": "US unemployment rate came in at 4%\n\nExpected: 4.1%",
+      "url": "https://x.com/TedPillows/status/2128844461857706290",
+      "lang": "en",
+      "likes": 365,
+      "reposts": 13,
+      "quotes": 2,
+      "replies": 24,
+      "views": 37401,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128844461857706290",
+        "id": "2128844461857706290",
+        "text": "US unemployment rate came in at 4%\n\nExpected: 4.1%",
+        "raw_text": {
+          "text": "US unemployment rate came in at 4%\n\nExpected: 4.1%",
+          "display_text_range": [
+            0,
+            50
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 24,
+        "reposts": 13,
+        "likes": 365,
+        "bookmarks": 4,
+        "quotes": 2,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 13:30:46 +0000 2026",
+        "created_timestamp": 1796391046,
+        "views": 37401,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128844502475690025",
+      "id": "2128844502475690025",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T13:30:56.000Z",
+      "created_timestamp": 1796391056000,
+      "text": "Trading is not just about finding the right entries and exits.\n\nIt's also about keeping your costs under control.\n\nWith all the volatility we've seen in $BTC lately, many traders have been actively trading these moves.\n\nOne thing that's easy to overlook is trading fees.\n\nThey might seem small on a single trade, but they add up quickly over time.\n\nFor example, a $10K BTC position costs around $10 in round-trip fees on Binance, $10 on OKX, $11 on Bybit and $12 on Bitget.\n\nIt's always worth paying attention to what you're spending on fees.\n\nMEXC is one of the cheaper options for Bitcoin futures, offering 0% maker fees and just 0.01% taker fees.",
+      "url": "https://x.com/TedPillows/status/2128844502475690025",
+      "lang": "en",
+      "likes": 147,
+      "reposts": 4,
+      "quotes": 0,
+      "replies": 22,
+      "views": 26896,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128844502475690025",
+        "id": "2128844502475690025",
+        "text": "Trading is not just about finding the right entries and exits.\n\nIt's also about keeping your costs under control.\n\nWith all the volatility we've seen in $BTC lately, many traders have been actively trading these moves.\n\nOne thing that's easy to overlook is trading fees.\n\nThey might seem small on a single trade, but they add up quickly over time.\n\nFor example, a $10K BTC position costs around $10 in round-trip fees on Binance, $10 on OKX, $11 on Bybit and $12 on Bitget.\n\nIt's always worth paying attention to what you're spending on fees.\n\nMEXC is one of the cheaper options for Bitcoin futures, offering 0% maker fees and just 0.01% taker fees.",
+        "raw_text": {
+          "text": "Trading is not just about finding the right entries and exits.\n\nIt's also about keeping your costs under control.\n\nWith all the volatility we've seen in $BTC lately, many traders have been actively trading these moves.\n\nOne thing that's easy to overlook is trading fees.\n\nThey might seem small on a single trade, but they add up quickly over time.\n\nFor example, a $10K BTC position costs around $10 in round-trip fees on Binance, $10 on OKX, $11 on Bybit and $12 on Bitget.\n\nIt's always worth paying attention to what you're spending on fees.\n\nMEXC is one of the cheaper options for Bitcoin futures, offering 0% maker fees and just 0.01% taker fees.",
+          "display_text_range": [
+            0,
+            649
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                153,
+                157
+              ],
+              "original": "BTC"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 22,
+        "reposts": 4,
+        "likes": 147,
+        "bookmarks": 5,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 13:30:56 +0000 2026",
+        "created_timestamp": 1796391056,
+        "views": 26896,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128853764459102349",
+      "id": "2128853764459102349",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T14:07:44.000Z",
+      "created_timestamp": 1796393264000,
+      "text": "Thanks for your patience! Here are the TradingView giveaway winners 🎉\n\nUltimate (1 year) — @meurqui  \nPremium (1 year) — @TraderDurden\nPlus (1 year) — @iz_me_alex\nEssential (1 year) — @BlackboyPsycho\n\nCongrats to all four winners! DM me your TradingView username to claim your prize.",
+      "url": "https://x.com/Alejandro_XBT/status/2128853764459102349",
+      "lang": "en",
+      "likes": 2,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "views": 917,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128853764459102349",
+        "id": "2128853764459102349",
+        "text": "Thanks for your patience! Here are the TradingView giveaway winners 🎉\n\nUltimate (1 year) — @meurqui  \nPremium (1 year) — @TraderDurden\nPlus (1 year) — @iz_me_alex\nEssential (1 year) — @BlackboyPsycho\n\nCongrats to all four winners! DM me your TradingView username to claim your prize.",
+        "raw_text": {
+          "text": "Thanks for your patience! Here are the TradingView giveaway winners 🎉\n\nUltimate (1 year) — @meurqui  \nPremium (1 year) — @TraderDurden\nPlus (1 year) — @iz_me_alex\nEssential (1 year) — @BlackboyPsycho\n\nCongrats to all four winners! DM me your TradingView username to claim your prize.",
+          "display_text_range": [
+            0,
+            284
+          ],
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                91,
+                99
+              ],
+              "original": "meurqui",
+              "id": "2124540556290211841"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                121,
+                134
+              ],
+              "original": "TraderDurden",
+              "id": "94492750"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                151,
+                162
+              ],
+              "original": "iz_me_alex",
+              "id": "196259488"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                184,
+                199
+              ],
+              "original": "BlackboyPsycho",
+              "id": "1801646335596146688"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 2,
+        "reposts": 1,
+        "likes": 2,
+        "bookmarks": 0,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 14:07:44 +0000 2026",
+        "created_timestamp": 1796393264,
+        "views": 917,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": {
+          "screen_name": "Alejandro_XBT",
+          "status": "2123066984627626278",
+          "url": "https://x.com/Alejandro_XBT/status/2123066984627626278",
+          "profile_url": "https://x.com/Alejandro_XBT"
+        },
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128855196034109446",
+      "id": "2128855196034109446",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T14:13:25.000Z",
+      "created_timestamp": 1796393605000,
+      "text": "The chart cannot go down only.",
+      "url": "https://x.com/TedPillows/status/2128855196034109446",
+      "lang": "en",
+      "likes": 612,
+      "reposts": 12,
+      "quotes": 2,
+      "replies": 137,
+      "views": 34557,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128855196034109446",
+        "id": "2128855196034109446",
+        "text": "The chart cannot go down only.",
+        "raw_text": {
+          "text": "The chart cannot go down only.",
+          "display_text_range": [
+            0,
+            30
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 137,
+        "reposts": 12,
+        "likes": 612,
+        "bookmarks": 4,
+        "quotes": 2,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 14:13:25 +0000 2026",
+        "created_timestamp": 1796393605,
+        "views": 34557,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128859893385789684",
+      "id": "2128859893385789684",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T14:32:05.000Z",
+      "created_timestamp": 1796394725000,
+      "text": "$600,000,000,000 wiped out from the US stock market at open.\n\nNvidia is tanking the US stock market today.",
+      "url": "https://x.com/TedPillows/status/2128859893385789684",
+      "lang": "en",
+      "likes": 416,
+      "reposts": 31,
+      "quotes": 5,
+      "replies": 52,
+      "views": 25996,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128859782647848960",
+            "url": "https://pbs.twimg.com/media/HYs6sXFXIAAAgYi.jpg?name=orig",
+            "width": 1222,
+            "height": 636
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128859782647848960",
+            "url": "https://pbs.twimg.com/media/HYs6sXFXIAAAgYi.jpg?name=orig",
+            "width": 1222,
+            "height": 636
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128859893385789684",
+        "id": "2128859893385789684",
+        "text": "$600,000,000,000 wiped out from the US stock market at open.\n\nNvidia is tanking the US stock market today.",
+        "raw_text": {
+          "text": "$600,000,000,000 wiped out from the US stock market at open.\n\nNvidia is tanking the US stock market today. https://t.co/PkPAUiD40F",
+          "display_text_range": [
+            0,
+            106
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                107,
+                130
+              ],
+              "id": "2128859782647848960",
+              "display": "pic.x.com/PkPAUiD40F",
+              "original": "https://t.co/PkPAUiD40F",
+              "replacement": "https://x.com/TedPillows/status/2128859893385789684/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 52,
+        "reposts": 31,
+        "likes": 416,
+        "bookmarks": 4,
+        "quotes": 5,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 14:32:05 +0000 2026",
+        "created_timestamp": 1796394725,
+        "possibly_sensitive": false,
+        "views": 25996,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128859782647848960",
+              "url": "https://pbs.twimg.com/media/HYs6sXFXIAAAgYi.jpg?name=orig",
+              "width": 1222,
+              "height": 636
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128859782647848960",
+              "url": "https://pbs.twimg.com/media/HYs6sXFXIAAAgYi.jpg?name=orig",
+              "width": 1222,
+              "height": 636
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128878630239637886",
+      "id": "2128878630239637886",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T15:46:32.000Z",
+      "created_timestamp": 1796399192000,
+      "text": "Spot selling on Coinbase isn't slowing down.\n\nPanic hands are still exiting.",
+      "url": "https://x.com/TedPillows/status/2128878630239637886",
+      "lang": "en",
+      "likes": 711,
+      "reposts": 41,
+      "quotes": 3,
+      "replies": 82,
+      "views": 36204,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128878519593660416",
+            "url": "https://pbs.twimg.com/media/HYtLu_pW8AA6DKw.jpg?name=orig",
+            "width": 1395,
+            "height": 682
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128878519593660416",
+            "url": "https://pbs.twimg.com/media/HYtLu_pW8AA6DKw.jpg?name=orig",
+            "width": 1395,
+            "height": 682
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128878630239637886",
+        "id": "2128878630239637886",
+        "text": "Spot selling on Coinbase isn't slowing down.\n\nPanic hands are still exiting.",
+        "raw_text": {
+          "text": "Spot selling on Coinbase isn't slowing down.\n\nPanic hands are still exiting. https://t.co/0jpjehp8W5",
+          "display_text_range": [
+            0,
+            76
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                77,
+                100
+              ],
+              "id": "2128878519593660416",
+              "display": "pic.x.com/0jpjehp8W5",
+              "original": "https://t.co/0jpjehp8W5",
+              "replacement": "https://x.com/TedPillows/status/2128878630239637886/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 82,
+        "reposts": 41,
+        "likes": 711,
+        "bookmarks": 15,
+        "quotes": 3,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 15:46:32 +0000 2026",
+        "created_timestamp": 1796399192,
+        "possibly_sensitive": false,
+        "views": 36204,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128878519593660416",
+              "url": "https://pbs.twimg.com/media/HYtLu_pW8AA6DKw.jpg?name=orig",
+              "width": 1395,
+              "height": 682
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128878519593660416",
+              "url": "https://pbs.twimg.com/media/HYtLu_pW8AA6DKw.jpg?name=orig",
+              "width": 1395,
+              "height": 682
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128885739362607343",
+      "id": "2128885739362607343",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T16:14:47.000Z",
+      "created_timestamp": 1796400887000,
+      "text": "Sushi night 🍣",
+      "url": "https://x.com/TedPillows/status/2128885739362607343",
+      "lang": "en",
+      "likes": 141,
+      "reposts": 3,
+      "quotes": 0,
+      "replies": 29,
+      "views": 17280,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128885717598195712",
+            "url": "https://pbs.twimg.com/media/HYtSR-TX0AA1k8w.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128885717598195712",
+            "url": "https://pbs.twimg.com/media/HYtSR-TX0AA1k8w.jpg?name=orig",
+            "width": 1536,
+            "height": 2048
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128885739362607343",
+        "id": "2128885739362607343",
+        "text": "Sushi night 🍣",
+        "raw_text": {
+          "text": "Sushi night 🍣 https://t.co/HBIe6vMtNO",
+          "display_text_range": [
+            0,
+            13
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                14,
+                37
+              ],
+              "id": "2128885717598195712",
+              "display": "pic.x.com/HBIe6vMtNO",
+              "original": "https://t.co/HBIe6vMtNO",
+              "replacement": "https://x.com/TedPillows/status/2128885739362607343/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 29,
+        "reposts": 3,
+        "likes": 141,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 16:14:47 +0000 2026",
+        "created_timestamp": 1796400887,
+        "possibly_sensitive": false,
+        "views": 17280,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128885717598195712",
+              "url": "https://pbs.twimg.com/media/HYtSR-TX0AA1k8w.jpg?name=orig",
+              "width": 1536,
+              "height": 2048
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128885717598195712",
+              "url": "https://pbs.twimg.com/media/HYtSR-TX0AA1k8w.jpg?name=orig",
+              "width": 1536,
+              "height": 2048
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128895205197721969",
+      "id": "2128895205197721969",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T16:52:24.000Z",
+      "created_timestamp": 1796403144000,
+      "text": "I'm seeing an incredible amount of anxiety around trying to predict Bitcoin's bottom.\n\nIt's always been there, but this cycle feels different. It seems to come from a place of desperation rather than genuine conviction.\n\nClearly, many people are sitting on significant losses, and constantly trying to convince themselves and others on social media that we're close to the bottom has become a psychological defense mechanism.\n\nBut I warned you more than a year ago that this cycle would be different. My thesis was that we would experience the longest bear market in Bitcoin's history, and recent developments only reinforce that view.\n\nMany of you confuse downside targets with market bottoms.\n\nI can assure you that I have absolutely no idea where Bitcoin will ultimately bottom, but I'm confident in my ability to recognize the signs of a bottom forming.\n\nWhether that happens at $30K, $16K, $12K, or somewhere else is irrelevant at this stage.\n\nThe objective is not to predict the exact bottom. It's to follow the prevailing trend until there is compelling evidence of a reversal.\n\nAnd I'm sorry to tell you that, in my view, we're still far from that point, both technically and fundamentally.\n\nStop trying to force a bottom simply because you need one.",
+      "url": "https://x.com/Alejandro_XBT/status/2128895205197721969",
+      "lang": "en",
+      "likes": 84,
+      "reposts": 4,
+      "quotes": 0,
+      "replies": 5,
+      "views": 6748,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128895205197721969",
+        "id": "2128895205197721969",
+        "text": "I'm seeing an incredible amount of anxiety around trying to predict Bitcoin's bottom.\n\nIt's always been there, but this cycle feels different. It seems to come from a place of desperation rather than genuine conviction.\n\nClearly, many people are sitting on significant losses, and constantly trying to convince themselves and others on social media that we're close to the bottom has become a psychological defense mechanism.\n\nBut I warned you more than a year ago that this cycle would be different. My thesis was that we would experience the longest bear market in Bitcoin's history, and recent developments only reinforce that view.\n\nMany of you confuse downside targets with market bottoms.\n\nI can assure you that I have absolutely no idea where Bitcoin will ultimately bottom, but I'm confident in my ability to recognize the signs of a bottom forming.\n\nWhether that happens at $30K, $16K, $12K, or somewhere else is irrelevant at this stage.\n\nThe objective is not to predict the exact bottom. It's to follow the prevailing trend until there is compelling evidence of a reversal.\n\nAnd I'm sorry to tell you that, in my view, we're still far from that point, both technically and fundamentally.\n\nStop trying to force a bottom simply because you need one.",
+        "raw_text": {
+          "text": "I'm seeing an incredible amount of anxiety around trying to predict Bitcoin's bottom.\n\nIt's always been there, but this cycle feels different. It seems to come from a place of desperation rather than genuine conviction.\n\nClearly, many people are sitting on significant losses, and constantly trying to convince themselves and others on social media that we're close to the bottom has become a psychological defense mechanism.\n\nBut I warned you more than a year ago that this cycle would be different. My thesis was that we would experience the longest bear market in Bitcoin's history, and recent developments only reinforce that view.\n\nMany of you confuse downside targets with market bottoms.\n\nI can assure you that I have absolutely no idea where Bitcoin will ultimately bottom, but I'm confident in my ability to recognize the signs of a bottom forming.\n\nWhether that happens at $30K, $16K, $12K, or somewhere else is irrelevant at this stage.\n\nThe objective is not to predict the exact bottom. It's to follow the prevailing trend until there is compelling evidence of a reversal.\n\nAnd I'm sorry to tell you that, in my view, we're still far from that point, both technically and fundamentally.\n\nStop trying to force a bottom simply because you need one.",
+          "display_text_range": [
+            0,
+            1258
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 4,
+        "likes": 84,
+        "bookmarks": 9,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 16:52:24 +0000 2026",
+        "created_timestamp": 1796403144,
+        "views": 6748,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128897117691478338",
+      "id": "2128897117691478338",
+      "author": {
+        "screen_name": "DaanCrypto",
+        "name": "Daan Crypto Trades"
+      },
+      "created_at": "2026-12-04T17:00:00.000Z",
+      "created_timestamp": 1796403600000,
+      "text": "$BTC Saw its highest single day volume on Coinbase since the FTX collapse yesterday.\n\nThis was above +50% more than the February low earlier this year when Bitcoin was down -14% on the day.\n\nA lot of coins changed hands.",
+      "url": "https://x.com/DaanCrypto/status/2128897117691478338",
+      "lang": "en",
+      "likes": 123,
+      "reposts": 8,
+      "quotes": 5,
+      "replies": 30,
+      "views": 15398,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128782547945418752",
+            "url": "https://pbs.twimg.com/media/HYr0ctZWcAA13oD.jpg?name=orig",
+            "width": 1456,
+            "height": 918
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128782547945418752",
+            "url": "https://pbs.twimg.com/media/HYr0ctZWcAA13oD.jpg?name=orig",
+            "width": 1456,
+            "height": 918
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/DaanCrypto/status/2128897117691478338",
+        "id": "2128897117691478338",
+        "text": "$BTC Saw its highest single day volume on Coinbase since the FTX collapse yesterday.\n\nThis was above +50% more than the February low earlier this year when Bitcoin was down -14% on the day.\n\nA lot of coins changed hands.",
+        "raw_text": {
+          "text": "$BTC Saw its highest single day volume on Coinbase since the FTX collapse yesterday.\n\nThis was above +50% more than the February low earlier this year when Bitcoin was down -14% on the day.\n\nA lot of coins changed hands. https://t.co/12tEPXc4X4",
+          "display_text_range": [
+            0,
+            220
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                0,
+                4
+              ],
+              "original": "BTC"
+            },
+            {
+              "type": "media",
+              "indices": [
+                221,
+                244
+              ],
+              "id": "2128782547945418752",
+              "display": "pic.x.com/12tEPXc4X4",
+              "original": "https://t.co/12tEPXc4X4",
+              "replacement": "https://x.com/DaanCrypto/status/2128897117691478338/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "DaanCrypto",
+          "url": "https://x.com/DaanCrypto",
+          "id": "918138253617790976",
+          "followers": 413626,
+          "following": 567,
+          "likes": 121144,
+          "media_count": 14277,
+          "statuses": 51940,
+          "name": "Daan Crypto Trades",
+          "description": "Fulltime Crypto Trader & Investor 📈 | Tweets are not financial advice | TG: https://t.me/DaanCryptoTG | YT: https://www.youtube.com/@daancrypto |",
+          "raw_description": {
+            "text": "Fulltime Crypto Trader & Investor 📈 | Tweets are not financial advice | TG: https://t.co/j7IcSHcJXs | YT: https://t.co/D1PbYpJroi |",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  76,
+                  99
+                ],
+                "original": "https://t.co/j7IcSHcJXs",
+                "replacement": "https://t.me/DaanCryptoTG",
+                "display": "t.me/DaanCryptoTG"
+              },
+              {
+                "type": "url",
+                "indices": [
+                  106,
+                  129
+                ],
+                "original": "https://t.co/D1PbYpJroi",
+                "replacement": "https://www.youtube.com/@daancrypto",
+                "display": "youtube.com/@daancrypto"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/918138253617790976/1767862068",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1593241078035279874/7ousc-BT_200x200.jpg",
+          "joined": "Wed Oct 11 15:36:32 +0000 2017",
+          "protected": false,
+          "website": {
+            "url": "https://partner.bybit.eu/b/daancrypto",
+            "display_url": "partner.bybit.eu/b/daancrypto"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 30,
+        "reposts": 8,
+        "likes": 123,
+        "bookmarks": 8,
+        "quotes": 5,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 17:00:00 +0000 2026",
+        "created_timestamp": 1796403600,
+        "possibly_sensitive": false,
+        "views": 15398,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128782547945418752",
+              "url": "https://pbs.twimg.com/media/HYr0ctZWcAA13oD.jpg?name=orig",
+              "width": 1456,
+              "height": 918
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128782547945418752",
+              "url": "https://pbs.twimg.com/media/HYr0ctZWcAA13oD.jpg?name=orig",
+              "width": 1456,
+              "height": 918
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "DaanCrypto",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128898925448888782",
+      "id": "2128898925448888782",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T17:07:11.000Z",
+      "created_timestamp": 1796404031000,
+      "text": "Bitcoin realized loss hit $8,100,000,000 yesterday.\n\nHighest level ever in history.",
+      "url": "https://x.com/TedPillows/status/2128898925448888782",
+      "lang": "en",
+      "likes": 524,
+      "reposts": 26,
+      "quotes": 1,
+      "replies": 66,
+      "views": 24140,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128898904921964544",
+            "url": "https://pbs.twimg.com/media/HYteRk6XgAA-4Vt.jpg?name=orig",
+            "width": 1240,
+            "height": 680
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128898904921964544",
+            "url": "https://pbs.twimg.com/media/HYteRk6XgAA-4Vt.jpg?name=orig",
+            "width": 1240,
+            "height": 680
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128898925448888782",
+        "id": "2128898925448888782",
+        "text": "Bitcoin realized loss hit $8,100,000,000 yesterday.\n\nHighest level ever in history.",
+        "raw_text": {
+          "text": "Bitcoin realized loss hit $8,100,000,000 yesterday.\n\nHighest level ever in history. https://t.co/ONnDYLRp3E",
+          "display_text_range": [
+            0,
+            83
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                84,
+                107
+              ],
+              "id": "2128898904921964544",
+              "display": "pic.x.com/ONnDYLRp3E",
+              "original": "https://t.co/ONnDYLRp3E",
+              "replacement": "https://x.com/TedPillows/status/2128898925448888782/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 66,
+        "reposts": 26,
+        "likes": 524,
+        "bookmarks": 20,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 17:07:11 +0000 2026",
+        "created_timestamp": 1796404031,
+        "possibly_sensitive": false,
+        "views": 24140,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128898904921964544",
+              "url": "https://pbs.twimg.com/media/HYteRk6XgAA-4Vt.jpg?name=orig",
+              "width": 1240,
+              "height": 680
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128898904921964544",
+              "url": "https://pbs.twimg.com/media/HYteRk6XgAA-4Vt.jpg?name=orig",
+              "width": 1240,
+              "height": 680
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128908753852375135",
+      "id": "2128908753852375135",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T17:46:14.000Z",
+      "created_timestamp": 1796406374000,
+      "text": "I've got a really bad feeling about $ETH right now.\n\nI think a crash is coming.",
+      "url": "https://x.com/Alejandro_XBT/status/2128908753852375135",
+      "lang": "en",
+      "likes": 113,
+      "reposts": 3,
+      "quotes": 3,
+      "replies": 23,
+      "views": 8460,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128908753852375135",
+        "id": "2128908753852375135",
+        "text": "I've got a really bad feeling about $ETH right now.\n\nI think a crash is coming.",
+        "raw_text": {
+          "text": "I've got a really bad feeling about $ETH right now.\n\nI think a crash is coming.",
+          "display_text_range": [
+            0,
+            79
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                36,
+                40
+              ],
+              "original": "ETH"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 23,
+        "reposts": 3,
+        "likes": 113,
+        "bookmarks": 7,
+        "quotes": 3,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 17:46:14 +0000 2026",
+        "created_timestamp": 1796406374,
+        "views": 8460,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128913347739636216",
+      "id": "2128913347739636216",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T18:04:30.000Z",
+      "created_timestamp": 1796407470000,
+      "text": "Most of you are probably too young to remember this, but even stocks like $NVDA experienced brutal periods of stagnation.\n\nNVIDIA fell 85% between 2007 and 2008 and didn't reclaim its previous all-time high until 2016.\n\nAlmost nine years underwater.\n\nJust because an asset has an incredibly promising future doesn't mean it can't spend years in a bear market.",
+      "url": "https://x.com/Alejandro_XBT/status/2128913347739636216",
+      "lang": "en",
+      "likes": 45,
+      "reposts": 3,
+      "quotes": 0,
+      "replies": 4,
+      "views": 3918,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128912983233277952",
+            "url": "https://pbs.twimg.com/media/HYtrFCtWMAAF5oZ.jpg?name=orig",
+            "width": 1992,
+            "height": 1228
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128912983233277952",
+            "url": "https://pbs.twimg.com/media/HYtrFCtWMAAF5oZ.jpg?name=orig",
+            "width": 1992,
+            "height": 1228
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128913347739636216",
+        "id": "2128913347739636216",
+        "text": "Most of you are probably too young to remember this, but even stocks like $NVDA experienced brutal periods of stagnation.\n\nNVIDIA fell 85% between 2007 and 2008 and didn't reclaim its previous all-time high until 2016.\n\nAlmost nine years underwater.\n\nJust because an asset has an incredibly promising future doesn't mean it can't spend years in a bear market.",
+        "raw_text": {
+          "text": "Most of you are probably too young to remember this, but even stocks like $NVDA experienced brutal periods of stagnation.\n\nNVIDIA fell 85% between 2007 and 2008 and didn't reclaim its previous all-time high until 2016.\n\nAlmost nine years underwater.\n\nJust because an asset has an incredibly promising future doesn't mean it can't spend years in a bear market.",
+          "display_text_range": [
+            0,
+            359
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                74,
+                79
+              ],
+              "original": "NVDA"
+            },
+            {
+              "type": "media",
+              "indices": [
+                280,
+                303
+              ],
+              "id": "2128912983233277952",
+              "display": "pic.x.com/VZlruGZ5bh",
+              "original": "https://t.co/VZlruGZ5bh",
+              "replacement": "https://x.com/Alejandro_XBT/status/2128913347739636216/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 4,
+        "reposts": 3,
+        "likes": 45,
+        "bookmarks": 3,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 18:04:30 +0000 2026",
+        "created_timestamp": 1796407470,
+        "possibly_sensitive": false,
+        "views": 3918,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128912983233277952",
+              "url": "https://pbs.twimg.com/media/HYtrFCtWMAAF5oZ.jpg?name=orig",
+              "width": 1992,
+              "height": 1228
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128912983233277952",
+              "url": "https://pbs.twimg.com/media/HYtrFCtWMAAF5oZ.jpg?name=orig",
+              "width": 1992,
+              "height": 1228
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "Alejandro_XBT",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128913634227351742",
+      "id": "2128913634227351742",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-04T18:05:38.000Z",
+      "created_timestamp": 1796407538000,
+      "text": "4th Dec 2024: Bitcoin hit $100,000 for the first time.\n\n4th Dec 2026: Bitcoin dropped below $50,000.",
+      "url": "https://x.com/TedPillows/status/2128913634227351742",
+      "lang": "en",
+      "likes": 440,
+      "reposts": 24,
+      "quotes": 3,
+      "replies": 87,
+      "views": 21473,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2128913308178669569",
+            "url": "https://pbs.twimg.com/media/HYtrX9OXYAEoJb1.png?name=orig",
+            "width": 652,
+            "height": 731
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2128913308178669569",
+            "url": "https://pbs.twimg.com/media/HYtrX9OXYAEoJb1.png?name=orig",
+            "width": 652,
+            "height": 731
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2128913634227351742",
+        "id": "2128913634227351742",
+        "text": "4th Dec 2024: Bitcoin hit $100,000 for the first time.\n\n4th Dec 2026: Bitcoin dropped below $50,000.",
+        "raw_text": {
+          "text": "4th Dec 2024: Bitcoin hit $100,000 for the first time.\n\n4th Dec 2026: Bitcoin dropped below $50,000. https://t.co/Wrdqt2FcLb",
+          "display_text_range": [
+            0,
+            100
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                101,
+                124
+              ],
+              "id": "2128913308178669569",
+              "display": "pic.x.com/Wrdqt2FcLb",
+              "original": "https://t.co/Wrdqt2FcLb",
+              "replacement": "https://x.com/TedPillows/status/2128913634227351742/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 326811,
+          "following": 16984,
+          "likes": 374877,
+          "media_count": 11814,
+          "statuses": 250253,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 87,
+        "reposts": 24,
+        "likes": 440,
+        "bookmarks": 11,
+        "quotes": 3,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 18:05:38 +0000 2026",
+        "created_timestamp": 1796407538,
+        "possibly_sensitive": false,
+        "views": 21473,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2128913308178669569",
+              "url": "https://pbs.twimg.com/media/HYtrX9OXYAEoJb1.png?name=orig",
+              "width": 652,
+              "height": 731
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2128913308178669569",
+              "url": "https://pbs.twimg.com/media/HYtrX9OXYAEoJb1.png?name=orig",
+              "width": 652,
+              "height": 731
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2128926532244844886",
+      "id": "2128926532244844886",
+      "author": {
+        "screen_name": "Alejandro_XBT",
+        "name": "Alejandro₿TC"
+      },
+      "created_at": "2026-12-04T18:56:53.000Z",
+      "created_timestamp": 1796410613000,
+      "text": "Enjoy, bulls.",
+      "url": "https://x.com/Alejandro_XBT/status/2128926532244844886",
+      "lang": "en",
+      "likes": 3,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 0,
+      "views": 851,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2102109248125579353",
+        "id": "2102109248125579353",
+        "text": "A lot of people are going to lose their minds when I RT this in a few months and Bitcoin is sitting around $40K.\n\n98% of CT is trapped in the idea that the bottom is already in and a new bull market is starting.\n\nThe bloodbath is going to be brutal. $BTC",
+        "raw_text": {
+          "text": "A lot of people are going to lose their minds when I RT this in a few months and Bitcoin is sitting around $40K.\n\n98% of CT is trapped in the idea that the bottom is already in and a new bull market is starting.\n\nThe bloodbath is going to be brutal. $BTC https://t.co/lBmLty88qK",
+          "display_text_range": [
+            0,
+            254
+          ],
+          "facets": [
+            {
+              "type": "symbol",
+              "indices": [
+                250,
+                254
+              ],
+              "original": "BTC"
+            },
+            {
+              "type": "media",
+              "indices": [
+                255,
+                278
+              ],
+              "id": "2102108784541777920",
+              "display": "pic.x.com/lBmLty88qK",
+              "original": "https://t.co/lBmLty88qK",
+              "replacement": "https://x.com/Alejandro_XBT/status/2102109248125579353/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 379,
+        "reposts": 48,
+        "likes": 549,
+        "bookmarks": 141,
+        "quotes": 25,
+        "embed_card": "summary_large_image",
+        "created_at": "Mon Sep 21 18:54:34 +0000 2026",
+        "created_timestamp": 1790016874,
+        "possibly_sensitive": false,
+        "views": 209726,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2102108784541777920",
+              "url": "https://pbs.twimg.com/media/HSwwzVXXQAARnko.jpg?name=orig",
+              "width": 1981,
+              "height": 1230
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2102108784541777920",
+              "url": "https://pbs.twimg.com/media/HSwwzVXXQAARnko.jpg?name=orig",
+              "width": 1981,
+              "height": 1230
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-04T18:54:48.089Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Alejandro_XBT/status/2128926532244844886",
+        "id": "2128926532244844886",
+        "text": "Enjoy, bulls.",
+        "raw_text": {
+          "text": "Enjoy, bulls.",
+          "display_text_range": [
+            0,
+            13
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Alejandro_XBT",
+          "url": "https://x.com/Alejandro_XBT",
+          "id": "4001513242",
+          "followers": 113453,
+          "following": 504,
+          "likes": 49323,
+          "media_count": 7301,
+          "statuses": 29174,
+          "name": "Alejandro₿TC",
+          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+          "raw_description": {
+            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  31,
+                  47
+                ],
+                "original": "alphadoctrine_x",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+          "joined": "Tue Oct 20 10:56:32 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://alphadoctrine.io/subscribe",
+            "display_url": "alphadoctrine.io/subscribe"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Fri Dec 04 18:56:53 +0000 2026",
+        "created_timestamp": 1796410613,
+        "views": 851,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/Alejandro_XBT/status/2102109248125579353",
+          "id": "2102109248125579353",
+          "text": "A lot of people are going to lose their minds when I RT this in a few months and Bitcoin is sitting around $40K.\n\n98% of CT is trapped in the idea that the bottom is already in and a new bull market is starting.\n\nThe bloodbath is going to be brutal. $BTC",
+          "raw_text": {
+            "text": "A lot of people are going to lose their minds when I RT this in a few months and Bitcoin is sitting around $40K.\n\n98% of CT is trapped in the idea that the bottom is already in and a new bull market is starting.\n\nThe bloodbath is going to be brutal. $BTC https://t.co/lBmLty88qK",
+            "display_text_range": [
+              0,
+              254
+            ],
+            "facets": [
+              {
+                "type": "symbol",
+                "indices": [
+                  250,
+                  254
+                ],
+                "original": "BTC"
+              },
+              {
+                "type": "media",
+                "indices": [
+                  255,
+                  278
+                ],
+                "id": "2102108784541777920",
+                "display": "pic.x.com/lBmLty88qK",
+                "original": "https://t.co/lBmLty88qK",
+                "replacement": "https://x.com/Alejandro_XBT/status/2102109248125579353/photo/1"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "Alejandro_XBT",
+            "url": "https://x.com/Alejandro_XBT",
+            "id": "4001513242",
+            "followers": 113453,
+            "following": 504,
+            "likes": 49323,
+            "media_count": 7301,
+            "statuses": 29174,
+            "name": "Alejandro₿TC",
+            "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+            "raw_description": {
+              "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
+              "facets": [
+                {
+                  "type": "mention",
+                  "indices": [
+                    31,
+                    47
+                  ],
+                  "original": "alphadoctrine_x",
+                  "id": ""
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
+            "joined": "Tue Oct 20 10:56:32 +0000 2015",
+            "protected": false,
+            "website": {
+              "url": "https://alphadoctrine.io/subscribe",
+              "display_url": "alphadoctrine.io/subscribe"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 379,
+          "reposts": 48,
+          "likes": 549,
+          "bookmarks": 141,
+          "quotes": 25,
+          "embed_card": "summary_large_image",
+          "created_at": "Mon Sep 21 18:54:34 +0000 2026",
+          "created_timestamp": 1790016874,
+          "possibly_sensitive": false,
+          "views": 209726,
+          "is_note_tweet": false,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2102108784541777920",
+                "url": "https://pbs.twimg.com/media/HSwwzVXXQAARnko.jpg?name=orig",
+                "width": 1981,
+                "height": 1230
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2102108784541777920",
+                "url": "https://pbs.twimg.com/media/HSwwzVXXQAARnko.jpg?name=orig",
+                "width": 1981,
+                "height": 1230
+              }
+            ]
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
         "provider": "twitter",
         "reposted_by": null
       },

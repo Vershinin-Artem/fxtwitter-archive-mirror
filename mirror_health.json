@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-04T09:53:38.258Z",
-  "status": "ok",
+  "checked_at": "2026-12-04T18:54:48.089Z",
+  "status": "partial",
   "source": "direct_fxtwitter",
-  "successful_accounts": 13,
+  "successful_accounts": 9,
   "required_accounts": 13,
   "accounts": {
     "Pentosh1": {
@@ -14,14 +14,14 @@
     "DonAlt": {
       "ok": true,
       "fetched": 40,
-      "new": 3,
+      "new": 0,
       "error": null
     },
     "SalsaTekila": {
-      "ok": true,
-      "fetched": 39,
-      "new": 4,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "HsakaTrades": {
       "ok": true,
@@ -31,20 +31,20 @@
     },
     "TedPillows": {
       "ok": true,
-      "fetched": 38,
-      "new": 8,
+      "fetched": 37,
+      "new": 16,
       "error": null
     },
     "inmortalcrypto": {
       "ok": true,
       "fetched": 38,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "DaanCrypto": {
       "ok": true,
       "fetched": 38,
-      "new": 4,
+      "new": 2,
       "error": null
     },
     "Sheldino_D": {
@@ -54,10 +54,10 @@
       "error": null
     },
     "CryptoKid": {
-      "ok": true,
-      "fetched": 38,
-      "new": 29,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "cryptolimbo": {
       "ok": true,
@@ -66,21 +66,21 @@
       "error": null
     },
     "DeFi_Paanda": {
-      "ok": true,
-      "fetched": 38,
-      "new": 2,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "DrProfitCrypto": {
-      "ok": true,
-      "fetched": 36,
+      "ok": false,
+      "fetched": 0,
       "new": 0,
-      "error": null
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "Alejandro_XBT": {
       "ok": true,
-      "fetched": 39,
-      "new": 5,
+      "fetched": 40,
+      "new": 8,
       "error": null
     }
   }
