@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "count": 86,
+  "count": 87,
   "tweets": [
     {
       "tweet_id": "2128674497087918549",
@@ -6360,6 +6360,113 @@
       "tracked_account": "TedPillows",
       "is_repost": false,
       "post_type": "original"
+    },
+    {
+      "tweet_id": "2128882562588131728",
+      "id": "2128882562588131728",
+      "author": {
+        "screen_name": "Rajatsoni",
+        "name": "Rajat Soni, CFA"
+      },
+      "created_at": "2026-12-04T16:02:10.000Z",
+      "created_timestamp": 1796400130000,
+      "text": "Let me tell you a joke:\n\nEveryone thinks Bitcoin is about to get hacked, so they're selling it to hold dollars in their bank account",
+      "url": "https://x.com/Rajatsoni/status/2128882562588131728",
+      "lang": "en",
+      "likes": 3108,
+      "reposts": 282,
+      "quotes": 43,
+      "replies": 223,
+      "views": 79556,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-05T18:53:32.490Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/Rajatsoni/status/2128882562588131728",
+        "id": "2128882562588131728",
+        "text": "Let me tell you a joke:\n\nEveryone thinks Bitcoin is about to get hacked, so they're selling it to hold dollars in their bank account",
+        "raw_text": {
+          "text": "Let me tell you a joke:\n\nEveryone thinks Bitcoin is about to get hacked, so they're selling it to hold dollars in their bank account",
+          "display_text_range": [
+            0,
+            132
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "Rajatsoni",
+          "url": "https://x.com/Rajatsoni",
+          "id": "1422806507800956929",
+          "followers": 136553,
+          "following": 2108,
+          "likes": 97388,
+          "media_count": 3355,
+          "statuses": 72752,
+          "name": "Rajat Soni, CFA",
+          "description": "💼 10 years of finance industry experience\n🧠 1 BTC = ∞ USD. I help 30-55 year olds retire 10 years early. https://youtu.be/hqJN5X5UDlQ",
+          "raw_description": {
+            "text": "💼 10 years of finance industry experience\n🧠 1 BTC = ∞ USD. I help 30-55 year olds retire 10 years early. https://t.co/dkzSiZNQxm",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  105,
+                  128
+                ],
+                "original": "https://t.co/dkzSiZNQxm",
+                "replacement": "https://youtu.be/hqJN5X5UDlQ",
+                "display": "youtu.be/hqJN5X5UDlQ"
+              }
+            ]
+          },
+          "location": "Toronto, Ontario",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1422806507800956929/1779230757",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1516875106454224896/B51-9qxJ_200x200.jpg",
+          "joined": "Wed Aug 04 06:28:13 +0000 2021",
+          "protected": false,
+          "website": {
+            "url": "https://youtube.com/@rajatsonifinance",
+            "display_url": "youtube.com/@rajatsonifina…"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 223,
+        "reposts": 282,
+        "likes": 3108,
+        "bookmarks": 87,
+        "quotes": 43,
+        "embed_card": "tweet",
+        "created_at": "Fri Dec 04 16:02:10 +0000 2026",
+        "created_timestamp": 1796400130,
+        "views": 79556,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": {
+          "id": "1443582062963822599",
+          "name": "Crypto Kid",
+          "screen_name": "CryptoKid",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126954225548791808/vO8A-2kp_200x200.jpg",
+          "url": "https://x.com/CryptoKid"
+        }
+      },
+      "tracked_account": "CryptoKid",
+      "is_repost": true,
+      "post_type": "repost",
+      "repost_original_author": "Rajatsoni"
     },
     {
       "tweet_id": "2128885739362607343",
