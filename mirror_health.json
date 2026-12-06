@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-06T00:52:29.488Z",
+  "checked_at": "2026-12-06T08:43:05.170Z",
   "status": "partial",
   "source": "direct_fxtwitter",
-  "successful_accounts": 11,
+  "successful_accounts": 12,
   "required_accounts": 13,
   "accounts": {
     "Pentosh1": {
@@ -12,15 +12,15 @@
       "error": null
     },
     "DonAlt": {
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 40,
       "new": 0,
-      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": null
     },
     "SalsaTekila": {
       "ok": true,
       "fetched": 38,
-      "new": 10,
+      "new": 3,
       "error": null
     },
     "HsakaTrades": {
@@ -31,20 +31,20 @@
     },
     "TedPillows": {
       "ok": true,
-      "fetched": 35,
-      "new": 1,
+      "fetched": 36,
+      "new": 4,
       "error": null
     },
     "inmortalcrypto": {
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 37,
       "new": 0,
-      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": null
     },
     "DaanCrypto": {
       "ok": true,
       "fetched": 39,
-      "new": 3,
+      "new": 0,
       "error": null
     },
     "Sheldino_D": {
@@ -54,10 +54,10 @@
       "error": null
     },
     "CryptoKid": {
-      "ok": true,
-      "fetched": 39,
+      "ok": false,
+      "fetched": 0,
       "new": 0,
-      "error": null
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "cryptolimbo": {
       "ok": true,
@@ -68,7 +68,7 @@
     "DeFi_Paanda": {
       "ok": true,
       "fetched": 38,
-      "new": 3,
+      "new": 0,
       "error": null
     },
     "DrProfitCrypto": {
@@ -80,7 +80,7 @@
     "Alejandro_XBT": {
       "ok": true,
       "fetched": 40,
-      "new": 3,
+      "new": 0,
       "error": null
     }
   }

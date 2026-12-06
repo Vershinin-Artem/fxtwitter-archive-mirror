@@ -1,8 +1,980 @@
 {
-  "updated_at": "2026-12-06T00:52:29.488Z",
-  "latest_tweet_created_at": "2026-12-05T22:58:55.000Z",
+  "updated_at": "2026-12-06T08:43:05.170Z",
+  "latest_tweet_created_at": "2026-12-06T08:41:39.000Z",
   "count": 200,
   "tweets": [
+    {
+      "tweet_id": "2129496477559083071",
+      "id": "2129496477559083071",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-06T08:41:39.000Z",
+      "created_timestamp": 1796546499000,
+      "text": "Elon Musk agrees that Bitcoin is extremely safe.\n\nI have been calling this since all these FUD started.\n\nThis was just a coordinated plan to crash BTC and scoop it up at cheap, and they successfully did it.",
+      "url": "https://x.com/TedPillows/status/2129496477559083071",
+      "lang": "en",
+      "likes": 30,
+      "reposts": 3,
+      "quotes": 0,
+      "replies": 5,
+      "views": 3962,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2129495731073392640",
+            "url": "https://pbs.twimg.com/media/HY19FblXIAAYjdh.png?name=orig",
+            "width": 737,
+            "height": 497
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2129495731073392640",
+            "url": "https://pbs.twimg.com/media/HY19FblXIAAYjdh.png?name=orig",
+            "width": 737,
+            "height": 497
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2129496477559083071",
+        "id": "2129496477559083071",
+        "text": "Elon Musk agrees that Bitcoin is extremely safe.\n\nI have been calling this since all these FUD started.\n\nThis was just a coordinated plan to crash BTC and scoop it up at cheap, and they successfully did it.",
+        "raw_text": {
+          "text": "Elon Musk agrees that Bitcoin is extremely safe.\n\nI have been calling this since all these FUD started.\n\nThis was just a coordinated plan to crash BTC and scoop it up at cheap, and they successfully did it. https://t.co/oYNyP2RgPh",
+          "display_text_range": [
+            0,
+            206
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                207,
+                230
+              ],
+              "id": "2129495731073392640",
+              "display": "pic.x.com/oYNyP2RgPh",
+              "original": "https://t.co/oYNyP2RgPh",
+              "replacement": "https://x.com/TedPillows/status/2129496477559083071/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 327193,
+          "following": 16984,
+          "likes": 374845,
+          "media_count": 11827,
+          "statuses": 250304,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 3,
+        "likes": 30,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "summary_large_image",
+        "created_at": "Sun Dec 06 08:41:39 +0000 2026",
+        "created_timestamp": 1796546499,
+        "possibly_sensitive": false,
+        "views": 3962,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2129495731073392640",
+              "url": "https://pbs.twimg.com/media/HY19FblXIAAYjdh.png?name=orig",
+              "width": 737,
+              "height": 497
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2129495731073392640",
+              "url": "https://pbs.twimg.com/media/HY19FblXIAAYjdh.png?name=orig",
+              "width": 737,
+              "height": 497
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2129488196606239139",
+      "id": "2129488196606239139",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-06T08:08:44.000Z",
+      "created_timestamp": 1796544524000,
+      "text": "If you need some hopium. Read my post from yesterday.",
+      "url": "https://x.com/TedPillows/status/2129488196606239139",
+      "lang": "en",
+      "likes": 74,
+      "reposts": 2,
+      "quotes": 0,
+      "replies": 13,
+      "views": 10191,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2129127151781773795",
+        "id": "2129127151781773795",
+        "text": "I am crunching my head. What if this is the moment when the entire digital asset space starts upgrading at full speed, while the traditional financial system is forced to move on-chain to benefit from the security and infrastructure needed for the future?\n\nThe challenge is that the traditional financial system is massive, outdated, and built on legacy infrastructure. It simply isn’t designed to adapt and transform at the same speed as the digital asset space.\n\nThat creates a fascinating situation: the digital world is evolving rapidly, while the old financial system is struggling to keep up.\n\nIf these two transformations collide at the same time, we could be looking at the perfect storm.\n\nThen Ethereum and Bitcoin is the bet of the century.",
+        "raw_text": {
+          "text": "I am crunching my head. What if this is the moment when the entire digital asset space starts upgrading at full speed, while the traditional financial system is forced to move on-chain to benefit from the security and infrastructure needed for the future?\n\nThe challenge is that the traditional financial system is massive, outdated, and built on legacy infrastructure. It simply isn’t designed to adapt and transform at the same speed as the digital asset space.\n\nThat creates a fascinating situation: the digital world is evolving rapidly, while the old financial system is struggling to keep up.\n\nIf these two transformations collide at the same time, we could be looking at the perfect storm.\n\nThen Ethereum and Bitcoin is the bet of the century.",
+          "display_text_range": [
+            0,
+            750
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 327193,
+          "following": 16984,
+          "likes": 374845,
+          "media_count": 11827,
+          "statuses": 250304,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 184,
+        "reposts": 134,
+        "likes": 1653,
+        "bookmarks": 186,
+        "quotes": 35,
+        "embed_card": "tweet",
+        "created_at": "Sat Dec 05 08:14:04 +0000 2026",
+        "created_timestamp": 1796458444,
+        "views": 155574,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2129488196606239139",
+        "id": "2129488196606239139",
+        "text": "If you need some hopium. Read my post from yesterday.",
+        "raw_text": {
+          "text": "If you need some hopium. Read my post from yesterday.",
+          "display_text_range": [
+            0,
+            53
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 327193,
+          "following": 16984,
+          "likes": 374845,
+          "media_count": 11827,
+          "statuses": 250304,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 13,
+        "reposts": 2,
+        "likes": 74,
+        "bookmarks": 6,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 08:08:44 +0000 2026",
+        "created_timestamp": 1796544524,
+        "views": 10191,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/TedPillows/status/2129127151781773795",
+          "id": "2129127151781773795",
+          "text": "I am crunching my head. What if this is the moment when the entire digital asset space starts upgrading at full speed, while the traditional financial system is forced to move on-chain to benefit from the security and infrastructure needed for the future?\n\nThe challenge is that the traditional financial system is massive, outdated, and built on legacy infrastructure. It simply isn’t designed to adapt and transform at the same speed as the digital asset space.\n\nThat creates a fascinating situation: the digital world is evolving rapidly, while the old financial system is struggling to keep up.\n\nIf these two transformations collide at the same time, we could be looking at the perfect storm.\n\nThen Ethereum and Bitcoin is the bet of the century.",
+          "raw_text": {
+            "text": "I am crunching my head. What if this is the moment when the entire digital asset space starts upgrading at full speed, while the traditional financial system is forced to move on-chain to benefit from the security and infrastructure needed for the future?\n\nThe challenge is that the traditional financial system is massive, outdated, and built on legacy infrastructure. It simply isn’t designed to adapt and transform at the same speed as the digital asset space.\n\nThat creates a fascinating situation: the digital world is evolving rapidly, while the old financial system is struggling to keep up.\n\nIf these two transformations collide at the same time, we could be looking at the perfect storm.\n\nThen Ethereum and Bitcoin is the bet of the century.",
+            "display_text_range": [
+              0,
+              750
+            ],
+            "facets": []
+          },
+          "author": {
+            "screen_name": "TedPillows",
+            "url": "https://x.com/TedPillows",
+            "id": "3222562058",
+            "followers": 327193,
+            "following": 16984,
+            "likes": 374845,
+            "media_count": 11827,
+            "statuses": 250304,
+            "name": "Ted",
+            "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "raw_description": {
+              "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+              "facets": []
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+            "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+            "joined": "Thu May 21 18:01:13 +0000 2015",
+            "protected": false,
+            "website": {
+              "url": "https://tedpillows.substack.com/",
+              "display_url": "tedpillows.substack.com"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 184,
+          "reposts": 134,
+          "likes": 1653,
+          "bookmarks": 186,
+          "quotes": 35,
+          "embed_card": "tweet",
+          "created_at": "Sat Dec 05 08:14:04 +0000 2026",
+          "created_timestamp": 1796458444,
+          "views": 155574,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {},
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2129453762016162198",
+      "id": "2129453762016162198",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-06T05:51:54.000Z",
+      "created_timestamp": 1796536314000,
+      "text": "I’m putting together an in-depth thesis for my X subscribers, outlining my final scenario for the upcoming price action.\n\nI’ll break down my bottom scenario, what I expect to happen, and exactly how I plan to position myself and play it.\n\nThe coming days could be crucial. Stay alert and be ready.",
+      "url": "https://x.com/TedPillows/status/2129453762016162198",
+      "lang": "en",
+      "likes": 134,
+      "reposts": 5,
+      "quotes": 0,
+      "replies": 40,
+      "views": 18264,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2129453762016162198",
+        "id": "2129453762016162198",
+        "text": "I’m putting together an in-depth thesis for my X subscribers, outlining my final scenario for the upcoming price action.\n\nI’ll break down my bottom scenario, what I expect to happen, and exactly how I plan to position myself and play it.\n\nThe coming days could be crucial. Stay alert and be ready.",
+        "raw_text": {
+          "text": "I’m putting together an in-depth thesis for my X subscribers, outlining my final scenario for the upcoming price action.\n\nI’ll break down my bottom scenario, what I expect to happen, and exactly how I plan to position myself and play it.\n\nThe coming days could be crucial. Stay alert and be ready.",
+          "display_text_range": [
+            0,
+            297
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 327193,
+          "following": 16984,
+          "likes": 374845,
+          "media_count": 11827,
+          "statuses": 250304,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 40,
+        "reposts": 5,
+        "likes": 134,
+        "bookmarks": 4,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 05:51:54 +0000 2026",
+        "created_timestamp": 1796536314,
+        "views": 18264,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2129449192087064681",
+      "id": "2129449192087064681",
+      "author": {
+        "screen_name": "TedPillows",
+        "name": "Ted"
+      },
+      "created_at": "2026-12-06T05:33:45.000Z",
+      "created_timestamp": 1796535225000,
+      "text": "Driving to Abu Dhabi and listening to the song of Saylor. \n\nI'm starting to like it 😂",
+      "url": "https://x.com/TedPillows/status/2129449192087064681",
+      "lang": "en",
+      "likes": 156,
+      "reposts": 4,
+      "quotes": 0,
+      "replies": 32,
+      "views": 15060,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TedPillows/status/2129449192087064681",
+        "id": "2129449192087064681",
+        "text": "Driving to Abu Dhabi and listening to the song of Saylor. \n\nI'm starting to like it 😂",
+        "raw_text": {
+          "text": "Driving to Abu Dhabi and listening to the song of Saylor. \n\nI'm starting to like it 😂",
+          "display_text_range": [
+            0,
+            85
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "TedPillows",
+          "url": "https://x.com/TedPillows",
+          "id": "3222562058",
+          "followers": 327193,
+          "following": 16984,
+          "likes": 374845,
+          "media_count": 11827,
+          "statuses": 250304,
+          "name": "Ted",
+          "description": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+          "raw_description": {
+            "text": "Survived 2 crypto cycles. Turning Bitcoin and Ethereum, on-chain data and macro signals into actionable trades. Research: ↓",
+            "facets": []
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/3222562058/1682430866",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1741174664573902849/luD7tU5P_200x200.jpg",
+          "joined": "Thu May 21 18:01:13 +0000 2015",
+          "protected": false,
+          "website": {
+            "url": "https://tedpillows.substack.com/",
+            "display_url": "tedpillows.substack.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 32,
+        "reposts": 4,
+        "likes": 156,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 05:33:45 +0000 2026",
+        "created_timestamp": 1796535225,
+        "views": 15060,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2129418414385185056",
+      "id": "2129418414385185056",
+      "author": {
+        "screen_name": "LomahCrypto",
+        "name": "Loma"
+      },
+      "created_at": "2026-12-06T03:31:27.000Z",
+      "created_timestamp": 1796527887000,
+      "text": "So you’re telling me that everyone is posting that they’re done with crypto and/or have sold a large majority of their Bitcoin…..\n\nAnd we’ve hit a low on liquidations 5X as big as FTX……\n\nWhere we’ve essentially hit HTF/MTF support….. where everyone wants one final leg down..\n\nOkay! Sounds like a great environment to short.",
+      "url": "https://x.com/LomahCrypto/status/2129418414385185056",
+      "lang": "en",
+      "likes": 514,
+      "reposts": 26,
+      "quotes": 3,
+      "replies": 36,
+      "views": 28054,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/LomahCrypto/status/2129418414385185056",
+        "id": "2129418414385185056",
+        "text": "So you’re telling me that everyone is posting that they’re done with crypto and/or have sold a large majority of their Bitcoin…..\n\nAnd we’ve hit a low on liquidations 5X as big as FTX……\n\nWhere we’ve essentially hit HTF/MTF support….. where everyone wants one final leg down..\n\nOkay! Sounds like a great environment to short.",
+        "raw_text": {
+          "text": "So you’re telling me that everyone is posting that they’re done with crypto and/or have sold a large majority of their Bitcoin…..\n\nAnd we’ve hit a low on liquidations 5X as big as FTX……\n\nWhere we’ve essentially hit HTF/MTF support….. where everyone wants one final leg down..\n\nOkay! Sounds like a great environment to short.",
+          "display_text_range": [
+            0,
+            324
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "LomahCrypto",
+          "url": "https://x.com/LomahCrypto",
+          "id": "995500158417711104",
+          "followers": 317016,
+          "following": 2237,
+          "likes": 122223,
+          "media_count": 6905,
+          "statuses": 28457,
+          "name": "Loma",
+          "description": "@thehavencrypto ︴@egirl_capital",
+          "raw_description": {
+            "text": "@thehavencrypto ︴@egirl_capital",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  0,
+                  15
+                ],
+                "original": "thehavencrypto",
+                "id": ""
+              },
+              {
+                "type": "mention",
+                "indices": [
+                  17,
+                  31
+                ],
+                "original": "egirl_capital",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/995500158417711104/1634187713",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1537185920046096384/a5N-KEkn_200x200.jpg",
+          "joined": "Sun May 13 03:05:08 +0000 2018",
+          "protected": false,
+          "website": {
+            "url": "https://whop.com/thehaven/?a=loma",
+            "display_url": "whop.com/thehaven/?a=lo…"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 36,
+        "reposts": 26,
+        "likes": 514,
+        "bookmarks": 24,
+        "quotes": 3,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 03:31:27 +0000 2026",
+        "created_timestamp": 1796527887,
+        "views": 28054,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": {
+          "id": "1566114613",
+          "name": "SalsaTekila",
+          "screen_name": "SalsaTekila",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "url": "https://x.com/SalsaTekila"
+        }
+      },
+      "tracked_account": "SalsaTekila",
+      "is_repost": true,
+      "post_type": "repost",
+      "repost_original_author": "LomahCrypto"
+    },
+    {
+      "tweet_id": "2129412409626673552",
+      "id": "2129412409626673552",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-12-06T03:07:35.000Z",
+      "created_timestamp": 1796526455000,
+      "text": "I'm 40% / 60% on 35k / 50k next. \n\nSlight tilt toward 50k as the FUD is refuted, devs are working after acknowledging the problem, and exchanges are pledging 8 figures toward solutions. \n\nI’d bet bit that this week closes higher than now.",
+      "url": "https://x.com/SalsaTekila/status/2129412409626673552",
+      "lang": "en",
+      "likes": 72,
+      "reposts": 3,
+      "quotes": 0,
+      "replies": 9,
+      "views": 7528,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/hedgedhog7/status/2129354870591471726",
+        "id": "2129354870591471726",
+        "text": "anaemic reaction off the lows, another leg loading",
+        "raw_text": {
+          "text": "anaemic reaction off the lows, another leg loading",
+          "display_text_range": [
+            0,
+            50
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "hedgedhog7",
+          "url": "https://x.com/hedgedhog7",
+          "id": "995167085666828288",
+          "followers": 89073,
+          "following": 585,
+          "likes": 8992,
+          "media_count": 33,
+          "statuses": 519,
+          "name": "hedgedhog",
+          "description": "@fisher8cap @nmss_gg",
+          "raw_description": {
+            "text": "@fisher8cap @nmss_gg",
+            "facets": [
+              {
+                "type": "mention",
+                "indices": [
+                  0,
+                  11
+                ],
+                "original": "fisher8cap",
+                "id": ""
+              },
+              {
+                "type": "mention",
+                "indices": [
+                  12,
+                  20
+                ],
+                "original": "nmss_gg",
+                "id": ""
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/995167085666828288/1757650945",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1966127896377827328/BhitYKBv_200x200.jpg",
+          "joined": "Sat May 12 05:01:37 +0000 2018",
+          "protected": false,
+          "website": {
+            "url": "https://xn--qeia.y.at/",
+            "display_url": "❤❤.y.at"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 26,
+        "reposts": 8,
+        "likes": 366,
+        "bookmarks": 22,
+        "quotes": 4,
+        "embed_card": "tweet",
+        "created_at": "Sat Dec 05 23:18:57 +0000 2026",
+        "created_timestamp": 1796512737,
+        "views": 35301,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2129412409626673552",
+        "id": "2129412409626673552",
+        "text": "I'm 40% / 60% on 35k / 50k next. \n\nSlight tilt toward 50k as the FUD is refuted, devs are working after acknowledging the problem, and exchanges are pledging 8 figures toward solutions. \n\nI’d bet bit that this week closes higher than now.",
+        "raw_text": {
+          "text": "I'm 40% / 60% on 35k / 50k next. \n\nSlight tilt toward 50k as the FUD is refuted, devs are working after acknowledging the problem, and exchanges are pledging 8 figures toward solutions. \n\nI’d bet bit that this week closes higher than now.",
+          "display_text_range": [
+            0,
+            238
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227606,
+          "following": 614,
+          "likes": 110291,
+          "media_count": 361,
+          "statuses": 2633,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 9,
+        "reposts": 3,
+        "likes": 72,
+        "bookmarks": 3,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 03:07:35 +0000 2026",
+        "created_timestamp": 1796526455,
+        "views": 7528,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/hedgedhog7/status/2129354870591471726",
+          "id": "2129354870591471726",
+          "text": "anaemic reaction off the lows, another leg loading",
+          "raw_text": {
+            "text": "anaemic reaction off the lows, another leg loading",
+            "display_text_range": [
+              0,
+              50
+            ],
+            "facets": []
+          },
+          "author": {
+            "screen_name": "hedgedhog7",
+            "url": "https://x.com/hedgedhog7",
+            "id": "995167085666828288",
+            "followers": 89073,
+            "following": 585,
+            "likes": 8992,
+            "media_count": 33,
+            "statuses": 519,
+            "name": "hedgedhog",
+            "description": "@fisher8cap @nmss_gg",
+            "raw_description": {
+              "text": "@fisher8cap @nmss_gg",
+              "facets": [
+                {
+                  "type": "mention",
+                  "indices": [
+                    0,
+                    11
+                  ],
+                  "original": "fisher8cap",
+                  "id": ""
+                },
+                {
+                  "type": "mention",
+                  "indices": [
+                    12,
+                    20
+                  ],
+                  "original": "nmss_gg",
+                  "id": ""
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/995167085666828288/1757650945",
+            "avatar_url": "https://pbs.twimg.com/profile_images/1966127896377827328/BhitYKBv_200x200.jpg",
+            "joined": "Sat May 12 05:01:37 +0000 2018",
+            "protected": false,
+            "website": {
+              "url": "https://xn--qeia.y.at/",
+              "display_url": "❤❤.y.at"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 26,
+          "reposts": 8,
+          "likes": 366,
+          "bookmarks": 22,
+          "quotes": 4,
+          "embed_card": "tweet",
+          "created_at": "Sat Dec 05 23:18:57 +0000 2026",
+          "created_timestamp": 1796512737,
+          "views": 35301,
+          "is_note_tweet": false,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {},
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2129409984484266331",
+      "id": "2129409984484266331",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-12-06T02:57:57.000Z",
+      "created_timestamp": 1796525877000,
+      "text": "Holding through this into the next ATH requires more than luck. Remember this when we make it in a year.",
+      "url": "https://x.com/SalsaTekila/status/2129409984484266331",
+      "lang": "en",
+      "likes": 141,
+      "reposts": 4,
+      "quotes": 1,
+      "replies": 10,
+      "views": 6647,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-06T08:43:05.170Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2129409984484266331",
+        "id": "2129409984484266331",
+        "text": "Holding through this into the next ATH requires more than luck. Remember this when we make it in a year.",
+        "raw_text": {
+          "text": "Holding through this into the next ATH requires more than luck. Remember this when we make it in a year.",
+          "display_text_range": [
+            0,
+            104
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227606,
+          "following": 614,
+          "likes": 110291,
+          "media_count": 361,
+          "statuses": 2633,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 10,
+        "reposts": 4,
+        "likes": 141,
+        "bookmarks": 2,
+        "quotes": 1,
+        "embed_card": "tweet",
+        "created_at": "Sun Dec 06 02:57:57 +0000 2026",
+        "created_timestamp": 1796525877,
+        "views": 6647,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
+      "is_repost": false,
+      "post_type": "original"
+    },
     {
       "tweet_id": "2129349829835067716",
       "id": "2129349829835067716",
@@ -32621,1085 +33593,6 @@
         "reposted_by": null
       },
       "tracked_account": "SalsaTekila",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128685216378318952",
-      "id": "2128685216378318952",
-      "author": {
-        "screen_name": "SalsaTekila",
-        "name": "SalsaTekila"
-      },
-      "created_at": "2026-12-04T02:57:59.000Z",
-      "created_timestamp": 1796353079000,
-      "text": "Bitcoin devs targeting early 2027 for fixes, GCR tweeting that 50k is deep value, Donalt projecting 250k targets, Elon Musk saying BTC is great engineered scarcity and will be fine....\n\n*Prices must be BOUNCING*\n\n*Checks the chart*",
-      "url": "https://x.com/SalsaTekila/status/2128685216378318952",
-      "lang": "en",
-      "likes": 345,
-      "reposts": 9,
-      "quotes": 0,
-      "replies": 25,
-      "views": 21559,
-      "quote": null,
-      "media": {
-        "all": [
-          {
-            "type": "photo",
-            "id": "2128685203573051392",
-            "url": "https://pbs.twimg.com/media/HYqb6hWaEAAGfdI.png?name=orig",
-            "width": 1363,
-            "height": 1276
-          }
-        ],
-        "photos": [
-          {
-            "type": "photo",
-            "id": "2128685203573051392",
-            "url": "https://pbs.twimg.com/media/HYqb6hWaEAAGfdI.png?name=orig",
-            "width": 1363,
-            "height": 1276
-          }
-        ],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/SalsaTekila/status/2128685216378318952",
-        "id": "2128685216378318952",
-        "text": "Bitcoin devs targeting early 2027 for fixes, GCR tweeting that 50k is deep value, Donalt projecting 250k targets, Elon Musk saying BTC is great engineered scarcity and will be fine....\n\n*Prices must be BOUNCING*\n\n*Checks the chart*",
-        "raw_text": {
-          "text": "Bitcoin devs targeting early 2027 for fixes, GCR tweeting that 50k is deep value, Donalt projecting 250k targets, Elon Musk saying BTC is great engineered scarcity and will be fine....\n\n*Prices must be BOUNCING*\n\n*Checks the chart* https://t.co/RH9kCrsp74",
-          "display_text_range": [
-            0,
-            231
-          ],
-          "facets": [
-            {
-              "type": "media",
-              "indices": [
-                232,
-                255
-              ],
-              "id": "2128685203573051392",
-              "display": "pic.x.com/RH9kCrsp74",
-              "original": "https://t.co/RH9kCrsp74",
-              "replacement": "https://x.com/SalsaTekila/status/2128685216378318952/photo/1"
-            }
-          ]
-        },
-        "author": {
-          "screen_name": "SalsaTekila",
-          "url": "https://x.com/SalsaTekila",
-          "id": "1566114613",
-          "followers": 227513,
-          "following": 614,
-          "likes": 110248,
-          "media_count": 355,
-          "statuses": 2590,
-          "name": "SalsaTekila",
-          "description": "washed bitcoin hodler",
-          "raw_description": {
-            "text": "washed bitcoin hodler",
-            "facets": []
-          },
-          "location": "Sombrero",
-          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
-          "joined": "Wed Jul 03 15:53:22 +0000 2013",
-          "protected": false,
-          "website": null,
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 25,
-        "reposts": 9,
-        "likes": 345,
-        "bookmarks": 24,
-        "quotes": 0,
-        "embed_card": "summary_large_image",
-        "created_at": "Fri Dec 04 02:57:59 +0000 2026",
-        "created_timestamp": 1796353079,
-        "possibly_sensitive": false,
-        "views": 21559,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {
-          "all": [
-            {
-              "type": "photo",
-              "id": "2128685203573051392",
-              "url": "https://pbs.twimg.com/media/HYqb6hWaEAAGfdI.png?name=orig",
-              "width": 1363,
-              "height": 1276
-            }
-          ],
-          "photos": [
-            {
-              "type": "photo",
-              "id": "2128685203573051392",
-              "url": "https://pbs.twimg.com/media/HYqb6hWaEAAGfdI.png?name=orig",
-              "width": 1363,
-              "height": 1276
-            }
-          ]
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "SalsaTekila",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128674497087918549",
-      "id": "2128674497087918549",
-      "author": {
-        "screen_name": "DonAlt",
-        "name": "DonAlt"
-      },
-      "created_at": "2026-12-04T02:15:23.000Z",
-      "created_timestamp": 1796350523000,
-      "text": "$BTC\n\nIt's that kind of time again",
-      "url": "https://x.com/DonAlt/status/2128674497087918549",
-      "lang": "en",
-      "likes": 2329,
-      "reposts": 108,
-      "quotes": 22,
-      "replies": 242,
-      "views": 200421,
-      "quote": null,
-      "media": {
-        "all": [
-          {
-            "type": "photo",
-            "id": "2128674298009399296",
-            "url": "https://pbs.twimg.com/media/HYqR_u9asAA0Bf4.png?name=orig",
-            "width": 3411,
-            "height": 1970
-          }
-        ],
-        "photos": [
-          {
-            "type": "photo",
-            "id": "2128674298009399296",
-            "url": "https://pbs.twimg.com/media/HYqR_u9asAA0Bf4.png?name=orig",
-            "width": 3411,
-            "height": 1970
-          }
-        ],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/DonAlt/status/2128674497087918549",
-        "id": "2128674497087918549",
-        "text": "$BTC\n\nIt's that kind of time again",
-        "raw_text": {
-          "text": "$BTC\n\nIt's that kind of time again https://t.co/2VKrsOVXXt",
-          "display_text_range": [
-            0,
-            34
-          ],
-          "facets": [
-            {
-              "type": "symbol",
-              "indices": [
-                0,
-                4
-              ],
-              "original": "BTC"
-            },
-            {
-              "type": "media",
-              "indices": [
-                35,
-                58
-              ],
-              "id": "2128674298009399296",
-              "display": "pic.x.com/2VKrsOVXXt",
-              "original": "https://t.co/2VKrsOVXXt",
-              "replacement": "https://x.com/DonAlt/status/2128674497087918549/photo/1"
-            }
-          ]
-        },
-        "author": {
-          "screen_name": "DonAlt",
-          "url": "https://x.com/DonAlt",
-          "id": "878219545785372673",
-          "followers": 793780,
-          "following": 528,
-          "likes": 31660,
-          "media_count": 5989,
-          "statuses": 39910,
-          "name": "DonAlt",
-          "description": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-          "raw_description": {
-            "text": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-            "facets": []
-          },
-          "location": "Pond",
-          "banner_url": "https://pbs.twimg.com/profile_banners/878219545785372673/1561981385",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1805463878471417857/hXKyF93b_200x200.png",
-          "joined": "Fri Jun 23 11:53:51 +0000 2017",
-          "protected": false,
-          "website": {
-            "url": "https://youtube.com/c/TechnicalRoundup",
-            "display_url": "youtube.com/c/TechnicalRou…"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 242,
-        "reposts": 108,
-        "likes": 2329,
-        "bookmarks": 237,
-        "quotes": 22,
-        "embed_card": "summary_large_image",
-        "created_at": "Fri Dec 04 02:15:23 +0000 2026",
-        "created_timestamp": 1796350523,
-        "possibly_sensitive": false,
-        "views": 200421,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {
-          "all": [
-            {
-              "type": "photo",
-              "id": "2128674298009399296",
-              "url": "https://pbs.twimg.com/media/HYqR_u9asAA0Bf4.png?name=orig",
-              "width": 3411,
-              "height": 1970
-            }
-          ],
-          "photos": [
-            {
-              "type": "photo",
-              "id": "2128674298009399296",
-              "url": "https://pbs.twimg.com/media/HYqR_u9asAA0Bf4.png?name=orig",
-              "width": 3411,
-              "height": 1970
-            }
-          ]
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "DonAlt",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128624741522997371",
-      "id": "2128624741522997371",
-      "author": {
-        "screen_name": "Alejandro_XBT",
-        "name": "Alejandro₿TC"
-      },
-      "created_at": "2026-12-03T22:57:40.000Z",
-      "created_timestamp": 1796338660000,
-      "text": "There is no Bitcoin bottom until this guy capitulates.\n\nThe script is already written.",
-      "url": "https://x.com/Alejandro_XBT/status/2128624741522997371",
-      "lang": "en",
-      "likes": 347,
-      "reposts": 14,
-      "quotes": 2,
-      "replies": 19,
-      "views": 19773,
-      "quote": {
-        "type": "status",
-        "url": "https://x.com/saylor/status/2128496979781058717",
-        "id": "2128496979781058717",
-        "text": "Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly demonstrated. I expect Bitcoin to keep pace with the rest of the digital world.",
-        "raw_text": {
-          "text": "Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly demonstrated. I expect Bitcoin to keep pace with the rest of the digital world.",
-          "display_text_range": [
-            0,
-            258
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "saylor",
-          "url": "https://x.com/saylor",
-          "id": "244647486",
-          "followers": 5220083,
-          "following": 808,
-          "likes": 13650,
-          "media_count": 2396,
-          "statuses": 8780,
-          "name": "Michael Saylor",
-          "description": "Bitcoin is http://Hope.com | $BTC Hodler | @Strategy Founder & Chairman | bio http://michael.com | free education http://saylor.org | $MSTR $STRC",
-          "raw_description": {
-            "text": "Bitcoin is https://t.co/KbbYe74DgB | $BTC Hodler | @Strategy Founder & Chairman | bio https://t.co/9Zlq0oHYnP | free education https://t.co/4L1s0ix7FE | $MSTR $STRC",
-            "facets": [
-              {
-                "type": "url",
-                "indices": [
-                  11,
-                  34
-                ],
-                "original": "https://t.co/KbbYe74DgB",
-                "replacement": "http://Hope.com",
-                "display": "Hope.com"
-              },
-              {
-                "type": "symbol",
-                "indices": [
-                  37,
-                  41
-                ],
-                "original": "BTC"
-              },
-              {
-                "type": "mention",
-                "indices": [
-                  51,
-                  60
-                ],
-                "original": "Strategy",
-                "id": ""
-              },
-              {
-                "type": "url",
-                "indices": [
-                  86,
-                  109
-                ],
-                "original": "https://t.co/9Zlq0oHYnP",
-                "replacement": "http://michael.com",
-                "display": "michael.com"
-              },
-              {
-                "type": "url",
-                "indices": [
-                  127,
-                  150
-                ],
-                "original": "https://t.co/4L1s0ix7FE",
-                "replacement": "http://saylor.org",
-                "display": "saylor.org"
-              },
-              {
-                "type": "symbol",
-                "indices": [
-                  153,
-                  158
-                ],
-                "original": "MSTR"
-              },
-              {
-                "type": "symbol",
-                "indices": [
-                  159,
-                  164
-                ],
-                "original": "STRC"
-              }
-            ]
-          },
-          "location": "Miami Beach, FL",
-          "banner_url": "https://pbs.twimg.com/profile_banners/244647486/1738781752",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1485632175932383235/8t0DGo6V_200x200.jpg",
-          "joined": "Sat Jan 29 20:11:04 +0000 2011",
-          "protected": false,
-          "website": {
-            "url": "https://strategy.com",
-            "display_url": "strategy.com"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 2040,
-        "reposts": 4045,
-        "likes": 39785,
-        "bookmarks": 1431,
-        "quotes": 536,
-        "embed_card": "tweet",
-        "created_at": "Thu Dec 03 14:30:00 +0000 2026",
-        "created_timestamp": 1796308200,
-        "views": 2077409,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/Alejandro_XBT/status/2128624741522997371",
-        "id": "2128624741522997371",
-        "text": "There is no Bitcoin bottom until this guy capitulates.\n\nThe script is already written.",
-        "raw_text": {
-          "text": "There is no Bitcoin bottom until this guy capitulates.\n\nThe script is already written.",
-          "display_text_range": [
-            0,
-            86
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "Alejandro_XBT",
-          "url": "https://x.com/Alejandro_XBT",
-          "id": "4001513242",
-          "followers": 113431,
-          "following": 504,
-          "likes": 49317,
-          "media_count": 7299,
-          "statuses": 29165,
-          "name": "Alejandro₿TC",
-          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
-          "raw_description": {
-            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
-            "facets": [
-              {
-                "type": "mention",
-                "indices": [
-                  31,
-                  47
-                ],
-                "original": "alphadoctrine_x",
-                "id": ""
-              }
-            ]
-          },
-          "location": "",
-          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
-          "joined": "Tue Oct 20 10:56:32 +0000 2015",
-          "protected": false,
-          "website": {
-            "url": "https://alphadoctrine.io/subscribe",
-            "display_url": "alphadoctrine.io/subscribe"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 19,
-        "reposts": 14,
-        "likes": 347,
-        "bookmarks": 16,
-        "quotes": 2,
-        "embed_card": "tweet",
-        "created_at": "Thu Dec 03 22:57:40 +0000 2026",
-        "created_timestamp": 1796338660,
-        "views": 19773,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "quote": {
-          "type": "status",
-          "url": "https://x.com/saylor/status/2128496979781058717",
-          "id": "2128496979781058717",
-          "text": "Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly demonstrated. I expect Bitcoin to keep pace with the rest of the digital world.",
-          "raw_text": {
-            "text": "Bitcoin can upgrade its cryptography, and developers are already preparing for the post-quantum era. No practical AI or quantum attack on Bitcoin’s cryptography has been publicly demonstrated. I expect Bitcoin to keep pace with the rest of the digital world.",
-            "display_text_range": [
-              0,
-              258
-            ],
-            "facets": []
-          },
-          "author": {
-            "screen_name": "saylor",
-            "url": "https://x.com/saylor",
-            "id": "244647486",
-            "followers": 5220083,
-            "following": 808,
-            "likes": 13650,
-            "media_count": 2396,
-            "statuses": 8780,
-            "name": "Michael Saylor",
-            "description": "Bitcoin is http://Hope.com | $BTC Hodler | @Strategy Founder & Chairman | bio http://michael.com | free education http://saylor.org | $MSTR $STRC",
-            "raw_description": {
-              "text": "Bitcoin is https://t.co/KbbYe74DgB | $BTC Hodler | @Strategy Founder & Chairman | bio https://t.co/9Zlq0oHYnP | free education https://t.co/4L1s0ix7FE | $MSTR $STRC",
-              "facets": [
-                {
-                  "type": "url",
-                  "indices": [
-                    11,
-                    34
-                  ],
-                  "original": "https://t.co/KbbYe74DgB",
-                  "replacement": "http://Hope.com",
-                  "display": "Hope.com"
-                },
-                {
-                  "type": "symbol",
-                  "indices": [
-                    37,
-                    41
-                  ],
-                  "original": "BTC"
-                },
-                {
-                  "type": "mention",
-                  "indices": [
-                    51,
-                    60
-                  ],
-                  "original": "Strategy",
-                  "id": ""
-                },
-                {
-                  "type": "url",
-                  "indices": [
-                    86,
-                    109
-                  ],
-                  "original": "https://t.co/9Zlq0oHYnP",
-                  "replacement": "http://michael.com",
-                  "display": "michael.com"
-                },
-                {
-                  "type": "url",
-                  "indices": [
-                    127,
-                    150
-                  ],
-                  "original": "https://t.co/4L1s0ix7FE",
-                  "replacement": "http://saylor.org",
-                  "display": "saylor.org"
-                },
-                {
-                  "type": "symbol",
-                  "indices": [
-                    153,
-                    158
-                  ],
-                  "original": "MSTR"
-                },
-                {
-                  "type": "symbol",
-                  "indices": [
-                    159,
-                    164
-                  ],
-                  "original": "STRC"
-                }
-              ]
-            },
-            "location": "Miami Beach, FL",
-            "banner_url": "https://pbs.twimg.com/profile_banners/244647486/1738781752",
-            "avatar_url": "https://pbs.twimg.com/profile_images/1485632175932383235/8t0DGo6V_200x200.jpg",
-            "joined": "Sat Jan 29 20:11:04 +0000 2011",
-            "protected": false,
-            "website": {
-              "url": "https://strategy.com",
-              "display_url": "strategy.com"
-            },
-            "verification": {
-              "verified": true,
-              "verified_at": null,
-              "type": "individual"
-            },
-            "type": "profile"
-          },
-          "replies": 2040,
-          "reposts": 4045,
-          "likes": 39785,
-          "bookmarks": 1431,
-          "quotes": 536,
-          "embed_card": "tweet",
-          "created_at": "Thu Dec 03 14:30:00 +0000 2026",
-          "created_timestamp": 1796308200,
-          "views": 2077409,
-          "is_note_tweet": false,
-          "community_note": null,
-          "lang": "en",
-          "replying_to": null,
-          "media": {},
-          "provider": "twitter",
-          "reposted_by": null
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "Alejandro_XBT",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128623196249149466",
-      "id": "2128623196249149466",
-      "author": {
-        "screen_name": "Alejandro_XBT",
-        "name": "Alejandro₿TC"
-      },
-      "created_at": "2026-12-03T22:51:32.000Z",
-      "created_timestamp": 1796338292000,
-      "text": "I'm going to say something that many of you aren't ready to hear.\n\nYou can forget about Bitcoin until there is a clear roadmap for making it quantum-resistant.\n\nThe bad news is that this will take time. One of my main theories since 2025 has been that the quantum threat would inevitably become a major market concern and potentially trigger the longest bear market in Bitcoin's history.\n\nIn my view, even in a relatively optimistic scenario, Bitcoin continues to decline until it reaches an attractive accumulation zone, where it could spend an unusually long period consolidating while a solution is being developed.\n\nThe real buying opportunity will come when we have enough confidence that a credible solution is roughly 12 months away from implementation.\n\nMarkets are forward-looking. Bitcoin won't need to be quantum-resistant for the recovery to begin. It will need a credible path towards becoming quantum-resistant.\n\nAs long as that solution remains distant and uncertainty persists, I expect Bitcoin to continue struggling.\n\nThis is why I believe this bear market will be fundamentally different from anything we've experienced before.",
-      "url": "https://x.com/Alejandro_XBT/status/2128623196249149466",
-      "lang": "en",
-      "likes": 203,
-      "reposts": 10,
-      "quotes": 4,
-      "replies": 30,
-      "views": 16540,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/Alejandro_XBT/status/2128623196249149466",
-        "id": "2128623196249149466",
-        "text": "I'm going to say something that many of you aren't ready to hear.\n\nYou can forget about Bitcoin until there is a clear roadmap for making it quantum-resistant.\n\nThe bad news is that this will take time. One of my main theories since 2025 has been that the quantum threat would inevitably become a major market concern and potentially trigger the longest bear market in Bitcoin's history.\n\nIn my view, even in a relatively optimistic scenario, Bitcoin continues to decline until it reaches an attractive accumulation zone, where it could spend an unusually long period consolidating while a solution is being developed.\n\nThe real buying opportunity will come when we have enough confidence that a credible solution is roughly 12 months away from implementation.\n\nMarkets are forward-looking. Bitcoin won't need to be quantum-resistant for the recovery to begin. It will need a credible path towards becoming quantum-resistant.\n\nAs long as that solution remains distant and uncertainty persists, I expect Bitcoin to continue struggling.\n\nThis is why I believe this bear market will be fundamentally different from anything we've experienced before.",
-        "raw_text": {
-          "text": "I'm going to say something that many of you aren't ready to hear.\n\nYou can forget about Bitcoin until there is a clear roadmap for making it quantum-resistant.\n\nThe bad news is that this will take time. One of my main theories since 2025 has been that the quantum threat would inevitably become a major market concern and potentially trigger the longest bear market in Bitcoin's history.\n\nIn my view, even in a relatively optimistic scenario, Bitcoin continues to decline until it reaches an attractive accumulation zone, where it could spend an unusually long period consolidating while a solution is being developed.\n\nThe real buying opportunity will come when we have enough confidence that a credible solution is roughly 12 months away from implementation.\n\nMarkets are forward-looking. Bitcoin won't need to be quantum-resistant for the recovery to begin. It will need a credible path towards becoming quantum-resistant.\n\nAs long as that solution remains distant and uncertainty persists, I expect Bitcoin to continue struggling.\n\nThis is why I believe this bear market will be fundamentally different from anything we've experienced before.",
-          "display_text_range": [
-            0,
-            1146
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "Alejandro_XBT",
-          "url": "https://x.com/Alejandro_XBT",
-          "id": "4001513242",
-          "followers": 113431,
-          "following": 504,
-          "likes": 49317,
-          "media_count": 7299,
-          "statuses": 29165,
-          "name": "Alejandro₿TC",
-          "description": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
-          "raw_description": {
-            "text": "Crypto since 2017 | Founder of @alphadoctrine_x | All Posts NFA + DYOR",
-            "facets": [
-              {
-                "type": "mention",
-                "indices": [
-                  31,
-                  47
-                ],
-                "original": "alphadoctrine_x",
-                "id": ""
-              }
-            ]
-          },
-          "location": "",
-          "banner_url": "https://pbs.twimg.com/profile_banners/4001513242/1710804146",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2031689596036071424/NBcARcg5_200x200.jpg",
-          "joined": "Tue Oct 20 10:56:32 +0000 2015",
-          "protected": false,
-          "website": {
-            "url": "https://alphadoctrine.io/subscribe",
-            "display_url": "alphadoctrine.io/subscribe"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 30,
-        "reposts": 10,
-        "likes": 203,
-        "bookmarks": 35,
-        "quotes": 4,
-        "embed_card": "tweet",
-        "created_at": "Thu Dec 03 22:51:32 +0000 2026",
-        "created_timestamp": 1796338292,
-        "views": 16540,
-        "is_note_tweet": true,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "Alejandro_XBT",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128612112196911545",
-      "id": "2128612112196911545",
-      "author": {
-        "screen_name": "EliNagar",
-        "name": "Eli Nagar"
-      },
-      "created_at": "2026-12-03T22:07:29.000Z",
-      "created_timestamp": 1796335649000,
-      "text": "2013: China will kill bitcoin \n2014: Mt. Gox will kill bitcoin\n2017: the block size will kill bitcoin\n2020: covid will kill bitcoin \n2022: FTX will kill bitcoin \n2026: a computer that doesn't exist yet will kill bitcoin.",
-      "url": "https://x.com/EliNagar/status/2128612112196911545",
-      "lang": "en",
-      "likes": 10412,
-      "reposts": 1362,
-      "quotes": 118,
-      "replies": 277,
-      "views": 322843,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-05T18:53:32.490Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/EliNagar/status/2128612112196911545",
-        "id": "2128612112196911545",
-        "text": "2013: China will kill bitcoin \n2014: Mt. Gox will kill bitcoin\n2017: the block size will kill bitcoin\n2020: covid will kill bitcoin \n2022: FTX will kill bitcoin \n2026: a computer that doesn't exist yet will kill bitcoin.",
-        "raw_text": {
-          "text": "2013: China will kill bitcoin \n2014: Mt. Gox will kill bitcoin\n2017: the block size will kill bitcoin\n2020: covid will kill bitcoin \n2022: FTX will kill bitcoin \n2026: a computer that doesn't exist yet will kill bitcoin.",
-          "display_text_range": [
-            0,
-            220
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "EliNagar",
-          "url": "https://x.com/EliNagar",
-          "id": "1565721906959028224",
-          "followers": 13113,
-          "following": 926,
-          "likes": 10301,
-          "media_count": 1131,
-          "statuses": 5529,
-          "name": "Eli Nagar",
-          "description": "CEO @Braiins | Building Bitcoin’s mining and energy ecosystem | Board @Firefish_io | Chairman @CAMMScapital",
-          "raw_description": {
-            "text": "CEO @Braiins | Building Bitcoin’s mining and energy ecosystem | Board @Firefish_io | Chairman @CAMMScapital",
-            "facets": [
-              {
-                "type": "mention",
-                "indices": [
-                  4,
-                  12
-                ],
-                "original": "Braiins",
-                "id": ""
-              },
-              {
-                "type": "mention",
-                "indices": [
-                  70,
-                  82
-                ],
-                "original": "Firefish_io",
-                "id": ""
-              },
-              {
-                "type": "mention",
-                "indices": [
-                  94,
-                  107
-                ],
-                "original": "CAMMScapital",
-                "id": ""
-              }
-            ]
-          },
-          "location": "",
-          "banner_url": "https://pbs.twimg.com/profile_banners/1565721906959028224/1738153531",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2111000843595984896/k72qLsvQ_200x200.jpg",
-          "joined": "Fri Sep 02 15:23:23 +0000 2022",
-          "protected": false,
-          "website": {
-            "url": "http://www.Braiins.com",
-            "display_url": "Braiins.com"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 277,
-        "reposts": 1362,
-        "likes": 10412,
-        "bookmarks": 607,
-        "quotes": 118,
-        "embed_card": "tweet",
-        "created_at": "Thu Dec 03 22:07:29 +0000 2026",
-        "created_timestamp": 1796335649,
-        "views": 322843,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": {
-          "id": "1443582062963822599",
-          "name": "Crypto Kid",
-          "screen_name": "CryptoKid",
-          "avatar_url": "https://pbs.twimg.com/profile_images/2126954225548791808/vO8A-2kp_200x200.jpg",
-          "url": "https://x.com/CryptoKid"
-        }
-      },
-      "tracked_account": "CryptoKid",
-      "is_repost": true,
-      "post_type": "repost",
-      "repost_original_author": "EliNagar"
-    },
-    {
-      "tweet_id": "2128594541167211001",
-      "id": "2128594541167211001",
-      "author": {
-        "screen_name": "DonAlt",
-        "name": "DonAlt"
-      },
-      "created_at": "2026-12-03T20:57:40.000Z",
-      "created_timestamp": 1796331460000,
-      "text": "Should we roll the big dice one more time?",
-      "url": "https://x.com/DonAlt/status/2128594541167211001",
-      "lang": "en",
-      "likes": 1938,
-      "reposts": 40,
-      "quotes": 8,
-      "replies": 160,
-      "views": 94552,
-      "quote": null,
-      "media": {
-        "photos": [],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/DonAlt/status/2128594541167211001",
-        "id": "2128594541167211001",
-        "text": "Should we roll the big dice one more time?",
-        "raw_text": {
-          "text": "Should we roll the big dice one more time?",
-          "display_text_range": [
-            0,
-            42
-          ],
-          "facets": []
-        },
-        "author": {
-          "screen_name": "DonAlt",
-          "url": "https://x.com/DonAlt",
-          "id": "878219545785372673",
-          "followers": 793780,
-          "following": 528,
-          "likes": 31660,
-          "media_count": 5989,
-          "statuses": 39910,
-          "name": "DonAlt",
-          "description": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-          "raw_description": {
-            "text": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-            "facets": []
-          },
-          "location": "Pond",
-          "banner_url": "https://pbs.twimg.com/profile_banners/878219545785372673/1561981385",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1805463878471417857/hXKyF93b_200x200.png",
-          "joined": "Fri Jun 23 11:53:51 +0000 2017",
-          "protected": false,
-          "website": {
-            "url": "https://youtube.com/c/TechnicalRoundup",
-            "display_url": "youtube.com/c/TechnicalRou…"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 160,
-        "reposts": 40,
-        "likes": 1938,
-        "bookmarks": 29,
-        "quotes": 8,
-        "embed_card": "tweet",
-        "created_at": "Thu Dec 03 20:57:40 +0000 2026",
-        "created_timestamp": 1796331460,
-        "views": 94552,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {},
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "DonAlt",
-      "is_repost": false,
-      "post_type": "original"
-    },
-    {
-      "tweet_id": "2128593182393074053",
-      "id": "2128593182393074053",
-      "author": {
-        "screen_name": "DonAlt",
-        "name": "DonAlt"
-      },
-      "created_at": "2026-12-03T20:52:16.000Z",
-      "created_timestamp": 1796331136000,
-      "text": "ETH decides today is the day of all days to pull this shit lmao",
-      "url": "https://x.com/DonAlt/status/2128593182393074053",
-      "lang": "en",
-      "likes": 2051,
-      "reposts": 37,
-      "quotes": 7,
-      "replies": 79,
-      "views": 176364,
-      "quote": null,
-      "media": {
-        "all": [
-          {
-            "type": "photo",
-            "id": "2128593173593399296",
-            "url": "https://pbs.twimg.com/media/HYpINq9bIAAR-gV.png?name=orig",
-            "width": 3411,
-            "height": 1970
-          }
-        ],
-        "photos": [
-          {
-            "type": "photo",
-            "id": "2128593173593399296",
-            "url": "https://pbs.twimg.com/media/HYpINq9bIAAR-gV.png?name=orig",
-            "width": 3411,
-            "height": 1970
-          }
-        ],
-        "videos": [],
-        "external": []
-      },
-      "collected_at": "2026-12-04T09:53:38.258Z",
-      "raw": {
-        "type": "status",
-        "url": "https://x.com/DonAlt/status/2128593182393074053",
-        "id": "2128593182393074053",
-        "text": "ETH decides today is the day of all days to pull this shit lmao",
-        "raw_text": {
-          "text": "ETH decides today is the day of all days to pull this shit lmao https://t.co/w1PtNPVg9q",
-          "display_text_range": [
-            0,
-            63
-          ],
-          "facets": [
-            {
-              "type": "media",
-              "indices": [
-                64,
-                87
-              ],
-              "id": "2128593173593399296",
-              "display": "pic.x.com/w1PtNPVg9q",
-              "original": "https://t.co/w1PtNPVg9q",
-              "replacement": "https://x.com/DonAlt/status/2128593182393074053/photo/1"
-            }
-          ]
-        },
-        "author": {
-          "screen_name": "DonAlt",
-          "url": "https://x.com/DonAlt",
-          "id": "878219545785372673",
-          "followers": 793780,
-          "following": 528,
-          "likes": 31660,
-          "media_count": 5989,
-          "statuses": 39910,
-          "name": "DonAlt",
-          "description": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-          "raw_description": {
-            "text": "Vaxxed Matrix Agent\nSmug prick\nGay GCR",
-            "facets": []
-          },
-          "location": "Pond",
-          "banner_url": "https://pbs.twimg.com/profile_banners/878219545785372673/1561981385",
-          "avatar_url": "https://pbs.twimg.com/profile_images/1805463878471417857/hXKyF93b_200x200.png",
-          "joined": "Fri Jun 23 11:53:51 +0000 2017",
-          "protected": false,
-          "website": {
-            "url": "https://youtube.com/c/TechnicalRoundup",
-            "display_url": "youtube.com/c/TechnicalRou…"
-          },
-          "verification": {
-            "verified": true,
-            "verified_at": null,
-            "type": "individual"
-          },
-          "type": "profile"
-        },
-        "replies": 79,
-        "reposts": 37,
-        "likes": 2051,
-        "bookmarks": 60,
-        "quotes": 7,
-        "embed_card": "summary_large_image",
-        "created_at": "Thu Dec 03 20:52:16 +0000 2026",
-        "created_timestamp": 1796331136,
-        "possibly_sensitive": false,
-        "views": 176364,
-        "is_note_tweet": false,
-        "community_note": null,
-        "lang": "en",
-        "replying_to": null,
-        "media": {
-          "all": [
-            {
-              "type": "photo",
-              "id": "2128593173593399296",
-              "url": "https://pbs.twimg.com/media/HYpINq9bIAAR-gV.png?name=orig",
-              "width": 3411,
-              "height": 1970
-            }
-          ],
-          "photos": [
-            {
-              "type": "photo",
-              "id": "2128593173593399296",
-              "url": "https://pbs.twimg.com/media/HYpINq9bIAAR-gV.png?name=orig",
-              "width": 3411,
-              "height": 1970
-            }
-          ]
-        },
-        "provider": "twitter",
-        "reposted_by": null
-      },
-      "tracked_account": "DonAlt",
       "is_repost": false,
       "post_type": "original"
     }
