@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T08:43:05.170Z",
+  "checked_at": "2026-12-06T17:46:13.987Z",
   "status": "partial",
   "source": "direct_fxtwitter",
   "successful_accounts": 12,
@@ -20,31 +20,31 @@
     "SalsaTekila": {
       "ok": true,
       "fetched": 38,
-      "new": 3,
+      "new": 1,
       "error": null
     },
     "HsakaTrades": {
-      "ok": true,
-      "fetched": 39,
+      "ok": false,
+      "fetched": 0,
       "new": 0,
-      "error": null
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "TedPillows": {
       "ok": true,
-      "fetched": 36,
-      "new": 4,
+      "fetched": 37,
+      "new": 15,
       "error": null
     },
     "inmortalcrypto": {
       "ok": true,
       "fetched": 37,
-      "new": 0,
+      "new": 2,
       "error": null
     },
     "DaanCrypto": {
       "ok": true,
-      "fetched": 39,
-      "new": 0,
+      "fetched": 38,
+      "new": 5,
       "error": null
     },
     "Sheldino_D": {
@@ -54,10 +54,10 @@
       "error": null
     },
     "CryptoKid": {
-      "ok": false,
-      "fetched": 0,
-      "new": 0,
-      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "ok": true,
+      "fetched": 37,
+      "new": 5,
+      "error": null
     },
     "cryptolimbo": {
       "ok": true,
@@ -67,20 +67,20 @@
     },
     "DeFi_Paanda": {
       "ok": true,
-      "fetched": 38,
-      "new": 0,
+      "fetched": 39,
+      "new": 4,
       "error": null
     },
     "DrProfitCrypto": {
       "ok": true,
       "fetched": 36,
-      "new": 0,
+      "new": 1,
       "error": null
     },
     "Alejandro_XBT": {
       "ok": true,
-      "fetched": 40,
-      "new": 0,
+      "fetched": 41,
+      "new": 6,
       "error": null
     }
   }
