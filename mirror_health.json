@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-07T07:50:45.946Z",
+  "checked_at": "2026-12-07T21:41:57.901Z",
   "status": "partial",
   "source": "direct_fxtwitter",
-  "successful_accounts": 12,
+  "successful_accounts": 11,
   "required_accounts": 13,
   "accounts": {
     "Pentosh1": {
-      "ok": true,
-      "fetched": 38,
+      "ok": false,
+      "fetched": 0,
       "new": 0,
-      "error": null
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "DonAlt": {
       "ok": true,
       "fetched": 40,
-      "new": 2,
+      "new": 0,
       "error": null
     },
     "SalsaTekila": {
       "ok": true,
       "fetched": 38,
-      "new": 4,
+      "new": 0,
       "error": null
     },
     "HsakaTrades": {
@@ -31,20 +31,20 @@
     },
     "TedPillows": {
       "ok": true,
-      "fetched": 38,
-      "new": 5,
+      "fetched": 36,
+      "new": 24,
       "error": null
     },
     "inmortalcrypto": {
       "ok": true,
-      "fetched": 37,
-      "new": 0,
+      "fetched": 38,
+      "new": 3,
       "error": null
     },
     "DaanCrypto": {
       "ok": true,
-      "fetched": 38,
-      "new": 2,
+      "fetched": 37,
+      "new": 5,
       "error": null
     },
     "Sheldino_D": {
@@ -54,33 +54,33 @@
       "error": null
     },
     "CryptoKid": {
+      "ok": true,
+      "fetched": 37,
+      "new": 3,
+      "error": null
+    },
+    "cryptolimbo": {
+      "ok": true,
+      "fetched": 40,
+      "new": 3,
+      "error": null
+    },
+    "DeFi_Paanda": {
       "ok": false,
       "fetched": 0,
       "new": 0,
       "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
-    "cryptolimbo": {
-      "ok": true,
-      "fetched": 40,
-      "new": 2,
-      "error": null
-    },
-    "DeFi_Paanda": {
-      "ok": true,
-      "fetched": 38,
-      "new": 3,
-      "error": null
-    },
     "DrProfitCrypto": {
       "ok": true,
       "fetched": 36,
-      "new": 2,
+      "new": 1,
       "error": null
     },
     "Alejandro_XBT": {
       "ok": true,
-      "fetched": 42,
-      "new": 8,
+      "fetched": 41,
+      "new": 9,
       "error": null
     }
   }
