@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-06T17:46:13.987Z",
+  "checked_at": "2026-12-07T00:04:02.942Z",
   "status": "partial",
   "source": "direct_fxtwitter",
-  "successful_accounts": 12,
+  "successful_accounts": 9,
   "required_accounts": 13,
   "accounts": {
     "Pentosh1": {
@@ -20,32 +20,32 @@
     "SalsaTekila": {
       "ok": true,
       "fetched": 38,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     "HsakaTrades": {
+      "ok": true,
+      "fetched": 39,
+      "new": 0,
+      "error": null
+    },
+    "TedPillows": {
       "ok": false,
       "fetched": 0,
       "new": 0,
       "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
-    "TedPillows": {
-      "ok": true,
-      "fetched": 37,
-      "new": 15,
-      "error": null
-    },
     "inmortalcrypto": {
       "ok": true,
       "fetched": 37,
-      "new": 2,
+      "new": 0,
       "error": null
     },
     "DaanCrypto": {
-      "ok": true,
-      "fetched": 38,
-      "new": 5,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "Sheldino_D": {
       "ok": true,
@@ -56,7 +56,7 @@
     "CryptoKid": {
       "ok": true,
       "fetched": 37,
-      "new": 5,
+      "new": 1,
       "error": null
     },
     "cryptolimbo": {
@@ -68,20 +68,20 @@
     "DeFi_Paanda": {
       "ok": true,
       "fetched": 39,
-      "new": 4,
+      "new": 0,
       "error": null
     },
     "DrProfitCrypto": {
-      "ok": true,
-      "fetched": 36,
-      "new": 1,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "Alejandro_XBT": {
-      "ok": true,
-      "fetched": 41,
-      "new": 6,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     }
   }
 }
