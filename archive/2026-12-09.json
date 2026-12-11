@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "count": 92,
+  "count": 93,
   "tweets": [
     {
       "tweet_id": "2130481607601459704",
@@ -11614,6 +11614,131 @@
       "is_repost": true,
       "post_type": "repost",
       "repost_original_author": "benjamincowen"
+    },
+    {
+      "tweet_id": "2130723840611266819",
+      "id": "2130723840611266819",
+      "author": {
+        "screen_name": "TheMoonShow",
+        "name": "The Moon Show"
+      },
+      "created_at": "2026-12-09T17:58:45.000Z",
+      "created_timestamp": 1796839125000,
+      "text": "🔴 FOMC RATE DECISION LIVE: BITCOIN'S NEXT MOVE! https://x.com/i/broadcasts/2ZBnYzKKoOjPdp",
+      "url": "https://x.com/TheMoonShow/status/2130723840611266819",
+      "lang": "en",
+      "likes": 11,
+      "reposts": 5,
+      "quotes": 0,
+      "replies": 0,
+      "views": 2341,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-11T01:54:24.890Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/TheMoonShow/status/2130723840611266819",
+        "id": "2130723840611266819",
+        "text": "🔴 FOMC RATE DECISION LIVE: BITCOIN'S NEXT MOVE! https://x.com/i/broadcasts/2ZBnYzKKoOjPdp",
+        "raw_text": {
+          "text": "🔴 FOMC RATE DECISION LIVE: BITCOIN'S NEXT MOVE! https://t.co/TB7T6WfZaI",
+          "display_text_range": [
+            0,
+            71
+          ],
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                48,
+                71
+              ],
+              "original": "https://t.co/TB7T6WfZaI",
+              "replacement": "https://x.com/i/broadcasts/2ZBnYzKKoOjPdp",
+              "display": "x.com/i/broadcasts/2…"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "TheMoonShow",
+          "url": "https://x.com/TheMoonShow",
+          "id": "121923873",
+          "followers": 21713,
+          "following": 6,
+          "likes": 2075,
+          "media_count": 18417,
+          "statuses": 24859,
+          "name": "The Moon Show",
+          "description": "Streaming daily on YouTube to 700,000 people about #Bitcoin & #Crypto!",
+          "raw_description": {
+            "text": "Streaming daily on YouTube to 700,000 people about #Bitcoin & #Crypto!",
+            "facets": [
+              {
+                "type": "hashtag",
+                "indices": [
+                  51,
+                  59
+                ],
+                "original": "Bitcoin"
+              },
+              {
+                "type": "hashtag",
+                "indices": [
+                  62,
+                  69
+                ],
+                "original": "Crypto"
+              }
+            ]
+          },
+          "location": "Dubai, United Arab Emirates",
+          "banner_url": "https://pbs.twimg.com/profile_banners/121923873/1748265043",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1912767826005487616/PC5Pt5oJ_200x200.jpg",
+          "joined": "Thu Mar 11 01:47:23 +0000 2010",
+          "protected": false,
+          "website": {
+            "url": "https://www.TheMoonShow.com",
+            "display_url": "TheMoonShow.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "organization"
+          },
+          "type": "profile"
+        },
+        "replies": 0,
+        "reposts": 5,
+        "likes": 11,
+        "bookmarks": 1,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Wed Dec 09 17:58:45 +0000 2026",
+        "created_timestamp": 1796839125,
+        "possibly_sensitive": false,
+        "views": 2341,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": {
+          "id": "1443582062963822599",
+          "name": "Crypto Kid",
+          "screen_name": "CryptoKid",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126954225548791808/vO8A-2kp_200x200.jpg",
+          "url": "https://x.com/CryptoKid"
+        }
+      },
+      "tracked_account": "CryptoKid",
+      "is_repost": true,
+      "post_type": "repost",
+      "repost_original_author": "TheMoonShow"
     },
     {
       "tweet_id": "2130730733832642818",
