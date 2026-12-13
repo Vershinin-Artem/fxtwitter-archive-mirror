@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T09:21:50.973Z",
-  "latest_tweet_collected_at": "2026-12-12T09:21:50.973Z",
-  "latest_tweet_created_at": "2026-12-12T08:28:53.000Z",
-  "total_tweets": 4116,
+  "updated_at": "2026-12-13T01:27:40.463Z",
+  "latest_tweet_collected_at": "2026-12-13T01:27:40.463Z",
+  "latest_tweet_created_at": "2026-12-13T00:18:53.000Z",
+  "total_tweets": 4145,
   "first_date": "2025-01-29",
-  "last_date": "2026-12-12",
+  "last_date": "2026-12-13",
   "tracked_accounts": [
     "Pentosh1",
     "DonAlt",
@@ -25,7 +25,7 @@
     "DonAlt": 104,
     "SalsaTekila": 508,
     "HsakaTrades": 20,
-    "TedPillows": 1600,
+    "TedPillows": 1624,
     "inmortalcrypto": 155,
     "DaanCrypto": 547,
     "Sheldino_D": 74,
@@ -33,7 +33,7 @@
     "cryptolimbo": 45,
     "DeFi_Paanda": 149,
     "DrProfitCrypto": 65,
-    "Alejandro_XBT": 293
+    "Alejandro_XBT": 298
   },
   "account_stats": {
     "Pentosh1": {
@@ -57,9 +57,9 @@
       "reposts": 2
     },
     "TedPillows": {
-      "total": 1600,
-      "original_posts": 1596,
-      "reposts": 4
+      "total": 1624,
+      "original_posts": 1619,
+      "reposts": 5
     },
     "inmortalcrypto": {
       "total": 155,
@@ -97,21 +97,26 @@
       "reposts": 0
     },
     "Alejandro_XBT": {
-      "total": 293,
-      "original_posts": 275,
+      "total": 298,
+      "original_posts": 280,
       "reposts": 18
     }
   },
   "unattributed_tweets": 0,
   "dates": [
     {
+      "date": "2026-12-13",
+      "count": 3,
+      "file": "archive/2026-12-13.json"
+    },
+    {
       "date": "2026-12-12",
-      "count": 5,
+      "count": 15,
       "file": "archive/2026-12-12.json"
     },
     {
       "date": "2026-12-11",
-      "count": 25,
+      "count": 41,
       "file": "archive/2026-12-11.json"
     },
     {
