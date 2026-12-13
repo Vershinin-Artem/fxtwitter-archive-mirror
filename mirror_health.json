@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-13T01:27:40.463Z",
+  "checked_at": "2026-12-13T14:57:07.358Z",
   "status": "partial",
   "source": "direct_fxtwitter",
-  "successful_accounts": 3,
+  "successful_accounts": 1,
   "required_accounts": 13,
   "accounts": {
     "Pentosh1": {
@@ -21,7 +21,7 @@
       "ok": false,
       "fetched": 0,
       "new": 0,
-      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "HsakaTrades": {
       "ok": false,
@@ -30,10 +30,10 @@
       "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "TedPillows": {
-      "ok": true,
-      "fetched": 35,
-      "new": 24,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "new": 0,
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "inmortalcrypto": {
       "ok": false,
@@ -45,7 +45,7 @@
       "ok": false,
       "fetched": 0,
       "new": 0,
-      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "Sheldino_D": {
       "ok": false,
@@ -57,30 +57,30 @@
       "ok": false,
       "fetched": 0,
       "new": 0,
-      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "cryptolimbo": {
       "ok": false,
       "fetched": 0,
       "new": 0,
-      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "DeFi_Paanda": {
       "ok": false,
       "fetched": 0,
       "new": 0,
-      "error": "HTTP 500: {\"code\":500,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "DrProfitCrypto": {
-      "ok": true,
-      "fetched": 35,
+      "ok": false,
+      "fetched": 0,
       "new": 0,
-      "error": null
+      "error": "HTTP 404: {\"code\":404,\"results\":[],\"cursor\":{\"top\":null,\"bottom\":null}}"
     },
     "Alejandro_XBT": {
       "ok": true,
       "fetched": 39,
-      "new": 5,
+      "new": 0,
       "error": null
     }
   }
