@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T00:51:22.576Z",
-  "latest_tweet_collected_at": "2026-12-17T00:51:22.576Z",
-  "latest_tweet_created_at": "2026-12-16T21:30:24.000Z",
-  "total_tweets": 4298,
+  "updated_at": "2026-12-17T07:03:59.553Z",
+  "latest_tweet_collected_at": "2026-12-17T07:03:59.553Z",
+  "latest_tweet_created_at": "2026-12-17T06:56:13.000Z",
+  "total_tweets": 4352,
   "first_date": "2025-01-29",
-  "last_date": "2026-12-16",
+  "last_date": "2026-12-17",
   "tracked_accounts": [
     "Pentosh1",
     "DonAlt",
@@ -23,10 +23,10 @@
   "accounts": {
     "Pentosh1": 52,
     "DonAlt": 106,
-    "SalsaTekila": 521,
+    "SalsaTekila": 537,
     "HsakaTrades": 20,
-    "TedPillows": 1674,
-    "inmortalcrypto": 160,
+    "TedPillows": 1711,
+    "inmortalcrypto": 161,
     "DaanCrypto": 568,
     "Sheldino_D": 74,
     "CryptoKid": 526,
@@ -47,9 +47,9 @@
       "reposts": 0
     },
     "SalsaTekila": {
-      "total": 521,
-      "original_posts": 460,
-      "reposts": 61
+      "total": 537,
+      "original_posts": 475,
+      "reposts": 62
     },
     "HsakaTrades": {
       "total": 20,
@@ -57,14 +57,14 @@
       "reposts": 2
     },
     "TedPillows": {
-      "total": 1674,
-      "original_posts": 1669,
-      "reposts": 5
+      "total": 1711,
+      "original_posts": 1705,
+      "reposts": 6
     },
     "inmortalcrypto": {
-      "total": 160,
+      "total": 161,
       "original_posts": 159,
-      "reposts": 1
+      "reposts": 2
     },
     "DaanCrypto": {
       "total": 568,
@@ -105,18 +105,23 @@
   "unattributed_tweets": 0,
   "dates": [
     {
+      "date": "2026-12-17",
+      "count": 3,
+      "file": "archive/2026-12-17.json"
+    },
+    {
       "date": "2026-12-16",
-      "count": 23,
+      "count": 64,
       "file": "archive/2026-12-16.json"
     },
     {
       "date": "2026-12-15",
-      "count": 31,
+      "count": 38,
       "file": "archive/2026-12-15.json"
     },
     {
       "date": "2026-12-14",
-      "count": 47,
+      "count": 50,
       "file": "archive/2026-12-14.json"
     },
     {

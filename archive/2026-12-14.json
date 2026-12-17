@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "count": 47,
+  "count": 50,
   "tweets": [
     {
       "tweet_id": "2132305406353621264",
@@ -420,6 +420,194 @@
         "reposted_by": null
       },
       "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2132391080771665955",
+      "id": "2132391080771665955",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-12-14T08:23:46.000Z",
+      "created_timestamp": 1797236626000,
+      "text": "Kinda feel good and bad about this",
+      "url": "https://x.com/SalsaTekila/status/2132391080771665955",
+      "lang": "en",
+      "likes": 132,
+      "reposts": 2,
+      "quotes": 1,
+      "replies": 17,
+      "views": 23344,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2132390715842019328",
+            "url": "https://pbs.twimg.com/media/HZfGDuQawAAozwz.png?name=orig",
+            "width": 1244,
+            "height": 752
+          },
+          {
+            "type": "photo",
+            "id": "2132391026161786880",
+            "url": "https://pbs.twimg.com/media/HZfGVySaoAArTP6.png?name=orig",
+            "width": 1168,
+            "height": 394
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2132390715842019328",
+            "url": "https://pbs.twimg.com/media/HZfGDuQawAAozwz.png?name=orig",
+            "width": 1244,
+            "height": 752
+          },
+          {
+            "type": "photo",
+            "id": "2132391026161786880",
+            "url": "https://pbs.twimg.com/media/HZfGVySaoAArTP6.png?name=orig",
+            "width": 1168,
+            "height": 394
+          }
+        ],
+        "mosaic": {
+          "type": "mosaic_photo",
+          "formats": {
+            "jpeg": "https://mosaic.fxtwitter.com/jpeg/2132391080771665955/HZfGDuQawAAozwz/HZfGVySaoAArTP6",
+            "webp": "https://mosaic.fxtwitter.com/webp/2132391080771665955/HZfGDuQawAAozwz/HZfGVySaoAArTP6"
+          }
+        },
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-17T07:03:59.553Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2132391080771665955",
+        "id": "2132391080771665955",
+        "text": "Kinda feel good and bad about this",
+        "raw_text": {
+          "text": "Kinda feel good and bad about this https://t.co/nbqWvIWeLK",
+          "display_text_range": [
+            0,
+            34
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                35,
+                58
+              ],
+              "id": "2132390715842019328",
+              "display": "pic.x.com/nbqWvIWeLK",
+              "original": "https://t.co/nbqWvIWeLK",
+              "replacement": "https://x.com/SalsaTekila/status/2132391080771665955/photo/1"
+            },
+            {
+              "type": "media",
+              "indices": [
+                35,
+                58
+              ],
+              "id": "2132391026161786880",
+              "display": "pic.x.com/nbqWvIWeLK",
+              "original": "https://t.co/nbqWvIWeLK",
+              "replacement": "https://x.com/SalsaTekila/status/2132391080771665955/photo/2"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227575,
+          "following": 617,
+          "likes": 110380,
+          "media_count": 377,
+          "statuses": 2729,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 17,
+        "reposts": 2,
+        "likes": 132,
+        "bookmarks": 25,
+        "quotes": 1,
+        "embed_card": "summary_large_image",
+        "created_at": "Mon Dec 14 08:23:46 +0000 2026",
+        "created_timestamp": 1797236626,
+        "possibly_sensitive": false,
+        "views": 23344,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2132390715842019328",
+              "url": "https://pbs.twimg.com/media/HZfGDuQawAAozwz.png?name=orig",
+              "width": 1244,
+              "height": 752
+            },
+            {
+              "type": "photo",
+              "id": "2132391026161786880",
+              "url": "https://pbs.twimg.com/media/HZfGVySaoAArTP6.png?name=orig",
+              "width": 1168,
+              "height": 394
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2132390715842019328",
+              "url": "https://pbs.twimg.com/media/HZfGDuQawAAozwz.png?name=orig",
+              "width": 1244,
+              "height": 752
+            },
+            {
+              "type": "photo",
+              "id": "2132391026161786880",
+              "url": "https://pbs.twimg.com/media/HZfGVySaoAArTP6.png?name=orig",
+              "width": 1168,
+              "height": 394
+            }
+          ],
+          "mosaic": {
+            "type": "mosaic_photo",
+            "formats": {
+              "jpeg": "https://mosaic.fxtwitter.com/jpeg/2132391080771665955/HZfGDuQawAAozwz/HZfGVySaoAArTP6",
+              "webp": "https://mosaic.fxtwitter.com/webp/2132391080771665955/HZfGDuQawAAozwz/HZfGVySaoAArTP6"
+            }
+          }
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
       "is_repost": false,
       "post_type": "original"
     },
@@ -2035,6 +2223,515 @@
         "reposted_by": null
       },
       "tracked_account": "TedPillows",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2132448831493324830",
+      "id": "2132448831493324830",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-12-14T12:13:15.000Z",
+      "created_timestamp": 1797250395000,
+      "text": "Clever",
+      "url": "https://x.com/SalsaTekila/status/2132448831493324830",
+      "lang": "en",
+      "likes": 75,
+      "reposts": 0,
+      "quotes": 0,
+      "replies": 7,
+      "views": 24232,
+      "quote": {
+        "type": "status",
+        "url": "https://x.com/pete_rizzo_/status/2132396465796337974",
+        "id": "2132396465796337974",
+        "text": "BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK\n\nHERE'S HOW IT WORKS:\n\n⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY\n\n⚡ IF A HACKER EVER STEALS YOUR COINS, WALLETS FLAG THEM SO THE HACKER CAN'T EASILY CASH OUT\n\n⚡ YOU GET PROOF ON THE BLOCKCHAIN THAT THEY BELONG TO YOU\n\nTHE GODFATHER OF DIGITAL CASH IS GIFTING IT TO BTC FOR FREE\n\nWHAT AN ABSOLUTE LEGEND 🔥",
+        "raw_text": {
+          "text": "BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK\n\nHERE'S HOW IT WORKS:\n\n⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY\n\n⚡ IF A HACKER EVER STEALS YOUR COINS, WALLETS FLAG THEM SO THE HACKER CAN'T EASILY CASH OUT\n\n⚡ YOU GET PROOF ON THE BLOCKCHAIN THAT THEY BELONG TO YOU\n\nTHE GODFATHER OF DIGITAL CASH IS GIFTING IT TO BTC FOR FREE\n\nWHAT AN ABSOLUTE LEGEND 🔥",
+          "display_text_range": [
+            0,
+            456
+          ],
+          "facets": [
+            {
+              "type": "hashtag",
+              "indices": [
+                78,
+                86
+              ],
+              "original": "BITCOIN"
+            },
+            {
+              "type": "media",
+              "indices": [
+                276,
+                299
+              ],
+              "id": "2132395961489989633",
+              "display": "pic.x.com/g2OqLG1Atq",
+              "original": "https://t.co/g2OqLG1Atq",
+              "replacement": "https://x.com/pete_rizzo_/status/2132396465796337974/video/1"
+            },
+            {
+              "type": "media",
+              "indices": [
+                276,
+                299
+              ],
+              "id": "2132396007677636608",
+              "display": "pic.x.com/g2OqLG1Atq",
+              "original": "https://t.co/g2OqLG1Atq",
+              "replacement": "https://x.com/pete_rizzo_/status/2132396465796337974/video/2"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "pete_rizzo_",
+          "url": "https://x.com/pete_rizzo_",
+          "id": "341746855",
+          "followers": 228002,
+          "following": 3738,
+          "likes": 58904,
+          "media_count": 11346,
+          "statuses": 24156,
+          "name": "The Bitcoin Historian",
+          "description": "Sharing the most pivotal moments in #Bitcoin. Fmr CoinDesk & Bitcoin Magazine. Now @BTCTreasuries. Read my weekly takes → http://bitcoinhistorynewsletter.com",
+          "raw_description": {
+            "text": "Sharing the most pivotal moments in #Bitcoin. Fmr CoinDesk & Bitcoin Magazine. Now @BTCTreasuries. Read my weekly takes → https://t.co/fS0v8Mpr2X",
+            "facets": [
+              {
+                "type": "hashtag",
+                "indices": [
+                  36,
+                  44
+                ],
+                "original": "Bitcoin"
+              },
+              {
+                "type": "mention",
+                "indices": [
+                  83,
+                  97
+                ],
+                "original": "BTCTreasuries",
+                "id": ""
+              },
+              {
+                "type": "url",
+                "indices": [
+                  122,
+                  145
+                ],
+                "original": "https://t.co/fS0v8Mpr2X",
+                "replacement": "http://bitcoinhistorynewsletter.com",
+                "display": "bitcoinhistorynewsletter.com"
+              }
+            ]
+          },
+          "location": "",
+          "banner_url": "https://pbs.twimg.com/profile_banners/341746855/1773996513",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2011439030156836864/-z_VFH_H_200x200.jpg",
+          "joined": "Sun Jul 24 22:04:59 +0000 2011",
+          "protected": false,
+          "website": {
+            "url": "http://peterizzo.com",
+            "display_url": "peterizzo.com"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 74,
+        "reposts": 100,
+        "likes": 888,
+        "bookmarks": 136,
+        "quotes": 15,
+        "embed_card": "player",
+        "created_at": "Mon Dec 14 08:45:10 +0000 2026",
+        "created_timestamp": 1797237910,
+        "possibly_sensitive": false,
+        "views": 91486,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2132395961489989633",
+              "url": "https://pbs.twimg.com/media/HZfK1D0WoAEnRRW.png?name=orig",
+              "width": 300,
+              "height": 300
+            },
+            {
+              "id": "2132396007677636608",
+              "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+              "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132396007677636608/img/70ODAET07e8QREAH.jpg",
+              "duration": 15.041,
+              "width": 928,
+              "height": 928,
+              "format": "video/mp4",
+              "type": "video",
+              "formats": [
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/pl/9vIeZ9ms8Koz_ZHS.m3u8?tag=25&v=cfc",
+                  "container": "m3u8"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/320x320/0JRJrJM9GgjozBPu.mp4?tag=25",
+                  "bitrate": 800000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/540x540/iFj3YaS_iyyJaikI.mp4?tag=25",
+                  "bitrate": 5184000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                  "bitrate": 12128000,
+                  "container": "mp4",
+                  "codec": "h264"
+                }
+              ],
+              "publisher": null
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2132395961489989633",
+              "url": "https://pbs.twimg.com/media/HZfK1D0WoAEnRRW.png?name=orig",
+              "width": 300,
+              "height": 300
+            }
+          ],
+          "videos": [
+            {
+              "id": "2132396007677636608",
+              "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+              "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132396007677636608/img/70ODAET07e8QREAH.jpg",
+              "duration": 15.041,
+              "width": 928,
+              "height": 928,
+              "format": "video/mp4",
+              "type": "video",
+              "formats": [
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/pl/9vIeZ9ms8Koz_ZHS.m3u8?tag=25&v=cfc",
+                  "container": "m3u8"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/320x320/0JRJrJM9GgjozBPu.mp4?tag=25",
+                  "bitrate": 800000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/540x540/iFj3YaS_iyyJaikI.mp4?tag=25",
+                  "bitrate": 5184000,
+                  "container": "mp4",
+                  "codec": "h264"
+                },
+                {
+                  "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                  "bitrate": 12128000,
+                  "container": "mp4",
+                  "codec": "h264"
+                }
+              ],
+              "publisher": null
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-17T07:03:59.553Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2132448831493324830",
+        "id": "2132448831493324830",
+        "text": "Clever",
+        "raw_text": {
+          "text": "Clever",
+          "display_text_range": [
+            0,
+            6
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227575,
+          "following": 617,
+          "likes": 110380,
+          "media_count": 377,
+          "statuses": 2729,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 7,
+        "reposts": 0,
+        "likes": 75,
+        "bookmarks": 14,
+        "quotes": 0,
+        "embed_card": "player",
+        "created_at": "Mon Dec 14 12:13:15 +0000 2026",
+        "created_timestamp": 1797250395,
+        "views": 24232,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "quote": {
+          "type": "status",
+          "url": "https://x.com/pete_rizzo_/status/2132396465796337974",
+          "id": "2132396465796337974",
+          "text": "BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK\n\nHERE'S HOW IT WORKS:\n\n⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY\n\n⚡ IF A HACKER EVER STEALS YOUR COINS, WALLETS FLAG THEM SO THE HACKER CAN'T EASILY CASH OUT\n\n⚡ YOU GET PROOF ON THE BLOCKCHAIN THAT THEY BELONG TO YOU\n\nTHE GODFATHER OF DIGITAL CASH IS GIFTING IT TO BTC FOR FREE\n\nWHAT AN ABSOLUTE LEGEND 🔥",
+          "raw_text": {
+            "text": "BREAKING: LEGENDARY CYPHERPUNK DAVID CHAUM JUST PROPOSED A NEW WAY TO PROTECT #BITCOIN FROM QUANTUM ATTACKS WITH NO SOFT FORK\n\nHERE'S HOW IT WORKS:\n\n⚡ YOU SIGN ONE MESSAGE TO GIVE YOUR BTC A QUANTUM-PROOF BACKUP KEY\n\n⚡ IF A HACKER EVER STEALS YOUR COINS, WALLETS FLAG THEM SO THE HACKER CAN'T EASILY CASH OUT\n\n⚡ YOU GET PROOF ON THE BLOCKCHAIN THAT THEY BELONG TO YOU\n\nTHE GODFATHER OF DIGITAL CASH IS GIFTING IT TO BTC FOR FREE\n\nWHAT AN ABSOLUTE LEGEND 🔥",
+            "display_text_range": [
+              0,
+              456
+            ],
+            "facets": [
+              {
+                "type": "hashtag",
+                "indices": [
+                  78,
+                  86
+                ],
+                "original": "BITCOIN"
+              },
+              {
+                "type": "media",
+                "indices": [
+                  276,
+                  299
+                ],
+                "id": "2132395961489989633",
+                "display": "pic.x.com/g2OqLG1Atq",
+                "original": "https://t.co/g2OqLG1Atq",
+                "replacement": "https://x.com/pete_rizzo_/status/2132396465796337974/video/1"
+              },
+              {
+                "type": "media",
+                "indices": [
+                  276,
+                  299
+                ],
+                "id": "2132396007677636608",
+                "display": "pic.x.com/g2OqLG1Atq",
+                "original": "https://t.co/g2OqLG1Atq",
+                "replacement": "https://x.com/pete_rizzo_/status/2132396465796337974/video/2"
+              }
+            ]
+          },
+          "author": {
+            "screen_name": "pete_rizzo_",
+            "url": "https://x.com/pete_rizzo_",
+            "id": "341746855",
+            "followers": 228002,
+            "following": 3738,
+            "likes": 58904,
+            "media_count": 11346,
+            "statuses": 24156,
+            "name": "The Bitcoin Historian",
+            "description": "Sharing the most pivotal moments in #Bitcoin. Fmr CoinDesk & Bitcoin Magazine. Now @BTCTreasuries. Read my weekly takes → http://bitcoinhistorynewsletter.com",
+            "raw_description": {
+              "text": "Sharing the most pivotal moments in #Bitcoin. Fmr CoinDesk & Bitcoin Magazine. Now @BTCTreasuries. Read my weekly takes → https://t.co/fS0v8Mpr2X",
+              "facets": [
+                {
+                  "type": "hashtag",
+                  "indices": [
+                    36,
+                    44
+                  ],
+                  "original": "Bitcoin"
+                },
+                {
+                  "type": "mention",
+                  "indices": [
+                    83,
+                    97
+                  ],
+                  "original": "BTCTreasuries",
+                  "id": ""
+                },
+                {
+                  "type": "url",
+                  "indices": [
+                    122,
+                    145
+                  ],
+                  "original": "https://t.co/fS0v8Mpr2X",
+                  "replacement": "http://bitcoinhistorynewsletter.com",
+                  "display": "bitcoinhistorynewsletter.com"
+                }
+              ]
+            },
+            "location": "",
+            "banner_url": "https://pbs.twimg.com/profile_banners/341746855/1773996513",
+            "avatar_url": "https://pbs.twimg.com/profile_images/2011439030156836864/-z_VFH_H_200x200.jpg",
+            "joined": "Sun Jul 24 22:04:59 +0000 2011",
+            "protected": false,
+            "website": {
+              "url": "http://peterizzo.com",
+              "display_url": "peterizzo.com"
+            },
+            "verification": {
+              "verified": true,
+              "verified_at": null,
+              "type": "individual"
+            },
+            "type": "profile"
+          },
+          "replies": 74,
+          "reposts": 100,
+          "likes": 888,
+          "bookmarks": 136,
+          "quotes": 15,
+          "embed_card": "player",
+          "created_at": "Mon Dec 14 08:45:10 +0000 2026",
+          "created_timestamp": 1797237910,
+          "possibly_sensitive": false,
+          "views": 91486,
+          "is_note_tweet": true,
+          "community_note": null,
+          "lang": "en",
+          "replying_to": null,
+          "media": {
+            "all": [
+              {
+                "type": "photo",
+                "id": "2132395961489989633",
+                "url": "https://pbs.twimg.com/media/HZfK1D0WoAEnRRW.png?name=orig",
+                "width": 300,
+                "height": 300
+              },
+              {
+                "id": "2132396007677636608",
+                "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132396007677636608/img/70ODAET07e8QREAH.jpg",
+                "duration": 15.041,
+                "width": 928,
+                "height": 928,
+                "format": "video/mp4",
+                "type": "video",
+                "formats": [
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/pl/9vIeZ9ms8Koz_ZHS.m3u8?tag=25&v=cfc",
+                    "container": "m3u8"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/320x320/0JRJrJM9GgjozBPu.mp4?tag=25",
+                    "bitrate": 800000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/540x540/iFj3YaS_iyyJaikI.mp4?tag=25",
+                    "bitrate": 5184000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                    "bitrate": 12128000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  }
+                ],
+                "publisher": null
+              }
+            ],
+            "photos": [
+              {
+                "type": "photo",
+                "id": "2132395961489989633",
+                "url": "https://pbs.twimg.com/media/HZfK1D0WoAEnRRW.png?name=orig",
+                "width": 300,
+                "height": 300
+              }
+            ],
+            "videos": [
+              {
+                "id": "2132396007677636608",
+                "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132396007677636608/img/70ODAET07e8QREAH.jpg",
+                "duration": 15.041,
+                "width": 928,
+                "height": 928,
+                "format": "video/mp4",
+                "type": "video",
+                "formats": [
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/pl/9vIeZ9ms8Koz_ZHS.m3u8?tag=25&v=cfc",
+                    "container": "m3u8"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/320x320/0JRJrJM9GgjozBPu.mp4?tag=25",
+                    "bitrate": 800000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/540x540/iFj3YaS_iyyJaikI.mp4?tag=25",
+                    "bitrate": 5184000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  },
+                  {
+                    "url": "https://video.twimg.com/amplify_video/2132396007677636608/vid/avc1/928x928/KKzxdOtfSEeIcuXj.mp4?tag=25",
+                    "bitrate": 12128000,
+                    "container": "mp4",
+                    "codec": "h264"
+                  }
+                ],
+                "publisher": null
+              }
+            ]
+          },
+          "provider": "twitter",
+          "reposted_by": null
+        },
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
       "is_repost": false,
       "post_type": "original"
     },
@@ -4595,6 +5292,92 @@
         "reposted_by": null
       },
       "tracked_account": "CryptoKid",
+      "is_repost": false,
+      "post_type": "original"
+    },
+    {
+      "tweet_id": "2132492771890278900",
+      "id": "2132492771890278900",
+      "author": {
+        "screen_name": "SalsaTekila",
+        "name": "SalsaTekila"
+      },
+      "created_at": "2026-12-14T15:07:51.000Z",
+      "created_timestamp": 1797260871000,
+      "text": "Wife told me: \n\n“you left your computer open…”\n\n“And I’ve seen it”\n\n…\n\n*FUCK she knows I bought ETH*\n\n…\n\n“Your average cost on the BTC stack, the work sheet was open… 88k…”\n\nHoly fuck I dodged a big one",
+      "url": "https://x.com/SalsaTekila/status/2132492771890278900",
+      "lang": "en",
+      "likes": 218,
+      "reposts": 2,
+      "quotes": 0,
+      "replies": 5,
+      "views": 21833,
+      "quote": null,
+      "media": {
+        "photos": [],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-17T07:03:59.553Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/SalsaTekila/status/2132492771890278900",
+        "id": "2132492771890278900",
+        "text": "Wife told me: \n\n“you left your computer open…”\n\n“And I’ve seen it”\n\n…\n\n*FUCK she knows I bought ETH*\n\n…\n\n“Your average cost on the BTC stack, the work sheet was open… 88k…”\n\nHoly fuck I dodged a big one",
+        "raw_text": {
+          "text": "Wife told me: \n\n“you left your computer open…”\n\n“And I’ve seen it”\n\n…\n\n*FUCK she knows I bought ETH*\n\n…\n\n“Your average cost on the BTC stack, the work sheet was open… 88k…”\n\nHoly fuck I dodged a big one",
+          "display_text_range": [
+            0,
+            202
+          ],
+          "facets": []
+        },
+        "author": {
+          "screen_name": "SalsaTekila",
+          "url": "https://x.com/SalsaTekila",
+          "id": "1566114613",
+          "followers": 227575,
+          "following": 617,
+          "likes": 110380,
+          "media_count": 377,
+          "statuses": 2729,
+          "name": "SalsaTekila",
+          "description": "washed bitcoin hodler",
+          "raw_description": {
+            "text": "washed bitcoin hodler",
+            "facets": []
+          },
+          "location": "Sombrero",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1566114613/1773805079",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1617707725781368832/0GNyR8U7_200x200.jpg",
+          "joined": "Wed Jul 03 15:53:22 +0000 2013",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "type": "profile"
+        },
+        "replies": 5,
+        "reposts": 2,
+        "likes": 218,
+        "bookmarks": 7,
+        "quotes": 0,
+        "embed_card": "tweet",
+        "created_at": "Mon Dec 14 15:07:51 +0000 2026",
+        "created_timestamp": 1797260871,
+        "views": 21833,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "media": {},
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "tracked_account": "SalsaTekila",
       "is_repost": false,
       "post_type": "original"
     },
