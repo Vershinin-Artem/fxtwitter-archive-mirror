@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "count": 65,
+  "count": 66,
   "tweets": [
     {
       "tweet_id": "2133010393106972695",
@@ -8032,6 +8032,148 @@
       "tracked_account": "DeFi_Paanda",
       "is_repost": false,
       "post_type": "original"
+    },
+    {
+      "tweet_id": "2133252232263221751",
+      "id": "2133252232263221751",
+      "author": {
+        "screen_name": "FeverBoyNull",
+        "name": "Sage 🎲🃏"
+      },
+      "created_at": "2026-12-16T17:25:40.000Z",
+      "created_timestamp": 1797441940000,
+      "text": "",
+      "url": "https://x.com/FeverBoyNull/status/2133252232263221751",
+      "lang": null,
+      "likes": 11435,
+      "reposts": 1093,
+      "quotes": 238,
+      "replies": 548,
+      "views": 671123,
+      "quote": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2133252200491294720",
+            "url": "https://pbs.twimg.com/media/HZrVkuqaoAAdps9.jpg?name=orig",
+            "width": 2048,
+            "height": 2048
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2133252200491294720",
+            "url": "https://pbs.twimg.com/media/HZrVkuqaoAAdps9.jpg?name=orig",
+            "width": 2048,
+            "height": 2048
+          }
+        ],
+        "videos": [],
+        "external": []
+      },
+      "collected_at": "2026-12-18T08:01:38.145Z",
+      "raw": {
+        "type": "status",
+        "url": "https://x.com/FeverBoyNull/status/2133252232263221751",
+        "id": "2133252232263221751",
+        "text": "",
+        "raw_text": {
+          "text": "https://t.co/kx28esA3ZJ",
+          "display_text_range": [
+            0,
+            0
+          ],
+          "facets": [
+            {
+              "type": "media",
+              "indices": [
+                0,
+                23
+              ],
+              "id": "2133252200491294720",
+              "display": "pic.x.com/kx28esA3ZJ",
+              "original": "https://t.co/kx28esA3ZJ",
+              "replacement": "https://x.com/FeverBoyNull/status/2133252232263221751/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "FeverBoyNull",
+          "url": "https://x.com/FeverBoyNull",
+          "id": "1237199472523952128",
+          "followers": 1175,
+          "following": 1421,
+          "likes": 90882,
+          "media_count": 6850,
+          "statuses": 23913,
+          "name": "Sage 🎲🃏",
+          "description": "28 ys old White boy |🕹Retro boy | 🖥Cyberpunk boy | 💍LOTR boy | VERY much Pro-AI",
+          "raw_description": {
+            "text": "28 ys old White boy |🕹Retro boy | 🖥Cyberpunk boy | 💍LOTR boy | VERY much Pro-AI",
+            "facets": []
+          },
+          "location": "🇧🇷Brazil, Santa Catarina",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1237199472523952128/1765920398",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2133369886428585984/Vre54pKA_200x200.jpg",
+          "joined": "Tue Mar 10 02:12:06 +0000 2020",
+          "protected": false,
+          "website": null,
+          "verification": {
+            "verified": false,
+            "verified_at": null,
+            "type": null
+          },
+          "type": "profile"
+        },
+        "replies": 548,
+        "reposts": 1093,
+        "likes": 11435,
+        "bookmarks": 989,
+        "quotes": 238,
+        "embed_card": "summary_large_image",
+        "created_at": "Wed Dec 16 17:25:40 +0000 2026",
+        "created_timestamp": 1797441940,
+        "possibly_sensitive": false,
+        "views": 671123,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": null,
+        "replying_to": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2133252200491294720",
+              "url": "https://pbs.twimg.com/media/HZrVkuqaoAAdps9.jpg?name=orig",
+              "width": 2048,
+              "height": 2048
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2133252200491294720",
+              "url": "https://pbs.twimg.com/media/HZrVkuqaoAAdps9.jpg?name=orig",
+              "width": 2048,
+              "height": 2048
+            }
+          ]
+        },
+        "provider": "twitter",
+        "reposted_by": {
+          "id": "1443582062963822599",
+          "name": "Crypto Kid",
+          "screen_name": "CryptoKid",
+          "avatar_url": "https://pbs.twimg.com/profile_images/2126954225548791808/vO8A-2kp_200x200.jpg",
+          "url": "https://x.com/CryptoKid"
+        }
+      },
+      "tracked_account": "CryptoKid",
+      "is_repost": true,
+      "post_type": "repost",
+      "repost_original_author": "FeverBoyNull"
     },
     {
       "tweet_id": "2133252989096022071",
